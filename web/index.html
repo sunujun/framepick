@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Framepick · UI 라이브러리</title>
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="kr.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="ai.css" />
+    <link rel="stylesheet" href="sites.css" />
+    <script defer src="proposal.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <aside id="rail">
+      <a class="brand" href="/"
+        ><img width="29" src="logo.svg" alt="" />Framepick</a
+      >
+      <nav id="nav"></nav>
+      <div class="foot">
+        <span data-icon="HardDrive"></span>
+        <div>이 Mac에 저장됨<small id="usage"></small></div>
+      </div>
+    </aside>
+    <button id="veil" aria-label="메뉴 닫기"></button>
+    <main>
+      <header>
+        <button id="menu" class="icon" aria-label="메뉴">
+          <span data-icon="Menu"></span>
+        </button>
+        <div class="search">
+          <span data-icon="Search"></span
+          ><input
+            id="search"
+            autocomplete="off"
+            type="search"
+            placeholder="제목, 태그, 화면 속 텍스트 검색"
+            aria-label="화면 검색"
+            maxlength="160"
+          /><kbd>⌘ K</kbd>
+        </div>
+        <button
+          id="check-site"
+          class="ghost"
+          aria-label="웹 검사"
+          title="웹 검사"
+        >
+          <span data-icon="Globe"></span><span>웹 검사</span>
+        </button>
+        <button
+          id="upload"
+          class="primary"
+          title="PNG, JPG, WebP 파일을 끌어 놓거나 ⌘V로 붙여넣으세요"
+        >
+          <span data-icon="Plus"></span>화면 추가
+        </button>
+        <input
+          hidden
+          type="file"
+          multiple
+          id="files"
+          accept="image/png,image/jpeg,image/webp"
+        />
+      </header>
+      <div class="content">
+        <div id="heading"></div>
+        <div id="import-issues" role="status" hidden></div>
+        <div id="filters"></div>
+        <div id="cards"></div>
+        <section id="site-panel" aria-label="웹 검사" hidden></section>
+      </div>
+    </main>
+    <div id="drop">
+      <div><span data-icon="ImagePlus"></span>여기에 화면을 놓으세요</div>
+    </div>
+    <dialog id="viewer" aria-label="화면 분석"></dialog>
+    <dialog id="modal" aria-label="작업"></dialog>
+    <div id="progress" role="status" hidden></div>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

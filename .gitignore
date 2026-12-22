@@ -1,0 +1,37 @@
+.local/
+.venv/
+.env*
+artifacts/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.sqlite*
+*.log
+node_modules/
+# Model weights, browser sessions, local experiments and generated fixtures.
+*.npz
+*.npy
+*.gguf
+*.safetensors
+*.pt
+*.onnx
+*.pem
+*.key
+*.har
+*.trace
+*.db
+mlruns/
+test-results/
+playwright-report/
+tests/fresh/*/*.png
+# Developer notebooks with references to machine-local archives.
+/FOCUS.md
+/INTENT.md
+/INTERACTIONS.md
+/OBJECTS.md
+/REGIONS.md
+/SIGLIP.md
+
+# Local CLI exports
+/check.json

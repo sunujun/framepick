@@ -1,0 +1,14 @@
+[
+  {"id":"01","primary":"상세","alternatives":[],"reason":"하나의 운송장에 속한 소포의 위치와 이동 이력을 확인한다."},
+  {"id":"02","primary":"편집","alternatives":[],"reason":"선택한 뉴스레터의 본문과 색을 수정하고 미리 본 뒤 발송할 수 있다."},
+  {"id":"03","primary":"기타","alternatives":[],"reason":"계산기로 숫자와 단위를 입력해 길이를 환산한다. 저장된 객체를 다루지 않는다."},
+  {"id":"04","primary":"대시보드","alternatives":[],"reason":"여러 지점의 판매 실적과 추세, 유입 경로를 한눈에 비교한다."},
+  {"id":"05","primary":"목록","alternatives":[],"reason":"지역과 기간으로 좁힌 여러 숙소의 가격과 평점을 비교하고 하나를 고른다."},
+  {"id":"06","primary":"로그인","alternatives":[],"reason":"등록한 계정의 암호 또는 보안 키를 사용해 본인임을 인증한다."},
+  {"id":"07","primary":"상세","alternatives":["대시보드"],"reason":"한 번의 달리기 결과를 열어 기록 시각과 구간별 수치를 확인한다. 지표와 차트의 비중도 크다."},
+  {"id":"08","primary":"캘린더","alternatives":[],"reason":"주간 시간표에서 날짜와 시간에 따라 배치한 약속을 조회한다."},
+  {"id":"09","primary":"설정","alternatives":[],"reason":"계정에 계속 적용할 알림 종류와 시간대를 지정한다."},
+  {"id":"10","primary":"랜딩","alternatives":[],"reason":"처음 방문한 사람에게 오디오 도구의 장점과 체험 방법을 소개한다."},
+  {"id":"11","primary":"목록","alternatives":[],"reason":"상단 요약 수치가 있으나 주된 작업은 청구서를 찾아 선택하고 일괄 처리하는 것이다."},
+  {"id":"12","primary":"편집","alternatives":[],"reason":"장소와 시간, 메모를 바꾸고 기존 예약의 변경 사항을 저장한다."}
+]

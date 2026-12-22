@@ -1,0 +1,19 @@
+{
+  "name": "framepick-web-check",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local Playwright and Lighthouse checks for Framepick",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "ipaddr.js": "2.5.0",
+    "lighthouse": "12.8.2",
+    "playwright": "1.66.0",
+    "puppeteer-core": "24.43.1"
+  },
+  "scripts": {
+    "browser": "playwright install chromium",
+    "test": "node --test tests/site-*.mjs tests/test_proposal.cjs tests/test_ai_proposal.cjs"
+  }
+}

@@ -1,0 +1,10 @@
+group,gold,before,after,count
+calculator,0,0,0,8
+calculator,0,1,0,4
+calculator,0,1,1,2
+filter,1,0,0,1
+filter,1,1,1,4
+navigation,0,0,0,3
+other,0,0,0,6
+search,0,0,0,3
+search,0,1,1,1

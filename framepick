@@ -1,0 +1,932 @@
+#!/usr/bin/env python3
+"""Import screenshots or audit a URL via the local Framepick API."""
+
+import argparse
+import http.client
+import json
+import math
+import mimetypes
+import os
+import secrets
+import sys
+import time
+import webbrowser
+from pathlib import Path
+
+
+def local_port():
+    raw = os.environ.get("FRAMEPICK_PORT", "4699")
+    if not raw.isdecimal() or len(raw) > 5 or not 1 <= int(raw) <= 65535:
+        raise ValueError("FRAMEPICK_PORT 값을 확인하세요.")
+    return int(raw)
+
+
+def request(port, path, data=None, mime="application/json", *, timeout=150):
+    client = http.client.HTTPConnection("127.0.0.1", port, timeout=timeout)
+    try:
+        client.request(
+            "GET" if data is None else "POST",
+            path,
+            body=data,
+            headers={"Content-Type": mime, "X-Framepick": "local"},
+        )
+        r = client.getresponse()
+        v = json.load(r)
+        if not isinstance(v, dict):
+            raise http.client.HTTPException("Framepick 응답 형식을 확인하세요.")
+        if r.status not in (200, 202):
+            # FastAPI validation errors can contain the full submitted URL.
+            detail = v.get("detail")
+            if not isinstance(detail, str):
+                detail = f"요청에 실패했습니다 (HTTP {r.status})."
+            raise ValueError(detail)
+        return v
+    finally:
+        client.close()
+
+
+def printable(value):
+    return "".join(c if c.isprintable() else " " for c in str(value))
+
+
+def show_learning(learning):
+    mode = printable(learning.get("mode") or "unknown")
+    label = {
+        "primary": "학습 모델만",
+        "assist": "Qwen 기본, 학습 모델 참고",
+        "hybrid": "학습 모델과 Qwen 결합",
+    }.get(mode, "기타")
+    category = printable(learning.get("category") or "미판정")
+    print(f"학습 모델 분류 {category} · 모드 {label} ({mode})")
+    if learning.get("siglipId"):
+        print(
+            "웹 분류 모델",
+            printable(learning.get("model") or "SigLIP"),
+            "·",
+            printable(learning["siglipId"]),
+        )
+    if learning.get("qwen"):
+        print("Qwen 분류", printable(learning["qwen"]))
+    matches = learning.get("neighbors") or []
+    if not matches:
+        print("비교할 유사 화면이 없습니다.")
+        return
+    print("유사 화면 · 유사도는 두 화면이 닮은 정도이며 분류 확률과 다릅니다.")
+    for rank, screen in enumerate(matches[:3], start=1):
+        title = printable(screen.get("title") or "제목 없음")
+        category = printable(screen.get("category") or "미판정")
+        similarity = screen.get("similarity")
+        score = "—"
+        if isinstance(similarity, (float, int)) and math.isfinite(similarity):
+            score = f"{similarity:.1%}"
+        print(f"  {rank}. {title} · {category} · 유사도 {score}")
+
+
+def show_semantic(learning):
+    info = learning.get("semantic")
+    matches = info.get("matches") if isinstance(info, dict) else None
+    rows = []
+    if isinstance(matches, list):
+        for item in matches[:3]:
+            if not isinstance(item, dict):
+                continue
+            category = item.get("category")
+            score = item.get("similarity")
+            if (
+                isinstance(category, str)
+                and category
+                and type(score) in (int, float)
+                and -1 <= score <= 1
+            ):
+                rows.append(f"{printable(category)} {score:.4f}")
+    if not rows:
+        print("이미지·텍스트 비교 결과가 없습니다.")
+        return
+    prompts = info.get("prompts")
+    count = f" · 설명 {prompts}개" if type(prompts) is int and prompts > 0 else ""
+    print(f"이미지·텍스트 비교{count} · 유형별 평균 코사인 유사도")
+    print("  " + " · ".join(rows))
+    print("분류 확률이 아니며, 가장 유사한 유형과 최종 분류는 다를 수 있습니다.")
+    if info.get("weight") == 0:
+        print("이 검사에서는 유사도를 분류에 반영하지 않았습니다.")
+
+
+def show_focus(learning):
+    info = learning.get("focus")
+    if not isinstance(info, dict) or type(info.get("modal")) is not bool:
+        print("모달 분리·대조 학습 결과가 없습니다.")
+        return
+    if info["modal"]:
+        print(
+            "활성 모달",
+            printable(info.get("foreground") or "미판정"),
+            "· 배경",
+            printable(info.get("background") or "미판정"),
+        )
+    else:
+        print("활성 모달 없음")
+    if info.get("reason") and (info["modal"] or info["reason"] != "활성 모달 없음"):
+        print(printable(info["reason"]))
+    if info.get("modelId"):
+        print("모달 분리·대조 학습 모델", printable(info["modelId"]))
+    if type(info.get("hardPairs")) is int:
+        print(f"대조 학습에 사용한 세 화면 조합 {info['hardPairs']:,}개")
+    rows = info.get("secondary")
+    if isinstance(rows, list) and rows:
+        print("부가 유형별 점수 · 분류 확률과 다릅니다.")
+        for row in rows:
+            if (
+                isinstance(row, dict)
+                and isinstance(row.get("category"), str)
+                and all(
+                    type(row.get(k)) in (int, float) and math.isfinite(row[k])
+                    for k in ("score", "threshold")
+                )
+            ):
+                print(
+                    f"  {printable(row['category'])} {row['score']:.4f} · 기준 {row['threshold']:.4f}"
+                )
+
+
+ROLE_NAMES = {
+    "button": "버튼",
+    "link": "링크",
+    "input": "입력란",
+    "toggle": "토글",
+    "image": "이미지",
+    "card": "카드",
+    "list": "목록",
+    "heading": "제목",
+    "navigation": "탐색 메뉴",
+    "other": "기타",
+}
+
+
+def show_interactions(learning):
+    info = learning.get("interactions")
+    if not isinstance(info, dict) or not isinstance(info.get("items"), list):
+        print("상호작용 분석 결과가 없습니다.")
+        return
+    events = {
+        "focus": "포커스 이동",
+        "hover": "마우스 올리기",
+        "details": "상세 내용 펼치기",
+    }
+    scopes = {
+        "nav": "탐색 메뉴",
+        "dialog": "대화상자",
+        "form": "양식",
+        "main": "본문",
+        "header": "머리말",
+        "footer": "바닥글",
+        "aside": "사이드바",
+        "body": "문서",
+    }
+    origins = {"page": "연결을 끊은 원본", "replica": "복사본"}
+    rows = [
+        r
+        for r in info["items"]
+        if isinstance(r, dict)
+        and isinstance(r.get("event"), str)
+        and r["event"] in events
+    ]
+    print("상호작용 실험 모델", printable(info.get("modelId") or ""))
+    if type(info.get("trainingCount")) is int:
+        print(f"공개 사용자 시연으로 학습한 행동 {info['trainingCount']:,}건")
+    print(
+        "새 부가 유형 분류기 ·",
+        "적용 · 유형 변경"
+        if info.get("applied") is True
+        else "기존 유형과 일치"
+        if info.get("enabled")
+        else "미적용",
+    )
+    groups = info.get("fieldGroups")
+    observed = groups.get("purpose") if isinstance(groups, dict) else None
+    if (
+        not rows
+        and info.get("enabled")
+        and not (
+            isinstance(observed, dict) and isinstance(observed.get("observation"), dict)
+        )
+    ):
+        print("탐색한 조작이 없어 화면과 DOM 정보만 사용했습니다.")
+    if type(info.get("screens")) is int:
+        print(f"부가 유형 학습 화면 {info['screens']:,}장")
+    personal = info.get("personalSuggestions")
+    if isinstance(personal, list):
+        suggestions = [
+            f"{printable(row['category']).strip()} {row['score']:.3f}"
+            for row in personal
+            if isinstance(row, dict)
+            and isinstance(row.get("category"), str)
+            and row["category"]
+            and type(row.get("score")) in (float, int)
+            and 0 <= row["score"] <= 1
+        ]
+        if suggestions:
+            count = (
+                f" ({info['personalCount']:,}건)"
+                if type(info.get("personalCount")) is int
+                else ""
+            )
+            print(
+                f"내 시연 기반 추천{count} · 자동 반영 안 함 · "
+                + " · ".join(suggestions)
+            )
+    candidates = info.get("reviewCandidates")
+    if isinstance(candidates, list):
+        names = [printable(k) for k in candidates if isinstance(k, str) and k][:2]
+        if names:
+            print("검토할 부가 유형 (미확정) ·", " · ".join(names))
+    setting = info.get("settings")
+    if (
+        isinstance(setting, dict)
+        and (
+            setting.get("candidate") is True
+            or (isinstance(candidates, list) and "설정" in candidates)
+        )
+        and all(
+            type(setting.get(k)) in (int, float) and 0 <= setting[k] <= 1
+            for k in ("score", "threshold")
+        )
+    ):
+        tag = "후보" if setting.get("candidate") else "판정 보류"
+        print(
+            f"필터·환경설정 {tag} · 점수 {setting['score']:.4f} / 기준 {setting['threshold']:.4f} (정답 확률 아님)"
+        )
+        groups = info.get("fieldGroups")
+        if isinstance(groups, dict) and isinstance(groups.get("facets"), list):
+            facets = [printable(v) for v in groups["facets"][:13] if isinstance(v, str)]
+            if facets:
+                print("화면에서 확인한 항목 ·", " · ".join(facets))
+    groups = info.get("fieldGroups")
+    if isinstance(groups, dict):
+        choice = groups.get("choices")
+        if isinstance(choice, dict):
+            n, m = choice.get("groups"), choice.get("options")
+            if type(n) is int and type(m) is int and 0 < n * 2 <= m <= 96:
+                print(f"단일 선택 항목 {n}개 · 선택지 {m}개")
+        task = groups.get("purpose")
+        if isinstance(task, dict) and isinstance(task.get("description"), str):
+            print("추정 작업 ·", printable(task["description"]))
+            if isinstance(setting, dict) and all(
+                type(v) in (int, float) and math.isfinite(v)
+                for v in (
+                    setting.get("threshold"),
+                    task.get("previous"),
+                    setting.get("score"),
+                )
+            ):
+                prior = task.get("beforeOperation")
+                if type(prior) not in (int, float) or not math.isfinite(prior):
+                    prior = task["previous"]
+                if (
+                    not setting.get("candidate")
+                    and isinstance(candidates, list)
+                    and "설정" in candidates
+                ):
+                    print("설정 판정을 보류하고 추가 검토 목록에 남겼습니다.")
+                elif prior >= setting["threshold"] > setting[
+                    "score"
+                ] and not setting.get("candidate"):
+                    print("별도 설정 후보에서 제외했습니다.")
+                elif task["previous"] < setting["threshold"] <= setting["score"]:
+                    print("설정 후보로 추가했습니다.")
+            effect = task.get("observation")
+            if isinstance(effect, dict):
+                evidence = []
+                if effect.get("panel") is True:
+                    evidence.append("접혀 있던 영역이 열림")
+                elif effect.get("expanded") is True:
+                    evidence.append("선택 영역이 펼쳐짐")
+                if effect.get("selected") is True:
+                    evidence.append("선택 상태가 바뀜")
+                if effect.get("removed") is True:
+                    evidence.append("조작한 요소가 사라짐")
+                for key, title in (
+                    ("controls", "조작 요소"),
+                    ("options", "선택 항목"),
+                    ("links", "링크"),
+                    ("results", "목록·본문 요소"),
+                    ("rows", "하위 요소"),
+                ):
+                    count = effect.get(key)
+                    if (
+                        type(count) is int
+                        and 0 < abs(count) <= 100
+                        and (key != "rows" or not evidence)
+                    ):
+                        change = "나타남" if count > 0 else "사라짐"
+                        evidence.append(f"{title} {abs(count)}개가 {change}")
+                if not evidence and effect.get("marker") is True:
+                    evidence.append("표시 상태가 바뀜")
+                print(
+                    "연결 차단 후 관찰 ·",
+                    " · ".join(evidence) or "뚜렷한 변화 없음",
+                    "(서버 처리 미확인)",
+                )
+        if groups.get("truncated") is True:
+            print(
+                "입력 요소 탐색 한도에 도달해 보조 영역을 추가 확인했습니다. 일부 항목이 빠졌을 수 있습니다."
+            )
+        pending = groups.get("unverified")
+        if isinstance(pending, dict):
+            kinds = {
+                "collapsed": "접이식 영역",
+                "focusable": "포커스 이동이 가능한 항목",
+                "pointer": "포인터가 바뀌는 항목",
+            }
+            hints = [
+                f"{name} {pending[key]}개"
+                for key, name in kinds.items()
+                if type(pending.get(key)) is int and 0 < pending[key] <= 48
+            ]
+            if hints:
+                print("직접 확인할 항목 ·", " · ".join(hints))
+    if learning.get("stableVote"):
+        print("모든 응답에서 대표 유형이 같아 Qwen 호출 생략")
+    ms = info.get("ms")
+    elapsed = f" · {ms}ms" if type(ms) in (int, float) and math.isfinite(ms) else ""
+    print(f"Playwright 탐색 {len(rows)}건{elapsed}")
+    for i, row in enumerate(rows, 1):
+        origin = origins.get(
+            str(row.get("origin")),
+            "복사본" if info.get("mode") == "offline-replay" else "출처 미확인",
+        )
+        role = ROLE_NAMES.get(str(row.get("role")), "기타")
+        scope = scopes.get(str(row.get("scope")), "기타")
+        details = []
+        delta = row.get("delta")
+        if isinstance(delta, dict):
+            if delta.get("focus") == 1:
+                details.append("포커스 획득")
+            elif delta.get("focus") == -1:
+                details.append("포커스 해제")
+            if delta.get("expanded") == 1:
+                details.append("펼쳐짐")
+            elif delta.get("expanded") == -1:
+                details.append("접힘")
+            if delta.get("style"):
+                details.append("스타일 변경")
+            for key, label in (("revealed", "나타남"), ("hidden", "숨김")):
+                if type(delta.get(key)) is int and delta[key] > 0:
+                    details.append(f"{delta[key]:,}개 {label}")
+            if not details:
+                details.append(
+                    "변화 감지" if delta.get("changed") else "관찰된 변화 없음"
+                )
+        else:
+            details.append("변화 확인 불가")
+        if row.get("restored") is False:
+            details.append("원상 복구 미확인")
+        if (
+            isinstance(row.get("task"), str)
+            and row["task"]
+            and type(row.get("score")) in (int, float)
+            and 0 <= row["score"] <= 1
+        ):
+            details.append(
+                f"예상 작업 · {printable(row['task']).strip()} {row['score']:.3f}"
+            )
+        else:
+            details.append("작업 미판정")
+        operation = {"CLICK": "클릭", "TYPE": "입력", "SELECT": "선택"}.get(
+            str(row.get("operation"))
+        )
+        if operation:
+            details.append("예상 조작 · " + operation)
+        if isinstance(row.get("next"), str) and row["next"]:
+            details.append("예상 다음 화면 · " + printable(row["next"]).strip())
+        print(
+            f"  {i}. {events[row['event']]} · {scope}의 {role} · {origin} · "
+            + " · ".join(details)
+        )
+
+
+def show_objects(learning):
+    info = learning.get("objects")
+    if not isinstance(info, dict) or not isinstance(info.get("items"), list):
+        print("UI 객체·모달 전후 비교 결과가 없습니다.")
+        return
+    print("UI 객체·모달 전후 비교 모델", printable(info.get("modelId") or ""))
+    for key, title in (
+        ("positiveCount", "부가 유형 학습의 양성 레이블"),
+        ("detectorCount", "학습한 UI 객체"),
+    ):
+        if type(info.get(key)) is int:
+            print(f"{title} {info[key]:,}개")
+    names = ROLE_NAMES
+    for row in info["items"]:
+        if not isinstance(row, dict):
+            continue
+        role = row.get("role")
+        score = row.get("score")
+        box = row.get("box")
+        if not (
+            isinstance(role, str)
+            and type(score) in (int, float)
+            and 0 <= score <= 1
+            and isinstance(box, list)
+            and len(box) == 4
+            and all(type(v) in (int, float) and 0 <= v <= 1 for v in box)
+            and min(box[2:]) > 0
+        ):
+            continue
+        dom = row.get("domRoles")
+        observed = (
+            [names[r] for r in dom if isinstance(r, str) and r in names]
+            if isinstance(dom, list)
+            else []
+        )
+        prefix = ("브라우저 " + " / ".join(observed) + " · 모델 ") if observed else ""
+        print(f"  {prefix}{names.get(role, '기타')} · 점수 {score:.4f} · 위치 {box}")
+    t = info.get("transition")
+    if not isinstance(t, dict):
+        return
+    reasons = {
+        "unverified": "이전 화면과 같은 페이지인지 확인하지 못했습니다.",
+        "missing": "이전 화면이 없습니다.",
+        "not-modal": "활성 모달이 없습니다.",
+        "not_modal": "활성 모달이 없습니다.",
+        "invalid": "비교에 필요한 정보가 올바르지 않습니다.",
+        "no_modal": "활성 모달이 없습니다.",
+        "already_modal": "첫 화면부터 모달이 열려 있었습니다.",
+        "insufficient_content": "이전 화면에 내용이 충분하지 않습니다.",
+        "low_detail": "화면의 세부 요소를 구분하기 어렵습니다.",
+        "obscured": "비교에 필요한 부분이 가려져 있습니다.",
+        "frame_changed": "프레임이 변경되었습니다.",
+        "response_error": "페이지 응답에 문제가 있습니다.",
+        "invalid_final": "최종 화면을 확인하지 못했습니다.",
+        "layout_changed": "화면 구성이 달라졌습니다.",
+        "url_changed": "페이지 주소가 변경되었습니다.",
+        "timing": "캡처 간격이 비교 조건과 맞지 않습니다.",
+        "unchanged": "두 캡처 간에 변화가 없습니다.",
+        "unavailable": "비교할 자료가 없습니다.",
+    }
+    if t.get("compared") and t.get("available"):
+        print(
+            "이전 배경 ·",
+            printable(t.get("before") or "미판정"),
+            "→ 모달 ·",
+            printable(t.get("after") or "미판정"),
+        )
+    else:
+        print(
+            "모달 전후 비교 생략 ·",
+            reasons.get(str(t.get("reason")), "비교 조건을 충족하지 못했습니다."),
+        )
+    if (
+        t.get("available")
+        and type(t.get("gapMs")) in (int, float)
+        and math.isfinite(t["gapMs"])
+        and t["gapMs"] >= 0
+    ):
+        print(f"캡처 간격 {t['gapMs']}ms")
+    if (
+        t.get("compared")
+        and type(t.get("changed")) in (int, float)
+        and 0 <= t["changed"] <= 1
+    ):
+        print(f"축소한 모달 영역에서 바뀐 픽셀 {t['changed']:.1%}")
+    if type(t.get("ms")) in (int, float) and math.isfinite(t["ms"]):
+        print(f"전환 분석에 추가로 걸린 시간 {t['ms']}ms")
+
+
+def show_intent(learning):
+    info = learning.get("intent")
+    if not isinstance(info, dict) or type(info.get("modal")) is not bool:
+        print("모달 목적·부가 유형 개선 결과가 없습니다.")
+        return
+    names = {
+        "acknowledge": "안내 확인",
+        "consent": "동의·거부",
+        "preferences": "세부 설정",
+        "authentication": "로그인·인증",
+        "input": "정보 입력",
+        "navigation": "경로 선택",
+        "other": "기타",
+    }
+    purpose = info.get("purpose")
+    name = names.get(purpose) if isinstance(purpose, str) else None
+    print("모달 목적", (name or "미판정") if info["modal"] else "해당 없음")
+    score = info.get("confidence")
+    if info["modal"] and name and type(score) in (int, float) and 0 <= score <= 1:
+        print(f"목적 판정 점수 {score:.4f} / 1")
+    if info.get("modelId"):
+        print("모달 목적·부가 유형 개선 모델", printable(info["modelId"]))
+    for key, title in (
+        ("trainingCount", "학습 화면"),
+        ("modalCount", "행동 목적 예시"),
+        ("reviewedCount", "부가 유형을 재검토한 화면"),
+    ):
+        if type(info.get(key)) is int:
+            print(f"{title} {info[key]:,}장")
+
+
+def show_regions(learning):
+    info = learning.get("regions")
+    if not isinstance(info, dict) or not isinstance(info.get("items"), list):
+        print("영역별 분석 결과가 없습니다.")
+        return
+    print("영역별 분석", printable(info.get("modelId") or ""))
+    if type(info.get("activeCount")) is int:
+        print(f"검토 후 추가 학습한 화면 {info['activeCount']:,}장")
+    if all(type(info.get(k)) is int for k in ("frames", "shadows")):
+        print(f"iframe {info['frames']}개 · Shadow DOM {info['shadows']}개")
+    for row in info["items"]:
+        if not isinstance(row, dict) or not row.get("kind"):
+            continue
+        name = printable(row["kind"])
+        source = printable(row.get("source") or "기타")
+        category = printable(row.get("category") or "미판정")
+        print(
+            f"  {'주 영역 · ' if row.get('primary') else ''}{name} ({source}) · {category}"
+        )
+    score = info.get("uncertainty")
+    if type(score) in (int, float) and 0 <= score <= 1:
+        print(f"불확실성 {score:.4f} · 1에 가까울수록 판정이 어렵습니다.")
+    if info.get("review"):
+        print(
+            "검토 추천 · 웹 검사 기록에서 대표 유형을 확인하세요. 수정은 재학습 후 기존 개인화 모델에만 반영됩니다."
+        )
+
+
+def show_result(record, *, verify_ai=False):
+    result = record["result"]
+    device = "모바일" if record["device"] == "mobile" else "데스크톱"
+    title = printable(record.get("title") or "웹 화면")
+    print(f"{title} · {device} · HTTP {result['status']} · {record['elapsed_ms']}ms")
+    learning = result.get("learning")
+    classifier = "최종 화면 유형" if learning else "Qwen 화면 유형"
+    if verify_ai:
+        check = result.get("crossCheck") or {}
+        primary = printable(result.get("category") or "미판정")
+        other = printable(check.get("category") or "미판정")
+        verdict = {
+            "agree": "일치",
+            "disagree": "불일치 · 검토 필요",
+        }.get(check.get("status"), "교차 확인 불가")
+        print(f"{classifier} {primary} · 교차 후보 {other} · {verdict}")
+    elif result.get("category"):
+        print(classifier, printable(result["category"]))
+        if isinstance(result.get("categories"), list):
+            extras = [
+                printable(name)
+                for name in result["categories"]
+                if name != result["category"]
+            ]
+            print("부가 유형", " · ".join(extras) or "없음")
+        elif record.get("multiLabel"):
+            print("부가 유형 분석 실패")
+    if record.get("interactions"):
+        show_interactions(learning or {})
+    if record.get("objects"):
+        show_objects(learning or {})
+    if record.get("intent"):
+        show_intent(learning or {})
+    if record.get("regions"):
+        show_regions(learning or {})
+    if record.get("focus"):
+        show_focus(learning or {})
+    if record.get("semantic"):
+        show_semantic(learning or {})
+    if learning:
+        show_learning(learning)
+    if dom := result.get("dom"):
+        print(
+            f"DOM 제목 {dom['headings']}개 · 대체 텍스트 속성 누락 "
+            f"{dom['missingAlt']}개 · 가로 넘침 {dom['overflow']}px"
+        )
+    if keyboard := result.get("keyboard"):
+        print(
+            f"Tab 이동 {keyboard['checked']}회 · 초점 표시 재확인 {keyboard['unmarked']}회"
+        )
+    if scores := result.get("lighthouse"):
+
+        def score(key):
+            return scores[key] if scores.get(key) is not None else "—"
+
+        print(
+            f"Lighthouse 성능 {score('performance')} · "
+            f"접근성 {score('accessibility')} · SEO {score('seo')}"
+        )
+    if match := result.get("assertion"):
+        print(
+            "문구 확인" if match["passed"] else "문구 불일치", printable(match["text"])
+        )
+    if result.get("warning"):
+        print("주의", printable(result["warning"]))
+    issues = result.get("issues", [])
+    print(f"확인할 항목 {len(issues)}개")
+    for item in issues:
+        print(printable(f"  [{item['source']}] {item['title']} ({item['count']}건)"))
+
+
+def poll(port, record_id, args):
+    # A 202 response only contains the summary, even for a fast completion.
+    deadline = time.monotonic() + args.timeout
+    previous = None
+    while True:
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError
+        row = request(port, f"/api/sites/{record_id}", timeout=min(remaining, 150))
+        if row.get("id") != record_id:
+            raise ValueError("요청한 검사 번호와 응답이 다릅니다.")
+        if row.get("status") in ("done", "failed", "canceled"):
+            return row
+        if row.get("status") not in ("queued", "running"):
+            raise ValueError("알 수 없는 검사 상태입니다.")
+        stage = row.get("stage")
+        if stage and stage != previous and not args.json:
+            print(printable(stage), file=sys.stderr, flush=True)
+        previous = stage
+        time.sleep(max(0, min(0.5, deadline - time.monotonic())))
+
+
+def check_options(argv):
+    parser = argparse.ArgumentParser(
+        prog=f"{Path(sys.argv[0]).name} check",
+        allow_abbrev=False,
+        description="실행 중인 Framepick으로 웹 화면을 검사합니다. Ctrl+C로 취소합니다.",
+        epilog="종료 코드 0 완료, 1 검사 또는 HTTP 오류, 2 인자 오류, "
+        "3 기대 문구 불일치, 124 시간 초과, 130 취소",
+    )
+    parser.add_argument("url", metavar="URL", help="검사할 HTTP(S) 주소")
+    parser.add_argument(
+        "--allow-local", action="store_true", help="지정한 로컬 개발 서버 허용"
+    )
+    parser.add_argument("--mobile", action="store_true", help="모바일 크기로 검사")
+    parser.add_argument("--quick", action="store_true", help="Lighthouse 생략")
+    parser.add_argument("--no-ai", action="store_true", help="로컬 AI 유형 추정 생략")
+    parser.add_argument(
+        "--verify-ai",
+        action="store_true",
+        help="AI 화면 유형을 한 번 더 분류해 교차 확인",
+    )
+    parser.add_argument(
+        "--multi-label",
+        action="store_true",
+        help="별도 모델로 대표 유형과 부가 유형을 최대 두 개까지 추정",
+    )
+    parser.add_argument(
+        "--siglip",
+        action="store_true",
+        help="SigLIP 웹 모델로 다중 유형 추정 (--multi-label 포함)",
+    )
+    parser.add_argument(
+        "--semantic",
+        action="store_true",
+        help="SigLIP으로 화면과 유형별 설명의 유사도 비교 (--siglip 포함)",
+    )
+    parser.add_argument(
+        "--focus",
+        action="store_true",
+        help="활성 모달과 배경을 분리하고 대조 학습 모델로 부가 유형을 독립 판정 (--semantic 포함)",
+    )
+    parser.add_argument(
+        "--regions",
+        action="store_true",
+        help="본문, iframe, Shadow DOM 등 영역별 분석과 검토 추천 (--focus 포함)",
+    )
+    parser.add_argument(
+        "--intent",
+        action="store_true",
+        help="모달 목적·부가 유형 개선 모델 사용 (--regions 포함)",
+    )
+    parser.add_argument(
+        "--objects",
+        action="store_true",
+        help="실험 모델로 UI 객체와 모달이 나타나기 전후의 화면 비교 (--intent 포함)",
+    )
+    parser.add_argument(
+        "--interactions",
+        action="store_true",
+        help="상호작용·부가 유형 재학습 실험 모델로 Playwright 오프라인 탐색 분석 (--objects 포함)",
+    )
+    parser.add_argument(
+        "--learned-only",
+        action="store_true",
+        help="Qwen 없이 학습 모델로만 분류하고 유사 화면 검색",
+    )
+    parser.add_argument(
+        "--expect", metavar="TEXT", help="화면에 표시될 문구 (최대 120자)"
+    )
+    parser.add_argument(
+        "--timeout",
+        type=float,
+        default=900,
+        metavar="SEC",
+        help="접수 후 대기 제한 시간 (기본 900초)",
+    )
+    parser.add_argument("--json", action="store_true", help="결과를 JSON으로 출력")
+    parser.add_argument(
+        "--open", action="store_true", help="완료 후 로컬 검사 기록 열기"
+    )
+    args = parser.parse_args(argv)
+    if args.interactions:
+        args.objects = True
+    if args.objects:
+        args.intent = True
+    if args.intent:
+        args.regions = True
+    if args.regions:
+        args.focus = True
+    if args.focus:
+        args.semantic = True
+    if args.semantic:
+        args.siglip = True
+    if args.siglip and (args.verify_ai or args.no_ai):
+        option = next(
+            "--" + key
+            for key in (
+                "interactions",
+                "objects",
+                "intent",
+                "regions",
+                "focus",
+                "semantic",
+                "siglip",
+            )
+            if getattr(args, key)
+        )
+        parser.error(
+            f"{option} 옵션은 --verify-ai 또는 --no-ai와 함께 사용할 수 없습니다."
+        )
+    if args.multi_label and (args.verify_ai or args.no_ai):
+        parser.error(
+            "--multi-label은 --verify-ai 또는 --no-ai와 함께 사용할 수 없습니다."
+        )
+    if args.learned_only and (args.verify_ai or args.no_ai):
+        parser.error(
+            "--learned-only는 --verify-ai 또는 --no-ai와 함께 사용할 수 없습니다."
+        )
+    if args.verify_ai and args.no_ai:
+        parser.error("--verify-ai와 --no-ai는 함께 사용할 수 없습니다.")
+    if not math.isfinite(args.timeout) or args.timeout <= 0:
+        parser.error("--timeout은 0보다 큰 초 단위 숫자여야 합니다.")
+    if args.expect is not None and not 1 <= len(args.expect.strip()) <= 120:
+        parser.error("--expect 문구는 1~120자로 입력하세요.")
+    if not 1 <= len(args.url) <= 2048:
+        parser.error("주소는 1~2048자로 입력하세요.")
+    return args
+
+
+def check_site(argv):
+    args = check_options(argv)
+    payload = {
+        "url": args.url,
+        "device": "mobile" if args.mobile else "desktop",
+        "allowLocal": args.allow_local,
+        "full": not args.quick,
+        "useAI": not args.no_ai,
+        "expectText": (args.expect or "").strip(),
+    }
+    if args.verify_ai:
+        payload["verifyAI"] = True
+    if args.learned_only:
+        payload["learnedOnly"] = True
+    if args.multi_label or args.siglip:
+        payload["multiLabel"] = True
+    if args.siglip:
+        payload["siglip"] = True
+    if args.semantic:
+        payload["semantic"] = True
+    if args.focus:
+        payload["focus"] = True
+    if args.regions:
+        payload["regions"] = True
+    if args.intent:
+        payload["intent"] = True
+    if args.objects:
+        payload["objects"] = True
+    if args.interactions:
+        payload["interactions"] = True
+    record_id = None
+    try:
+        port = local_port()
+        accepted = request(port, "/api/sites", json.dumps(payload).encode())
+        if type(accepted.get("id")) is not int or accepted["id"] <= 0:
+            raise ValueError("검사 번호를 확인할 수 없습니다.")
+        record_id = accepted["id"]
+        record = poll(port, record_id, args)
+        if record["status"] == "done":
+            result = record.get("result")
+            if not isinstance(result, dict) or not isinstance(
+                result.get("status"), int
+            ):
+                raise ValueError("웹 검사 결과가 없습니다.")
+            assertion = result.get("assertion")
+            if args.expect and (
+                not isinstance(assertion, dict)
+                or not isinstance(assertion.get("passed"), bool)
+            ):
+                raise ValueError("기대 문구의 확인 결과가 없습니다.")
+    except (KeyboardInterrupt, TimeoutError) as exc:
+        interrupted = isinstance(exc, KeyboardInterrupt)
+        message = (
+            "검사를 중단했습니다." if interrupted else "검사 대기 시간이 초과됐습니다."
+        )
+        if record_id:
+            try:
+                request(port, f"/api/sites/{record_id}/cancel", b"{}", timeout=3)
+            except (OSError, ValueError, http.client.HTTPException):
+                message += " 서버에서 취소 여부를 확인하세요."
+        else:
+            message += " 검사 번호를 받지 못했습니다. 웹 검사 기록을 확인하세요."
+        record = {
+            "id": record_id,
+            "status": "canceled" if interrupted else "timeout",
+            "error": message,
+        }
+    except (OSError, ValueError, http.client.HTTPException) as exc:
+        message = (
+            "Framepick을 실행한 뒤 다시 시도하세요."
+            if isinstance(exc, ConnectionRefusedError)
+            else f"Framepick 요청 실패. {exc}"
+        )
+        record = {"id": record_id, "status": "failed", "error": message}
+
+    status = record["status"]
+    if args.json:
+        print(json.dumps(record, ensure_ascii=False))
+    elif status != "done":
+        print(printable(record.get("error") or record.get("stage")), file=sys.stderr)
+    if status != "done":
+        return {"timeout": 124, "canceled": 130}.get(status, 1)
+    link = f"http://127.0.0.1:{port}/?page=web&run={record_id}"
+    if not args.json:
+        show_result(record, verify_ai=args.verify_ai)
+        print(link)
+    if args.open:
+        webbrowser.open(link)
+    if args.expect and not result["assertion"]["passed"]:
+        return 3
+    return int(result["status"] >= 400)
+
+
+def run():
+    if sys.argv[1:2] == ["check"]:
+        return check_site(sys.argv[2:])
+    parser = argparse.ArgumentParser(
+        description="로컬 Framepick에 UI 화면을 추가합니다.",
+        epilog="웹 검사 도움말은 ./framepick check --help 로 확인하세요.",
+    )
+    parser.add_argument("files", nargs="+", type=Path, metavar="IMAGE")
+    parser.add_argument("--board", help="기존 보드 이름")
+    parser.add_argument(
+        "--open", action="store_true", help="마지막 화면을 브라우저로 엽니다."
+    )
+    args = parser.parse_args()
+    port = local_port()
+    board = None
+    if args.board:
+        board = next(
+            (
+                b["id"]
+                for b in request(port, "/api/library")["boards"]
+                if b["title"] == args.board
+            ),
+            None,
+        )
+        if board is None:
+            raise ValueError("보드를 먼저 만들어 주세요.")
+    url = None
+    errors = 0
+    for p in args.files:
+        try:
+            if not p.is_file() or p.stat().st_size > 20 * 1024**2:
+                raise ValueError("20MB 이하의 이미지 파일을 확인하세요.")
+            suffix = p.suffix.lower()
+            if suffix not in {".png", ".jpg", ".jpeg", ".webp"}:
+                raise ValueError("PNG, JPG, WebP 파일만 지원합니다.")
+            name = "".join(
+                c if c.isprintable() and c not in '"\\' else "_" for c in p.name
+            )
+            boundary = "Framepick" + secrets.token_hex(16)
+            form = f"--{boundary}\r\n"
+            if board is not None:
+                form += f'Content-Disposition: form-data; name="boardId"\r\n\r\n{board}\r\n--{boundary}\r\n'
+            form += f'Content-Disposition: form-data; name="file"; filename="{name}"\r\nContent-Type: {mimetypes.guess_type(name)[0]}\r\n\r\n'
+            v = request(
+                port,
+                "/api/import",
+                form.encode() + p.read_bytes() + f"\r\n--{boundary}--\r\n".encode(),
+                f"multipart/form-data; boundary={boundary}",
+            )
+            url = f"http://127.0.0.1:{port}/?screen={v['id']}"
+            print("기존 화면" if v["duplicate"] else "추가 완료", p.name, url)
+        except ValueError as e:
+            errors += 1
+            print(p.name, e, file=sys.stderr)
+    if args.open and url:
+        webbrowser.open(url)
+    return int(errors > 0)
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(run())
+    except (OSError, ValueError, http.client.HTTPException) as e:
+        sys.exit(f"실행 중인 Framepick과 파일을 확인하세요. {e}")

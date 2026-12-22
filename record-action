@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+umask 077
+root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ ! -x "$root/.venv/bin/python" ]; then
+  printf '%s\n' '먼저 ./setup.sh와 ./setup-web.sh를 실행하세요.' >&2
+  exit 1
+fi
+exec "$root/.venv/bin/python" "$root/site_demonstrations.py" "$@"
