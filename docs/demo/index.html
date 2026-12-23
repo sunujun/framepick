@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Side B · Records</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.45 system-ui, sans-serif; color: #211f20; }
+    header { background: #211f20; color: white; }
+    header div, main { width: min(100% - 40px, 1140px); margin: auto; }
+    header div { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+    strong { font-size: 22px; letter-spacing: -1px; }
+    h1 { margin: 24px 0 16px; font-size: clamp(24px, 4vw, 36px); letter-spacing: -1px; }
+    button { font: inherit; color: inherit; white-space: nowrap; border: 1px solid #dad7d8; border-radius: 7px; padding: 8px 14px; background: white; }
+    .filters {
+      display: flex;
+      gap: 8px;
+      /* 모바일 가로 넘침 재현용입니다. 두 번째 검사 전에 nowrap을 wrap으로 바꾸세요. */
+      flex-wrap: nowrap;
+    }
+    article { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 24px 16px; margin: 24px 0; }
+    figure { margin: 0; }
+    figure div { position: relative; isolation: isolate; aspect-ratio: 1; background: var(--ink); color: white; font: italic 21px Georgia, serif; padding: 12px; overflow: hidden; }
+    figure div::after { content: ""; position: absolute; z-index: -1; width: 90%; aspect-ratio: 1; top: 31%; left: 17%; border-radius: 50%; background: repeating-radial-gradient(#151515 0 3px, #343434 4px 5px); }
+    figcaption { display: flex; justify-content: space-between; margin-top: 8px; font-size: 14px; }
+    small { color: #605b5a; }
+  </style>
+</head>
+<body>
+  <header><div><strong>◎ Side B</strong><span>Bag (0)</span></div></header>
+  <main>
+    <h1>Records for “Ambient”</h1>
+    <!-- 레이아웃과 키보드 이동을 확인하는 정적 예제입니다. 실제 필터링은 하지 않습니다. -->
+    <div class="filters">
+      <button>Vinyl ×</button>
+      <button>Genre ⌄</button>
+      <button>Price ⌄</button>
+      <button>Year ⌄</button>
+      <button>Relevance ⌄</button>
+    </div>
+    <article>
+      <figure><div style="--ink:#99484a">Nocturne</div><figcaption><b>Nocturne</b>$20</figcaption><small>M. Reed · 1998</small></figure>
+      <figure><div style="--ink:#869749">Underwater</div><figcaption><b>Underwater</b>$23</figcaption><small>Fine Tones · 1999</small></figure>
+      <figure><div style="--ink:#4f9250">Blues</div><figcaption><b>Blues</b>$26</figcaption><small>Maui · 2000</small></figure>
+      <figure><div style="--ink:#447a99">Gale</div><figcaption><b>Gale</b>$29</figcaption><small>Hill Co. · 2001</small></figure>
+      <figure><div style="--ink:#684897">Salt Flats</div><figcaption><b>Salt Flats</b>$32</figcaption><small>Bryne · 2002</small></figure>
+      <figure><div style="--ink:#954665">Afterlight</div><figcaption><b>Afterlight</b>$35</figcaption><small>M. Reed · 2003</small></figure>
+    </article>
+  </main>
+</body>
+</html>
