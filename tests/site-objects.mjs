@@ -330,3 +330,43 @@ test("audit persists a validated delayed modal only when enabled", async (t) => 
   assert.ok(!(await readdir(normalDir)).includes("before.png"));
   assert.ok(!hits.includes("/clicked"));
 });
+
+test("replaced child documents retry only with the entire embed masked", async () => {
+  const calls = [];
+  const locator = (s) => s;
+  const page = {
+    frames: () => [{ locator }, { locator }],
+    locator,
+    screenshot: async (options) => {
+      calls.push(options);
+      if (calls.length === 1)
+        throw new Error(
+          "NotAllowedError: Sharing constructed stylesheets in multiple documents is not allowed",
+        );
+      return Buffer.from("masked");
+    },
+  };
+  let fallback = 0;
+  const result = await maskedCapture(page, false, true, () => {
+    fallback++;
+  });
+  assert.equal(result.toString(), "masked");
+  assert.equal(fallback, 1);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[0].mask[0], calls[1].mask[0]);
+  assert.match(calls[1].mask[0], /textarea/);
+  assert.equal(calls[1].mask[1], "iframe,frame");
+  calls.length = 0;
+  await assert.rejects(
+    maskedCapture(page, true, true),
+    /constructed stylesheets/,
+  );
+  assert.equal(calls.length, 1);
+  await assert.rejects(
+    maskedCapture({
+      ...page,
+      screenshot: () => Promise.reject(new Error("capture timeout")),
+    }),
+    /capture timeout/,
+  );
+});

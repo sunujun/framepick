@@ -138,7 +138,10 @@ def env():
         "FRAMEPICK_PORT",
         "FRAMEPICK_TRACKING_PORT",
     )
-    return {key: os.environ[key] for key in keys if key in os.environ}
+    clean = {key: os.environ[key] for key in keys if key in os.environ}
+    if os.environ.get("FRAMEPICK_INTERACTIONS_MODEL") in ("v7", "v7.1", "v8", "v8.1"):
+        clean["FRAMEPICK_FRAME_FIELDS"] = "1"
+    return clean
 
 
 @lru_cache(maxsize=1)
@@ -253,6 +256,8 @@ def history_url(data):
                 4838,
                 4839,
                 4840,
+                4841,
+                4842,
                 int(os.environ.get("FRAMEPICK_TRACKING_PORT", "4807")),
                 int(os.environ.get("FRAMEPICK_PORT", "4699")),
                 9222,
@@ -860,6 +865,51 @@ def analyze(data, stop, stage):
                 result["warning"]
                 + " 학습 모델 분류와 유사 화면 검색을 완료하지 못했습니다."
             ).strip()
+    relation = None
+    skip_for_relation = False
+    keep_review = False
+    if (
+        pred is not None
+        and expanded is not None
+        and full_vectors
+        and object_info
+        and focus_info
+        and not focus_info["modal"]
+        and isinstance(source_dom, dict)
+        and getattr(data, "interactions", False)
+        and isinstance(observation, dict)
+        and observation.get("mode") == "offline-observe"
+        and not stop.is_set()
+        and not data.verifyAI
+        and (AUTO_LEARNED or data.learnedOnly)
+    ):
+        try:
+            joint_params = interaction_model.current().params
+            model = joint_params.get("joint")
+            if model is not None:
+                context = {
+                    **source_dom,
+                    "fieldGroups": field_groups,
+                    "objects": object_data,
+                    "interactions": observation,
+                }
+                relation = interaction_model.joint.predict(
+                    model, context, full_vectors[0]
+                )
+                _, skip_for_relation = interaction_model.joint.primary(
+                    relation, model[1], pred.category
+                )
+                # A correlated agreement can repeat a weak initial guess. Retain the
+                # original hybrid vote when it would otherwise be bypassed.
+                if (
+                    joint_params.get("keep_review")
+                    and skip_for_relation
+                    and relation["primary"] == pred.category
+                ):
+                    keep_review = True
+                    skip_for_relation = False
+        except _AI_ERRORS:
+            relation = None
     use_early = (
         pred is not None and pred.decisive and AUTO_LEARNED and not data.verifyAI
     )
@@ -884,7 +934,13 @@ def analyze(data, stop, stage):
             stable_vote = "roles" in params and interaction_model.roles.invariant(pred)
         except _AI_ERRORS:
             pass
-    if can_qwen and not use_early and not stable_vote and not stop.is_set():
+    if (
+        can_qwen
+        and not use_early
+        and not stable_vote
+        and not skip_for_relation
+        and not stop.is_set()
+    ):
         stage("로컬 Qwen 4B로 화면 유형 분류 중")
         try:
             if compact_size:
@@ -910,7 +966,27 @@ def analyze(data, stop, stage):
         else:
             # Cross-check compares the two original Qwen modes, independent of the learned vote.
             mode = "assist"
+        if relation is not None:
+            previous = result["category"]
+            updated, _ = interaction_model.joint.primary(relation, model[1], previous)
+            if keep_review and qwen:
+                updated = previous
+                relation["retainedReview"] = True
+            relation.update(
+                previous=previous,
+                final=updated,
+                changed=updated != previous,
+                skippedQwen=bool(
+                    can_qwen and not use_early and not stable_vote and skip_for_relation
+                ),
+            )
+            result["category"] = updated
         result["learning"] = pred.display(mode, qwen)
+        if mode == "primary" and relation is not None and relation["changed"]:
+            # The learned-only API and the similar-screen panel show the same
+            # final class. Keep the original image-only vote for diagnostics.
+            result["learning"]["preRelationCategory"] = pred.category
+            result["learning"]["category"] = result["category"]
         if stable_vote:
             result["learning"]["stableVote"] = True
         if expanded is not None:
@@ -975,6 +1051,7 @@ def analyze(data, stop, stage):
                         result["categories"],
                         focus_info["modal"],
                         demo_origin(data, result),
+                        **({"relation": relation} if relation is not None else {}),
                         **(
                             {
                                 "field_groups": field_groups,

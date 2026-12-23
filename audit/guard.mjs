@@ -125,6 +125,8 @@ async function policy(
     4838,
     4839,
     4840,
+    4841,
+    4842,
     Number(trackingPort),
     9222,
     9229,

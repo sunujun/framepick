@@ -1,3 +1,4 @@
+import { fieldGroups } from "./field-groups.mjs";
 // This pass is observational. It reads viewport geometry and structural roles,
 // never text, labels, field values, URLs, attributes containing IDs or cookies.
 const budget = 360,
@@ -490,7 +491,83 @@ function structured(counts) {
   };
 }
 
-export async function regions(page) {
+// Clip each rectangle to the visible portion of every ancestor. Check the
+// centre in the parent as well, since a banner can cover just one radio.
+async function childFields(frame, box, offsets) {
+  const result = await frame.evaluate(fieldGroups, false);
+  const [l, t, r, b] = box.clip;
+  let rows = [];
+  for (const item of result.items.slice(0, 96)) {
+    const [x, y, w, h] = item.box;
+    const left = Math.round(1000 * Math.max(l, box.x + (x * box.w) / 1000));
+    const top = Math.round(1000 * Math.max(t, box.y + (y * box.h) / 1000));
+    const right = Math.round(
+      1000 * Math.min(r, box.x + ((x + w) * box.w) / 1000),
+    );
+    const bottom = Math.round(
+      1000 * Math.min(b, box.y + ((y + h) * box.h) / 1000),
+    );
+    if (right <= left || bottom <= top) continue;
+    rows.push({ ...item, box: [left, top, right - left, bottom - top] });
+  }
+  while (rows.length && frame.parentFrame()) {
+    const parent = frame.parentFrame();
+    const pos = await offsets.get(parent);
+    const el = await frame.frameElement();
+    try {
+      const points = rows.map(({ box: [x, y, w, h] }) => [
+        ((x + w / 2) / 1000 - pos.x) / pos.w,
+        ((y + h / 2) / 1000 - pos.y) / pos.h,
+      ]);
+      const mask = await el.evaluate(
+        (node, coords) =>
+          coords.map(([u, v]) => {
+            const x = u * innerWidth,
+              y = v * innerHeight;
+            for (let p = node; p; p = p.getRootNode().host) {
+              if (p.getRootNode().elementFromPoint(x, y) !== p) return false;
+            }
+            return true;
+          }),
+        points,
+      );
+      rows = rows.filter((_, i) => mask[i] === true);
+    } finally {
+      await el.dispose().catch(() => {});
+    }
+    frame = parent;
+  }
+  return { rows, truncated: result.truncated };
+}
+
+function mergeFields(groups, parts) {
+  // Keep the existing top-level IDs and allocate a separate space per child.
+  const used = new Set(
+    groups.items.map((item) => item.choiceGroup).filter(Number.isInteger),
+  );
+  let next = 1;
+  for (const { rows, truncated } of parts) {
+    const ids = new Map();
+    if (truncated) groups.truncated = true;
+    for (const item of rows) {
+      if (groups.items.length === 96) {
+        groups.truncated = true;
+        return;
+      }
+      if (Number.isInteger(item.choiceGroup)) {
+        if (!ids.has(item.choiceGroup)) {
+          while (used.has(next)) next++;
+          ids.set(item.choiceGroup, next++);
+        }
+        item.choiceGroup = ids.get(item.choiceGroup);
+      }
+      groups.items.push(item);
+    }
+  }
+}
+
+export async function regions(page, groups = null) {
+  const collected = [];
   const start = performance.now();
   const unit = { x: 0, y: 0, w: 1, h: 1, clip: [0, 0, 1, 1] };
   const offsets = new Map([[page.mainFrame(), Promise.resolve(unit)]]);
@@ -539,7 +616,7 @@ export async function regions(page) {
   const work = page
     .frames()
     .slice(0, maxFrames + 1)
-    .map(async (frame) => {
+    .map(async (frame, order) => {
       const box = await locate(frame);
       if (!box || performance.now() - start >= budget) return;
       const child = frame !== page.mainFrame();
@@ -589,6 +666,10 @@ export async function regions(page) {
             : 0,
         items,
       });
+      if (child && groups && performance.now() - start < budget) {
+        const fields = await childFields(frame, box, offsets);
+        collected[order] = fields;
+      }
     });
   let timer;
   try {
@@ -601,6 +682,7 @@ export async function regions(page) {
   } finally {
     clearTimeout(timer);
   }
+  if (groups) mergeFields(groups, collected.filter(Boolean));
   const items = out.flatMap((x) => x.items);
   const rank = (i) =>
     i.blocking

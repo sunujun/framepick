@@ -1,0 +1,3 @@
+# Optional. Only the v7 / v7.1 trainer uses scikit-learn's alpha parameter.
+-r requirements.txt
+scikit-learn==1.10.0

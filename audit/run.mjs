@@ -187,7 +187,13 @@ export async function audit(data, dir, stage = () => {}) {
         : null;
     const targets = groups?.targets;
     if (groups) delete groups.targets;
-    const parts = data.regions === true ? await regions(page) : undefined;
+    const parts =
+      data.regions === true
+        ? await regions(
+            page,
+            process.env.FRAMEPICK_FRAME_FIELDS === "1" ? groups : null,
+          )
+        : undefined;
     if (process.env.FRAMEPICK_AUDIT_REFERENCE === "1")
       await writeFile(join(dir, "tree.html"), await page.content(), {
         mode: 0o600,
@@ -210,7 +216,11 @@ export async function audit(data, dir, stage = () => {}) {
       );
     // Mask rendered values, including JS-populated fields in child frames.
     // Empty controls showing a placeholder can keep that hint in the capture.
-    const screenshot = await maskedCapture(page, false, compare);
+    const screenshot = await maskedCapture(page, false, compare, () => {
+      warning.push(
+        "내장 화면의 입력값을 개별적으로 가릴 수 없어 모든 내장 화면을 가렸습니다.",
+      );
+    });
     const objects = compare
       ? await finishObjects(
           page,

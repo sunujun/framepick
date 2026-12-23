@@ -1815,7 +1815,19 @@ const complete = {
     Object.assign(runs[0].result.learning.interactions, {
       reviewCandidates: ["설정"],
       settings: { score: 0.27, threshold: 0.285, candidate: false },
+      relations: {
+        description: "목록 조건 조정",
+        nearResults: 2,
+        responseEvents: 3,
+        resultChanges: 1,
+        changed: true,
+        previous: "랜딩",
+        final: "목록",
+        skippedQwen: true,
+      },
       fieldGroups: {
+        choices: { groups: 1, options: 3 },
+        choiceAnalysis: { groups: 1, options: 3 },
         purpose: {
           description: "검색어 입력",
           previous: 0.31,
@@ -1825,6 +1837,24 @@ const complete = {
     });
     await p.reload();
     await has(".wc-interactions", "설정 판정을 보류");
+    await has(".wc-interactions", "단일 선택 항목 1개 · 선택지 3개");
+    await has(".wc-interactions", "한 조건으로 계산했습니다.");
+    await has(".wc-interactions", "결과 영역 주변의 조작 요소 2개");
+    await has(".wc-interactions", "결과 영역 변화 1건");
+    await has(".wc-interactions", "대표 유형을 랜딩에서 목록 유형으로");
+    await has(".wc-interactions", "Qwen 호출을 생략했습니다.");
+    Object.assign(runs[0].result.learning.interactions.relations, {
+      changed: false,
+      skippedQwen: false,
+      retainedReview: true,
+    });
+    await p.reload();
+    await has(".wc-interactions", "Qwen으로 다시 확인했습니다.");
+    assert.doesNotMatch(
+      await p.locator(".wc-interactions").innerText(),
+      /Qwen 호출을 생략|대표 유형을 랜딩에서/,
+    );
+    await has(".wc-interactions", "입력 영역만 본 추정");
     await has(".wc-interactions", "링크 1개가 사라짐");
     assert.doesNotMatch(
       await p.locator(".wc-interactions").innerText(),

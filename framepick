@@ -201,6 +201,32 @@ def show_interactions(learning):
         if info.get("enabled")
         else "미적용",
     )
+    relation = info.get("relations")
+    if isinstance(relation, dict) and isinstance(relation.get("description"), str):
+        print("영역과 조작으로 추정한 작업 ·", printable(relation["description"]))
+        if relation.get("changed") is True and all(
+            isinstance(relation.get(k), str) for k in ("previous", "final")
+        ):
+            print(
+                "대표 유형 조정 ·",
+                printable(relation["previous"]),
+                "→",
+                printable(relation["final"]),
+            )
+        for k, label in (
+            ("nearResults", "결과 영역 주변의 조작 요소"),
+            ("responseEvents", "반응 관찰"),
+            ("resultChanges", "결과 영역 변화"),
+        ):
+            n = relation.get(k)
+            if type(n) is int and 0 <= n <= 1024:
+                print(label, n)
+        if relation.get("retainedReview") is True:
+            print(
+                "두 모델의 판정이 일치했지만 첫 판정이 불확실해 Qwen으로 다시 확인했습니다."
+            )
+        if relation.get("skippedQwen") is True:
+            print("영역 모델의 판정 기준을 충족해 Qwen 호출을 생략했습니다.")
     groups = info.get("fieldGroups")
     observed = groups.get("purpose") if isinstance(groups, dict) else None
     if (
@@ -267,9 +293,23 @@ def show_interactions(learning):
             n, m = choice.get("groups"), choice.get("options")
             if type(n) is int and type(m) is int and 0 < n * 2 <= m <= 96:
                 print(f"단일 선택 항목 {n}개 · 선택지 {m}개")
+                analysis = groups.get("choiceAnalysis")
+                if (
+                    isinstance(analysis, dict)
+                    and analysis.get("groups") == n
+                    and analysis.get("options") == m
+                ):
+                    print(
+                        "같은 묶음에서 하나만 고를 수 있는 선택지는 한 조건으로 계산했습니다."
+                    )
         task = groups.get("purpose")
         if isinstance(task, dict) and isinstance(task.get("description"), str):
-            print("추정 작업 ·", printable(task["description"]))
+            print(
+                "입력 영역만 본 추정 ·"
+                if isinstance(relation, dict)
+                else "추정 작업 ·",
+                printable(task["description"]),
+            )
             if isinstance(setting, dict) and all(
                 type(v) in (int, float) and math.isfinite(v)
                 for v in (
@@ -278,7 +318,9 @@ def show_interactions(learning):
                     setting.get("score"),
                 )
             ):
-                prior = task.get("beforeOperation")
+                before = task.get("beforeChoice")
+                changed = type(before) in (int, float) and math.isfinite(before)
+                prior = before if changed else task.get("beforeOperation")
                 if type(prior) not in (int, float) or not math.isfinite(prior):
                     prior = task["previous"]
                 if (
@@ -291,7 +333,11 @@ def show_interactions(learning):
                     "score"
                 ] and not setting.get("candidate"):
                     print("별도 설정 후보에서 제외했습니다.")
-                elif task["previous"] < setting["threshold"] <= setting["score"]:
+                elif (
+                    (before if changed else task["previous"])
+                    < setting["threshold"]
+                    <= setting["score"]
+                ):
                     print("설정 후보로 추가했습니다.")
             effect = task.get("observation")
             if isinstance(effect, dict):

@@ -772,12 +772,25 @@ def test_interactions_implies_objects(api, applied, json_only):
             "ms": 724,
             "reviewCandidates": ["도구\x1b", "설정", None, 12],
             "settings": {"score": 0.27, "threshold": 0.285, "candidate": False},
+            "relations": {
+                "description": "목록 조건 조정",
+                "changed": True,
+                "previous": "랜딩",
+                "final": "목록",
+                "nearResults": 2,
+                "responseEvents": 3,
+                "resultChanges": 1,
+                "skippedQwen": applied,
+                "retainedReview": not applied,
+            },
             "fieldGroups": {
+                "choices": {"groups": 1, "options": 3},
+                "choiceAnalysis": {"groups": 1, "options": 3},
                 "purpose": {
                     "description": "검색어 입력",
                     "previous": 0.31,
                     "observation": {"links": -1, "results": 2, "removed": True},
-                }
+                },
             },
             "items": [
                 {
@@ -832,6 +845,14 @@ def test_interactions_implies_objects(api, applied, json_only):
             x in proc.stdout
             for x in (
                 "interaction-v1",
+                "단일 선택 항목 1개 · 선택지 3개",
+                "한 조건으로 계산했습니다.",
+                "영역과 조작으로 추정한 작업 · 목록 조건 조정",
+                "대표 유형 조정 · 랜딩 → 목록",
+                "결과 영역 주변의 조작 요소 2",
+                "Qwen 호출을 생략했습니다."
+                if applied
+                else "Qwen으로 다시 확인했습니다.",
                 "학습한 행동 4,621건",
                 "3,134장",
                 "724ms",

@@ -11,7 +11,12 @@ const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const blocked = (parts) =>
   parts.items.some((i) => i.kind === "dialog" && i.blocking);
 
-export function maskedCapture(page, early = false, strict = false) {
+export async function maskedCapture(
+  page,
+  early = false,
+  strict = false,
+  onFallback,
+) {
   const fields = strict
     ? "input:not([type=hidden]),textarea,select,[contenteditable]:not([contenteditable=false]),[role=textbox],[role=searchbox]"
     : [
@@ -19,13 +24,33 @@ export function maskedCapture(page, early = false, strict = false) {
         "input:not([type=hidden],[type=button],[type=submit],[type=reset],[type=image],[type=checkbox],[type=radio],:placeholder-shown)",
         "textarea:not(:placeholder-shown),select,[contenteditable]:not([contenteditable=false])",
       ].join(",");
-  return page.screenshot({
+  const options = {
     timeout: early ? 1100 : 6500,
     animations: strict ? "allow" : "disabled",
     caret: "hide",
     maskColor: "#b7bcca",
     mask: page.frames().map((f) => f.locator(fields)),
-  });
+  };
+  try {
+    return await page.screenshot(options);
+  } catch (error) {
+    // After a frame replaces its document, the cached mask stylesheet may
+    // fail to attach. Keep the input mask and cover all embedded documents.
+    if (
+      early ||
+      page.frames().length < 2 ||
+      !String(error?.message).includes(
+        "Sharing constructed stylesheets in multiple documents",
+      )
+    )
+      throw error;
+    const bytes = await page.screenshot({
+      ...options,
+      mask: [page.locator(fields), page.locator("iframe,frame")],
+    });
+    onFallback?.();
+    return bytes;
+  }
 }
 
 // Keep references in a handle in the original JS execution context. A reload,

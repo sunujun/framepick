@@ -1062,14 +1062,48 @@ export function mountSites(
     if (restored === false) desc.push("원상 복구 미확인");
     return desc.join(" · ");
   }
+  function relationEvidence(r) {
+    if (!r || typeof r.description !== "string") return "";
+    const metrics = [];
+    for (const [key, label, unit] of [
+      ["nearResults", "결과 영역 주변의 조작 요소", "개"],
+      ["responseEvents", "반응 관찰", "건"],
+      ["resultChanges", "결과 영역 변화", "건"],
+    ]) {
+      const n = r[key];
+      if (Number.isInteger(n) && n >= 0 && n <= 1024)
+        metrics.push(label + " " + n + unit);
+    }
+    const change =
+      r.changed === true &&
+      typeof r.previous === "string" &&
+      typeof r.final === "string"
+        ? "<p>대표 유형을 " +
+          h(r.previous) +
+          "에서 <strong>" +
+          h(r.final) +
+          "</strong> 유형으로 조정했습니다.</p>"
+        : "";
+    const fallback =
+      r.retainedReview === true
+        ? "<p>두 모델의 판정이 일치했지만 첫 판정이 불확실해 Qwen으로 다시 확인했습니다.</p>"
+        : r.skippedQwen === true
+          ? "<p>영역 모델의 판정 기준을 충족해 Qwen 호출을 생략했습니다.</p>"
+          : "";
+    return `<div class="wc-task"><p>영역과 조작으로 추정한 작업 · <strong>${h(r.description)}</strong></p>
+      ${change}${metrics.length ? "<p>" + metrics.join(" · ") + "</p>" : ""}
+      <p><small>가까운 요소를 함께 분석했습니다. 화면 변화만으로 작업 완료 여부는 알 수 없습니다.</small></p>${fallback}</div>`;
+  }
   function taskEvidence(info) {
     const task = info.fieldGroups?.purpose;
     const e = task?.observation;
     const setting = info.settings;
     if (!task || !setting || typeof task.description !== "string") return "";
-    const prior = Number.isFinite(task.beforeOperation)
-      ? task.beforeOperation
-      : task.previous;
+    const prior = Number.isFinite(task.beforeChoice)
+      ? task.beforeChoice
+      : Number.isFinite(task.beforeOperation)
+        ? task.beforeOperation
+        : task.previous;
     const pending =
       setting.candidate !== true &&
       Array.isArray(info.reviewCandidates) &&
@@ -1080,7 +1114,9 @@ export function mountSites(
       setting.score < setting.threshold &&
       !setting.candidate;
     const positive =
-      setting.candidate === true && task.previous < setting.threshold;
+      setting.candidate === true &&
+      (Number.isFinite(task.beforeChoice) ? task.beforeChoice : task.previous) <
+        setting.threshold;
     if (!e && !omitted && !setting.candidate && !pending) return "";
     const deltas = [];
     if (e?.panel) deltas.push("접혀 있던 영역이 열림");
@@ -1117,7 +1153,7 @@ export function mountSites(
         : positive
           ? "설정 후보로 추가했습니다."
           : "기존 후보 판정을 유지했습니다.";
-    return `<div class="wc-task"><p>추정 작업 · <strong>${h(task.description)}</strong><br><small>${explanation}</small></p>
+    return `<div class="wc-task"><p>${info.relations ? "입력 영역만 본 추정" : "추정 작업"} · <strong>${h(task.description)}</strong><br><small>${explanation}</small></p>
       ${e ? "<p>연결 차단 후 관찰 · " + (deltas.join(" · ") || "뚜렷한 변화 없음") + "<br><small>임시 화면에서 한 항목만 시험했습니다. 서버 처리 결과는 확인할 수 없습니다.</small></p>" : ""}
     </div>`;
   }
@@ -1154,7 +1190,11 @@ export function mountSites(
           choice.groups +
           "개 · 선택지 " +
           choice.options +
-          "개</p>"
+          "개</p>" +
+          (info.fieldGroups?.choiceAnalysis?.groups === choice.groups &&
+          info.fieldGroups.choiceAnalysis.options === choice.options
+            ? "<p>같은 묶음에서 하나만 고를 수 있는 선택지는 한 조건으로 계산했습니다.</p>"
+            : "")
         : "";
     const pending = info.fieldGroups?.unverified;
     const possible = [
@@ -1211,7 +1251,7 @@ export function mountSites(
       <p>공개 화면과 시연 자료로 작업을 추정하고, Playwright로 화면 반응을 확인했습니다.</p>
       <p>새 부가 유형 분류기 · ${info.applied === true ? "적용 · 유형 변경" : info.enabled ? "기존 유형과 일치" : "미적용 · 기존 결과 유지"}${Number.isInteger(info.screens) ? " · 학습 화면 " + val(info.screens) + "장" : ""}</p>
       ${candidates.length ? "<p>검토할 부가 유형 · " + h(candidates.join(" · ")) + "<br><small>현재 화면에서 독립적으로 할 수 있는 작업인지 확인하세요. 자동 분류에는 반영하지 않았습니다.</small></p>" : ""}
-      ${choiceNote}${taskEvidence(info)}
+      ${relationEvidence(info.relations)}${choiceNote}${taskEvidence(info)}
       ${info.fieldGroups?.truncated === true ? "<p>페이지가 길어 입력 요소 일부가 빠졌을 수 있습니다. 화면에 보이는 보조 영역을 추가로 확인했습니다.</p>" : ""}
       ${possible.length ? "<p>직접 확인할 항목 · " + possible.join(" · ") + "<br><small>같은 모양의 요소를 묶었습니다. 각 항목의 동작은 다를 수 있습니다.</small></p>" : ""}
       ${showSetting ? `<p>필터·환경설정 ${setting.candidate ? "후보" : "판정 보류"} · 점수 ${setting.score.toFixed(4)} / 기준 ${setting.threshold.toFixed(4)}<br><small>같은 화면에서 필터 여러 개나 표시 방식을 직접 바꿀 수 있는지 확인하세요. 이 점수는 정답 확률이 아닙니다.</small></p>` : ""}

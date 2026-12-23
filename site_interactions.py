@@ -2,6 +2,7 @@
 
 import hashlib
 import io
+import os
 import zipfile
 import zlib
 from dataclasses import dataclass
@@ -11,9 +12,11 @@ import numpy as np
 from PIL import Image
 
 import screen_search as base
+import site_choices as choices
 import site_context as context
 import site_controls as family
 import site_fields as fields
+import site_joint as joint
 import site_objects as objects
 import site_operation as operation
 import site_purpose as purpose
@@ -21,7 +24,11 @@ import site_roles as roles
 import site_siglip as vision
 import site_workflows as workflows
 
-MODEL = objects.MODEL.with_name("interaction-web-v6.2.npz")
+# Preview runs may opt in to an advisory model. Never accept a path here.
+_variant = os.environ.get("FRAMEPICK_INTERACTIONS_MODEL", "v6.2")
+if _variant not in ("v6.2", "v7", "v7.1", "v8", "v8.1"):
+    _variant = "v6.2"
+MODEL = objects.MODEL.with_name(f"interaction-web-{_variant}.npz")
 LABELS = base.LABELS
 ROLES = objects.ROLES
 OPS = ("CLICK", "TYPE", "SELECT")
@@ -297,6 +304,7 @@ class Model:
         *,
         field_groups=None,
         full_vector=None,
+        relation=None,
     ):
         if not isinstance(obs, dict) or obs.get("mode") != "offline-observe":
             raise ValueError("조작 관찰 결과가 없습니다.")
@@ -359,6 +367,53 @@ class Model:
                                     float(role_model["control_limits"][family.SETTING]),
                                     task,
                                 )
+                            if "choices" in params:
+                                (
+                                    control[family.SETTING],
+                                    group_info["choiceAnalysis"],
+                                ) = choices.refine(
+                                    params["choices"],
+                                    ev,
+                                    field_groups,
+                                    groups,
+                                    control[family.SETTING],
+                                    float(role_model["control_limits"][family.SETTING]),
+                                    task,
+                                )
+                            if "joint" in params:
+                                try:
+                                    if relation is None:
+                                        relation = joint.predict(
+                                            params["joint"],
+                                            {
+                                                **ev,
+                                                "objects": obj,
+                                                "interactions": obs,
+                                                "fieldGroups": field_groups,
+                                            },
+                                            vectors[0],
+                                        )
+                                    (
+                                        control[family.SETTING],
+                                        group_info["choiceAnalysis"],
+                                    ) = joint.refine(
+                                        relation,
+                                        params["joint"][1],
+                                        control[family.SETTING],
+                                        float(
+                                            role_model["control_limits"][family.SETTING]
+                                        ),
+                                        task,
+                                    )
+                                except (
+                                    ValueError,
+                                    TypeError,
+                                    KeyError,
+                                    IndexError,
+                                    ArithmeticError,
+                                ):
+                                    # Keep the independent legacy settings score on malformed relation data.
+                                    relation = None
                             group_info["purpose"] = task
             raw, limit = family.merge(raw, limit, previous, control, role_model)
         elif "controls" in params:
@@ -422,13 +477,15 @@ class Model:
                 "threshold": round(float(limit[family.SETTING]), 5),
                 "candidate": "설정" in candidate[1:],
             }
+        if relation is not None and "joint" in params:
+            info["relations"] = relation
         return info, selected
 
 
 def load(raw, parent):
     with np.load(io.BytesIO(raw), allow_pickle=False) as f:
         if (
-            int(f["version"]) not in (1, 2, 3, 4, 5, 6, 7)
+            int(f["version"]) not in (1, 2, 3, 4, 5, 6, 7, 8, 9)
             or str(f["parent"]) != parent
             or str(f["encoder"]) != vision.signature()
             or tuple(f["labels"]) != LABELS
@@ -549,7 +606,22 @@ def load(raw, parent):
             p["workflows"] = extra
         if int(f["version"]) == 3:
             p["controls"] = family.load(f)
-        if int(f["version"]) == 7:
+        if int(f["version"]) == 9:
+            if bool(p["enabled"]):
+                raise ValueError(
+                    "영역 관계 모델의 부가 후보는 자동 확정할 수 없습니다."
+                )
+            p["joint"] = joint.load(f)
+            if "joint_keep_review" in f:
+                flag = f["joint_keep_review"]
+                if flag.shape != () or flag.dtype.kind != "b":
+                    raise ValueError("재검토 설정을 확인하세요.")
+                p["keep_review"] = bool(flag)
+        if int(f["version"]) == 8:
+            if bool(p["enabled"]):
+                raise ValueError("선택 묶음 모델은 검토 전용입니다.")
+            p["choices"] = choices.load(f)
+        if int(f["version"]) >= 7:
             p["operation"] = operation.load(f)
         if int(f["version"]) >= 6:
             p["purpose"] = purpose.load(f)
