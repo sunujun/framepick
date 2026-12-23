@@ -74,5 +74,82 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(r.score(calc, "after", True).fp, 2)
 
 
+class LaterModelTests(unittest.TestCase):
+    def test_recheck_is_the_same_cohort_and_uses_its_own_primary(self):
+        rows = r.read_rows("relations", 50)
+        expected = {
+            # Primary, full candidate, full auto, Qwen, mean, median, P90, FP.
+            "v62": (39, 25, 26, 17, 2104.76, 776.5, 4959, 8),
+            "v8": (39, 26, 26, 9, 1438.28, 683.5, 4785, 7),
+            "v81": (40, 27, 26, 12, 1631.52, 694.5, 4718, 7),
+        }
+        for key, values in expected.items():
+            with self.subTest(key=key):
+                result = r.predictions(rows, key)
+                primary = sum(int(x["primary_hit"]) for x in result)
+                self.assertEqual(
+                    (primary, r.exact(result, "pred"), r.exact(result, "auto")),
+                    values[:3],
+                )
+                self.assertEqual(r.timing(rows, key), values[3:7])
+                self.assertEqual(
+                    r.score(result, "pred", True), r.Counts(2, values[7], 5)
+                )
+                self.assertEqual(r.score(result, "auto", True), r.Counts(0, 1, 7))
+                self.assertEqual(r.score(result, "pred"), r.Counts(2, values[7] + 3, 6))
+
+        retained = [x for x in rows if x["retained"] == "1"]
+        changed = [x for x in rows if x["v8"] != x["v81"]]
+        self.assertEqual(len(retained), 3)
+        self.assertEqual(len(changed), 1)
+        self.assertIn(changed[0], retained)
+        self.assertEqual(r.paired_tasks(rows, expected), (45, [21, 23, 23]))
+        self.assertEqual(sum(x["a_setting"] != x["b_setting"] for x in rows), 5)
+
+    def test_qwen_savings_use_paired_screens_including_slowdowns(self):
+        rows = r.read_rows("relations", 50)
+        count, saved, total = r.qwen_savings(rows)
+        self.assertEqual((count, saved, total), (8, 33139, 33324))
+        self.assertEqual(r.pct(saved / total), "99.4%")
+
+    def test_unanswered_tasks_and_distinct_cohorts(self):
+        versions = ("v62", "v8")
+        for name, n, common, correct, fp, fn in [
+            ("relations_holdout", 34, (32, [17, 16]), 1, (6, 5), 0),
+            ("relations_probe", 41, (39, [16, 18]), 10, (7, 7), 2),
+        ]:
+            rows = r.read_rows(name, n)
+            self.assertEqual(r.paired_tasks(rows, versions), common)
+            for key, expected, errors in zip(versions, (23, 24), fp):
+                result = r.predictions(rows, key)
+                self.assertEqual(sum(int(x["primary_hit"]) for x in result), expected)
+                self.assertEqual(
+                    r.score(result, "pred", True), r.Counts(correct, errors, fn)
+                )
+                self.assertNotIn("v81", rows[0])
+
+    def test_choice_probe_is_separate_from_main_comparison(self):
+        rows = r.read_rows("choices", 50)
+        self.assertTrue(all(x["groups"] == "0" for x in rows))
+        for key, fp, mean in [("v62", 7, 2234.56), ("v7", 6, 2214.4)]:
+            result = r.predictions(rows, key)
+            self.assertEqual(r.score(result, "pred", True), r.Counts(6, fp, 7))
+            self.assertEqual(r.timing(rows, key)[:2], (18, mean))
+
+        probe = r.read_rows("choice_probe", 65)
+        self.assertEqual(r.binary_settings(probe, "v62"), r.Counts(3, 18, 2))
+        self.assertEqual(r.binary_settings(probe, "v7"), r.Counts(2, 16, 3))
+        grouped = [x for x in probe if x["groups"] == "1"]
+        self.assertEqual(len(grouped), 8)
+        self.assertEqual(r.binary_settings(grouped, "stripped"), r.Counts(0, 7, 0))
+        self.assertEqual(r.binary_settings(grouped, "v7"), r.Counts(0, 6, 0))
+        self.assertIsNone(r.binary_settings(grouped, "v7").recall)
+
+    def test_invalid_or_empty_primary_is_not_counted(self):
+        for value in ("", "|설정", "설정|설정", "도구|목록|편집|상세"):
+            with self.assertRaises(ValueError):
+                r.split_labels(value)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -2,11 +2,23 @@
 
 import csv
 from dataclasses import dataclass
+from math import ceil
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 HERE = Path(__file__).resolve().parent
-LABELS = {"설정", "편집", "도구", "목록", "대시보드", "랜딩", "상세"}
+LABELS = {
+    "설정",
+    "편집",
+    "도구",
+    "목록",
+    "대시보드",
+    "랜딩",
+    "상세",
+    "로그인",
+    "기타",
+    "캘린더",
+}
 FOCUS = {
     "calculator": "계산·변환",
     "filter": "필터",
@@ -125,8 +137,159 @@ def compare(name, title, version):
             describe(tag + " 설정 후보", score(rows, col, True))
 
 
+# The later models may change the primary label, including during a rerun.
+# Keep every version in the same row so regressions and syntax can be checked.
+VERSIONS = {"v62": "v6.2", "v7": "v7", "v71": "v7.1", "v8": "v8", "v81": "v8.1 재실행"}
+SERIES = {
+    "relations": ("영역 관계 · 첫 평가 및 동일 화면 재실행", 50, ("v62", "v8", "v81")),
+    "relations_holdout": ("영역 관계 · 보류 표본", 34, ("v62", "v8")),
+    "relations_probe": ("영역 관계 · 조작 중심 별도 표본", 41, ("v62", "v8")),
+    "choices": ("선택지 묶음 · 첫 평가", 50, ("v62", "v7")),
+}
+
+
+def read_rows(name, expected):
+    with (HERE / f"{name}.csv").open(encoding="utf-8", newline="") as source:
+        rows = list(csv.DictReader(source))
+    if len(rows) != expected:
+        raise ValueError(f"{name}의 표본 수가 {expected}개와 다릅니다.")
+    return rows
+
+
+def split_labels(cell):
+    primary, _, secondary = cell.partition("|")
+    if not primary or len(labels(cell)) > 3:
+        raise ValueError(f"잘못된 유형 조합 {cell!r}")
+    return primary, secondary
+
+
+def predictions(rows, version):
+    """Return secondary labels separately from the primary decision."""
+    result = []
+    for row in rows:
+        truth, gold = split_labels(row["gold"])
+        primary, candidate = split_labels(row[version])
+        auto = row[version + "_auto"]
+        auto_labels = labels(auto)
+        if primary in auto_labels or len(auto_labels) > 2:
+            raise ValueError("자동 확정한 부가 유형을 확인하세요.")
+        result.append(
+            {
+                "primary_hit": str(int(primary == truth)),
+                "gold": gold,
+                "pred": candidate,
+                "auto": auto,
+            }
+        )
+    return result
+
+
+def paired_tasks(rows, versions):
+    # Omitted predictions must not become negative votes. "0" is an answer.
+    keys = [v + "_task" for v in versions]
+    both = [r for r in rows if all(r[k] != "" for k in keys)]
+    return len(both), [sum(int(r[k]) for r in both) for k in keys]
+
+
+def timing(rows, version):
+    times = sorted(int(r[version + "_ms"]) for r in rows)
+    qwen = sum(int(r[version + "_qwen"]) for r in rows)
+    return qwen, mean(times), median(times), times[ceil(0.9 * len(times)) - 1]
+
+
+def qwen_savings(rows):
+    """Attribute the paired time difference to screens, not to individual calls."""
+    skipped = [r for r in rows if r["v62_qwen"] == "1" and r["v8_qwen"] == "0"]
+
+    def savings(group):
+        return sum(int(r["v62_ms"]) - int(r["v8_ms"]) for r in group)
+
+    return len(skipped), savings(skipped), savings(rows)
+
+
+def recent(name):
+    title, n, versions = SERIES[name]
+    rows = read_rows(name, n)
+    print(f"\n{title} · {n}곳")
+    for version in versions:
+        results = predictions(rows, version)
+        primary = sum(int(r["primary_hit"]) for r in results)
+        qwen, avg, mid, p90 = timing(rows, version)
+        print(
+            f"{VERSIONS[version]}   대표 {primary}/{n}   대표+후보 {exact(results, 'pred')}/{n}"
+            f"   대표+자동 {exact(results, 'auto')}/{n}"
+        )
+        print(
+            f"  Qwen {qwen}회   평균 {avg:,.2f} ms   중앙값 {mid:,} ms   P90 {p90:,} ms"
+        )
+        describe("부가 후보", score(results, "pred"))
+        describe("설정 후보", score(results, "pred", True))
+        describe("설정 자동 확정", score(results, "auto", True))
+
+    if name == "choices":
+        print(f"선택 묶음이 있는 화면 {sum(int(r['groups']) for r in rows)}곳")
+        return
+    common, counts = paired_tasks(rows, versions)
+    print(
+        "조작 목적 · 공통 응답",
+        "  ".join(
+            f"{VERSIONS[v]} {hits}/{common}" for v, hits in zip(versions, counts)
+        ),
+    )
+    if name == "relations":
+        old = timing(rows, "v62")[1]
+        new = timing(rows, "v8")[1]
+        print(f"첫 평가 평균 시간 변화 {new - old:+,.2f} ms ({new / old - 1:+.1%})")
+        count, saved, total = qwen_savings(rows)
+        print(
+            f"Qwen 호출을 생략한 {count}곳의 시간 단축 합계 "
+            f"{saved:,} / {total:,} ms ({pct(saved / total if total else None)})"
+        )
+        retained = sum(int(r["retained"]) for r in rows)
+        print(f"v8.1에서 재검토를 복구한 화면 {retained}곳")
+        for rater in ("a", "b"):
+            totals = sum(int(r[rater + "_setting"]) for r in rows)
+            hits = [
+                sum(
+                    int(r[rater + "_setting"])
+                    for r in rows
+                    if "설정" in labels(split_labels(r[v])[1])
+                )
+                for v in ("v62", "v8")
+            ]
+            print(
+                f"판독 {rater.upper()} 기준 설정 검출   v6.2 {hits[0]}/{totals}   v8 {hits[1]}/{totals}"
+            )
+
+
+def choice_probe():
+    rows = read_rows("choice_probe", 65)
+    grouped = [r for r in rows if r["groups"] == "1"]
+    print("\n선택지 묶음 · 별도 65곳 · Qwen 제외")
+    for version in ("v62", "v7", "v71"):
+        times = [float(r[version + "_ms"]) for r in rows]
+        describe(
+            VERSIONS[version] + f" 평균 {mean(times):,.2f} ms",
+            binary_settings(rows, version),
+        )
+    print(f"묶음이 있는 {len(grouped)}곳 · 같은 v7에서 묶음 정보 유무만 비교")
+    for version, title in (("stripped", "제거"), ("v7", "유지")):
+        describe(title, binary_settings(grouped, version))
+
+
+def binary_settings(rows, version):
+    flags = {"0": "", "1": "설정"}
+    return score(
+        [{"gold": flags[r["gold"]], "pred": flags[r[version]]} for r in rows],
+        "pred",
+    )
+
+
 def main():
     print("세 숫자는 순서대로 정답(TP) / 오탐(FP) / 누락(FN)입니다.")
+    for name in SERIES:
+        recent(name)
+    choice_probe()
     compare("initial", "첫 평가", "v6")
     compare("replay", "두 번째 표본 재평가", "v6.2")
     rows = load("focused")
