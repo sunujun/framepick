@@ -14,6 +14,7 @@ import tempfile
 import threading
 import time
 from collections import Counter
+from contextlib import contextmanager
 from pathlib import Path
 from typing import Literal, get_args
 
@@ -28,6 +29,7 @@ from pydantic import (
 )
 
 import adaptive_review
+import inference_lease
 import verify_pass
 from model_config import BINARY, profile
 from review_checks import check_display
@@ -563,16 +565,17 @@ def _post(address, body, timeout=155):
 _state = threading.Lock()
 _serial = threading.Lock()
 _process = None
+_lease = None
 _directory = None
 _idle = None
 _previous_image = None
 
 
 def _stop_locked():
-    global _directory, _process, _idle, _previous_image
+    global _directory, _process, _idle, _previous_image, _lease
     _previous_image = None
     if _idle:
-        _idle.cancel()
+        _idle.set()
         _idle = None
     if _process is not None:
         if _process.poll() is None:
@@ -587,6 +590,24 @@ def _stop_locked():
         _directory.cleanup()
         _directory = None
 
+    if _lease is not None:
+        _lease.close()
+        _lease = None
+
+
+@contextmanager
+def reserve_for_comparison(data, checkpoint=lambda: None):
+    """Never interrupt an active review. A waiting comparison can be cancelled."""
+    while not _serial.acquire(timeout=0.1):
+        checkpoint()
+    try:
+        checkpoint()
+        shutdown()
+        with inference_lease.acquire(data, checkpoint):
+            yield
+    finally:
+        _serial.release()
+
 
 def shutdown():
     with _state:
@@ -596,30 +617,41 @@ def shutdown():
 def _release():
     global _idle
 
-    def expire():
-        with _state:
-            if _idle is timeout:
-                _stop_locked()
+    stop = threading.Event()
+    deadline = time.monotonic() + 180
 
-    timeout = threading.Timer(180, expire)
-    timeout.daemon = True
+    def expire():
+        # Relinquish an idle server early when a separate CLI process needs RAM.
+        while not stop.wait(0.5):
+            if time.monotonic() >= deadline or inference_lease.comparison_pending(
+                inference_lease.library()
+            ):
+                with _state:
+                    if _idle is stop:
+                        _stop_locked()
+                return
+
     with _state:
-        if _process is not None:
-            _idle = timeout
-            timeout.start()
+        if _process is None and _lease is not None:
+            # A launch failed before Popen returned a handle.
+            _stop_locked()
+        elif _process is not None:
+            _idle = stop
+            threading.Thread(target=expire, daemon=True).start()
 
 
 def _launch(cancel):
-    global _directory, _process, _idle
+    global _directory, _process, _idle, _lease
     if not status()["ready"]:
         raise RuntimeError(status()["message"])
     with _state:
         if _idle:
-            _idle.cancel()
+            _idle.set()
             _idle = None
         if _process is not None and _process.poll() is None:
             return Path(_directory.name) / "vl.sock"
         _stop_locked()
+        _lease = inference_lease.acquire(inference_lease.library())
         _directory = tempfile.TemporaryDirectory(prefix="fpvl-", dir="/tmp")
         address = Path(_directory.name) / "vl.sock"
         _process = proc = subprocess.Popen(

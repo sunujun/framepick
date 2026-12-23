@@ -913,11 +913,18 @@ def check_site(argv):
 
 
 def run():
+    if sys.argv[1:2] in (["compare"], ["classify"]):
+        root = Path(__file__).resolve().parent
+        python = root / ".venv" / "bin" / "python"
+        if not python.is_file():
+            raise ValueError("./setup.sh로 로컬 실행 환경을 먼저 준비하세요.")
+        command = "compare_run.py" if sys.argv[1] == "compare" else "classify_screen.py"
+        os.execv(python, [str(python), str(root / command), *sys.argv[2:]])
     if sys.argv[1:2] == ["check"]:
         return check_site(sys.argv[2:])
     parser = argparse.ArgumentParser(
         description="로컬 Framepick에 UI 화면을 추가합니다.",
-        epilog="웹 검사 도움말은 ./framepick check --help 로 확인하세요.",
+        epilog="웹 검사 · ./framepick check --help  |  모델 비교 · ./framepick compare --help  |  유형 분류 · ./framepick classify --help",
     )
     parser.add_argument("files", nargs="+", type=Path, metavar="IMAGE")
     parser.add_argument("--board", help="기존 보드 이름")

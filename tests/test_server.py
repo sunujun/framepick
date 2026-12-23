@@ -459,3 +459,39 @@ def test_multi_screen_read_only_and_revision_safe(client, monkeypatch):
     monkeypatch.setattr(server.multi, "inspect_image", concurrent)
     assert client.post(url, json=body).status_code == 409
     assert client.post(url, json=body).status_code == 409
+
+
+def test_cascade_is_read_only_and_checks_screen_revision(client, monkeypatch):
+    row = upload(client, image()).json()
+    route = f"/api/screens/{row['id']}/classify"
+    before = client.get("/api/library").json()
+    body = {"revision": before["items"][0]["revision"]}
+    monkeypatch.setattr(server.classify_screen, "ready", lambda: False)
+    assert client.post(route, json=body).status_code == 503
+    monkeypatch.setattr(server.classify_screen, "ready", lambda: True)
+    result = {"predicted": "목록", "first": "랜딩", "reviewed": True}
+    called = []
+
+    def run(*_, enhanced):
+        called.append(enhanced)
+        return result
+
+    monkeypatch.setattr(server.classify_screen, "from_library", run)
+    assert client.post(route, json={**body, "consensus": True}).status_code == 503
+    monkeypatch.setattr(server.classify_screen, "signals_ready", lambda: True)
+    assert client.post(route, json={**body, "consensus": True}).json() == result
+    assert called == [True]
+    assert client.post(route, json=body).json() == result
+    assert client.get("/api/library").json()["items"] == before["items"]
+    assert not client.get("/api/library").json()["feedback"]
+
+    assert called == [True, False]
+
+    def replace(data, raw, *, enhanced):
+        with server.db() as c:
+            c.execute("UPDATE screens SET revision=revision+1 WHERE id=?", (row["id"],))
+        return result
+
+    monkeypatch.setattr(server.classify_screen, "from_library", replace)
+    assert client.post(route, json=body).status_code == 409
+    assert client.post(route, json=body).status_code == 409

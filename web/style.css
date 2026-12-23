@@ -208,7 +208,8 @@ nav h4 {
 nav h4:not(:first-of-type) {
   margin-top: 34px;
 }
-nav button[data-page] {
+nav button[data-page],
+nav .compare-link {
   padding: 10px 14px;
   display: flex;
   width: 100%;
@@ -217,7 +218,12 @@ nav button[data-page] {
   margin-bottom: 3px;
   text-align: left;
 }
-nav button[data-page]:hover {
+nav .compare-link {
+  align-items: center;
+  border-radius: 8px;
+}
+nav button[data-page]:hover,
+nav .compare-link:hover {
   background: #eeeef4;
 }
 nav button[data-page][aria-current] {
@@ -865,6 +871,19 @@ footer .danger {
 }
 #panel form footer {
   justify-content: end;
+}
+.consensus-check {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  margin: 6px 0 8px;
+  color: var(--ink);
+  font-size: 13px;
+  cursor: pointer;
+}
+.consensus-check input {
+  margin: 0;
+  accent-color: var(--ink);
 }
 form label {
   display: block;

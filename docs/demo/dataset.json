@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "id": "records",
+      "image": "records.png",
+      "label": "목록",
+      "note": "검색 결과에서 여러 음반을 비교하고 고르는 화면입니다."
+    }
+  ]
+}

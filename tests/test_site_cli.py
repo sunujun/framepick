@@ -41,12 +41,18 @@ def done(status=200, assertion=None):
 def api(tmp_path):
     calls, replies = [], []
     polled = threading.Event()
+    routes = {}
 
     class Handler(BaseHTTPRequestHandler):
         def reply(self):
             body = self.rfile.read(int(self.headers.get("Content-Length", 0)))
             calls.append((self.command, self.path, body, self.headers))
-            code, value = replies.pop(0) if replies else (500, {"detail": "unexpected"})
+            if (self.command, self.path) in routes:
+                code, value = routes[self.command, self.path]
+            else:
+                code, value = (
+                    replies.pop(0) if replies else (500, {"detail": "unexpected"})
+                )
             data = json.dumps(value).encode()
             self.send_response(code)
             self.send_header("Content-Type", "application/json")
@@ -81,7 +87,22 @@ def api(tmp_path):
         }
 
         def launch(*args):
-            return subprocess.Popen([sys.executable, CLI, *args], **kwargs)
+            # A non-interactive shell starts background pytest with SIGINT
+            # ignored. Model the foreground CLI in this test without changing
+            # the actual CLI's signal policy or the parent test process.
+            cmd = [sys.executable, CLI, *args]
+            if signal.getsignal(signal.SIGINT) == signal.SIG_IGN:
+                cmd = [
+                    sys.executable,
+                    "-c",
+                    (
+                        "import os, signal, sys; "
+                        "signal.signal(signal.SIGINT, signal.SIG_DFL); "
+                        "os.execv(sys.executable, sys.argv[1:])"
+                    ),
+                    *cmd,
+                ]
+            return subprocess.Popen(cmd, **kwargs)
 
         def run(*args):
             return subprocess.run(
@@ -92,6 +113,7 @@ def api(tmp_path):
             yield SimpleNamespace(
                 calls=calls,
                 replies=replies,
+                routes=routes,
                 run=run,
                 launch=launch,
                 port=port,
@@ -174,9 +196,13 @@ def test_terminal_status_never_gets_requeued(api, result, code):
 
 
 def test_ctrl_c_and_timeout_cancel_only_the_submitted_job(api):
+    # The test driver can be descheduled between a poll and signalling the CLI.
+    # A second GET must not consume the response reserved for POST /cancel.
+    api.routes["GET", "/api/sites/41"] = (200, ACTIVE)
+    api.routes["POST", "/api/sites/41/cancel"] = (200, CANCELED)
     for interrupted, expected in [(True, 130), (False, 124)]:
         api.polled.clear()
-        api.replies.extend([(202, PENDING), (200, ACTIVE), (200, CANCELED)])
+        api.replies.append((202, PENDING))
         with api.launch(
             "check",
             ADDRESS,

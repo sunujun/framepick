@@ -156,7 +156,9 @@ function nav() {
         }[id],
       ),
     )
-    .join("")}<h4>내 보드 ${ib("Plus", "board", "보드 만들기")}</h4>${
+    .join("")}<a class="compare-link" href="/compare.html">${icon(
+    "Columns2",
+  )}모델 비교</a><h4>내 보드 ${ib("Plus", "board", "보드 만들기")}</h4>${
     lib.boards
       .map((b) =>
         row("b" + b.id, null, b.title, counts.get(b.id) || 0, b.color),
@@ -868,6 +870,16 @@ function panel() {
    v.verified ? `<p>검토 전 분석 결과 · ${h(r.category)}</p>` : ""
  }</details>
  ${
+   lib.cascadeReady
+     ? `<div class="row"><h3>대표 유형</h3>${btn(
+         "ScanEye",
+         "classify",
+         "Qwen으로 확인",
+         "sub",
+       )}</div>${lib.consensusReady ? `<label class="consensus-check"><input id="use-consensus" type="checkbox" ${useConsensus ? "checked" : ""}> 화면 분류기와 SigLIP의 판단도 반영</label>` : ""}<div id="routing-result" role="status"></div>`
+     : ""
+ }
+ ${
    lib.multiReady
      ? `<div class="row"><h3>유형 추정</h3>${btn(
          "Layers",
@@ -917,6 +929,7 @@ function panel() {
      "primary",
    )
  }</footer>`;
+    if (lib.cascadeReady) showClassification();
     const rerun = $("[data-do=rerun]", el);
     if (analyzing.has(v.id)) {
       rerun.disabled = true;
@@ -974,6 +987,99 @@ function panel() {
       r.text ? btn("Copy", "copy-text", "복사", "sub") : ""
     }</div><p class="wrap">${h(r.text || "텍스트를 인식하지 못했습니다.")}</p>`;
 }
+// Keep one read-only suggestion across tab changes. Do not attach a late
+// response to another screen, a changed revision or the user's saved label.
+let classification,
+  useConsensus = false;
+function showClassification() {
+  const result = $("#routing-result", viewer);
+  const button = $("[data-do=classify]", viewer);
+  if (!result || !button || !active) return;
+  const job = classification;
+  const toggle = $("#use-consensus", viewer);
+  if (toggle) {
+    toggle.disabled = !!job?.pending;
+    toggle.onchange = () => {
+      useConsensus = toggle.checked;
+      showClassification();
+    };
+  }
+  const same =
+    job?.id === active.id &&
+    job.revision === active.revision &&
+    job.consensus === !!toggle?.checked;
+  button.disabled = !!job?.pending;
+  if (button.disabled) {
+    result.textContent = same
+      ? "로컬 모델이 유형을 확인하고 있습니다."
+      : "다른 화면을 분석하고 있습니다.";
+    return;
+  }
+  button.innerHTML = icon("ScanEye") + (same ? "다시 확인" : "Qwen으로 확인");
+  if (!same) {
+    result.innerHTML =
+      "<small>4B의 판단이 불확실할 때만 8B로 다시 봅니다. 저장한 분류는 그대로 유지됩니다.</small>";
+    return;
+  }
+  const r = job.response;
+  if (job.error || r?.error) {
+    result.innerHTML = `<p class="danger">${h(job.error || r.error)}</p>`;
+    return;
+  }
+  const steps = r.review_error
+    ? "8B 응답 오류로 4B 판정 유지"
+    : r.reviewed
+      ? `4B ${r.first || "판단 보류"} → 8B ${r.predicted}`
+      : "4B 판정 확정 · 8B 생략";
+  const threshold = r.effective_threshold ?? r.threshold;
+  const asPercent = (value) => {
+    if (!Number.isFinite(value)) return "확인 불가";
+    const shown = Number((value * 100).toFixed(3));
+    return shown === 100 && value < 1 ? "99.999% 초과" : shown + "%";
+  };
+  const thresholdText = asPercent(threshold);
+  const scoreText =
+    r.confidence != null &&
+    r.confidence < threshold &&
+    asPercent(r.confidence) === thresholdText
+      ? thresholdText + " 미만"
+      : asPercent(r.confidence);
+  const signals = Number.isFinite(r.signal_ms)
+    ? `<p>화면 분류기 ${h(r.classifier)} · SigLIP ${h(r.siglip)} · ${Math.round(r.signal_ms)}ms</p>`
+    : r.effective_threshold != null
+      ? "<p>보조 분석을 생략했습니다.</p>"
+      : "";
+  result.innerHTML = `<p><strong>${h(r.predicted)}</strong> · ${h(steps)}</p>
+    ${r.signal_error ? `<p class="danger">${h(r.signal_error)}</p>` : ""}
+    ${
+      Number.isFinite(threshold)
+        ? `<details><summary>8B 재검토 기준</summary>
+      <p>4B 첫 판정 · ${h(r.first || "판단 보류")}<br>선택 점수 ${scoreText} · 적용 기준 ${thresholdText}</p>
+      ${signals}<p>선택 점수는 유형 이름의 첫 토큰에 부여한 확률입니다.
+      점수가 기준보다 낮거나 확인되지 않으면 8B가 다시 분류합니다.</p></details>`
+        : ""
+    }
+    <small>준비 포함 ${(r.wall_ms / 1000).toFixed(1)}초 · 분류를 바꾸려면 ‘분류 · 보드’에서 저장하세요.</small>`;
+}
+async function classifyPrimary() {
+  if (!lib.cascadeReady || !active || classification?.pending) return;
+  const { id, revision } = active;
+  const consensus = !!$("#use-consensus", viewer)?.checked;
+  const job = (classification = { id, revision, pending: true, consensus });
+  showClassification();
+  try {
+    job.response = await api(
+      data(id) + "/classify",
+      consensus ? { revision, consensus } : { revision },
+    );
+  } catch (e) {
+    job.error = e.message;
+  } finally {
+    job.pending = false;
+    if (viewer.open) showClassification();
+  }
+}
+
 async function analyzeTypes(button) {
   const v = active,
     revision = v.revision,
@@ -1206,6 +1312,7 @@ async function action(a, el) {
     return guard(() => open(x));
   }
   if (k === "verify") return save({ verify: true });
+  if (k === "classify") return classifyPrimary();
   if (k === "multi-label") return analyzeTypes(el);
   if (k === "tokens")
     return copy(

@@ -1,10 +1,15 @@
 # Framepick 평가 수치 직접 확인하기
 
+**최신 모델 비교**는 [네 실험의 익명 측정 기록 600건](benchmarks/README.md)에서 확인할 수 있습니다. 마지막 50장에서 두 Qwen을 동시에 실행했을 때와 모아서 재검토했을 때의 정답은 모두 44장이었습니다. 모델 서버의 최대 메모리는 11.37 GiB에서 6.87 GiB로 줄었습니다. [직접 실행하기](../docs/model-comparison.md) · [개선 과정](../docs/decisions.md#memory)
+
+아래의 웹 분류기 평가는 DOM과 조작 정보도 함께 사용했습니다. 스크린샷만 입력한 위 실험과는 표본도 과제도 다릅니다.
+
 영역 관계를 학습한 v8은 처음 보는 웹사이트 50곳에서 Qwen을 17회에서 9회로 줄였습니다. 평균 분류 시간은 **31.7% 단축**됐고 대표 유형은 두 버전 모두 39곳에서 맞았습니다. 이후 Qwen을 다시 부르는 조건을 보완한 v8.1은 **같은 50곳을 다시 실행해** 40곳에서 맞았습니다. [왜 재검토를 복구했는지](../docs/decisions.md) 확인할 수 있습니다.
 
 저장소 루트에서 다음 명령을 실행하세요. Python 표준 라이브러리만으로 저장된 판정과 시간을 집계합니다. 인터넷 연결과 모델 설치는 필요 없습니다.
 
 ```sh
+python3 evaluation/verify_benchmarks.py
 python3 evaluation/recalculate.py
 python3 -m unittest discover -s evaluation
 ```

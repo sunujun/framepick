@@ -22,8 +22,11 @@ from pydantic import BaseModel, ConfigDict, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 import ai_review
+import classify_screen
 import site_multilabel as multi
 import site_review
+from compare_api import comparison_routes
+from compare_jobs import jobs as comparison_jobs
 from vision import CATEGORIES
 
 ROOT = Path(__file__).resolve().parent
@@ -141,6 +144,7 @@ async def lifespan(app):
     try:
         yield
     finally:
+        comparison_jobs.shutdown()
         site_review.shutdown()
         ai_review.shutdown()
 
@@ -148,6 +152,7 @@ async def lifespan(app):
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None, lifespan=lifespan)
 app.include_router(ai_review.router)
 app.include_router(site_review.router)
+app.include_router(comparison_routes(lambda: DATA))
 app.add_middleware(
     TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"]
 )
@@ -460,6 +465,8 @@ def library() -> dict:
         return {
             "items": list(items.values()),
             "multiReady": bool(multi_count),
+            "cascadeReady": classify_screen.ready(),
+            "consensusReady": classify_screen.signals_ready(),
             "multiCount": multi_count,
             "analysis": ai_review.activity_map(c),
             "boards": boards,
@@ -552,6 +559,10 @@ class Revision(Body):
     revision: int | None = None
 
 
+class Classification(Revision):
+    consensus: bool = False
+
+
 class Edit(Revision):
     title: str | None = None
     category: str | None = None
@@ -614,6 +625,31 @@ def update(i: int, b: Edit):
             (d["title"], d["favorite"], cat, js(tags), d["notes"], d["verified"], i),
         )
     return {"id": i, "revision": d["revision"] + 1}
+
+
+@app.post("/api/screens/{i}/classify")
+def classify_primary(i: int, b: Classification):
+    # This suggestion is intentionally read-only, even for unreviewed screens.
+    with db() as c:
+        c.execute("BEGIN")
+        revision = required(c, i, b.revision)["revision"]
+        row = c.execute("SELECT image FROM media WHERE id=?", (i,)).fetchone()
+    if not row:
+        raise HTTPException(404, "원본 화면을 찾을 수 없습니다.")
+    if not classify_screen.ready():
+        raise HTTPException(503, "4B와 8B 모델을 설치한 뒤 다시 시도하세요.")
+    try:
+        if b.consensus and not classify_screen.signals_ready():
+            raise HTTPException(503, "화면 분류기와 SigLIP 학습 파일을 확인하세요.")
+        result = classify_screen.from_library(DATA, row[0], enhanced=b.consensus)
+    except (ValueError, RuntimeError, OSError):
+        raise HTTPException(
+            409,
+            "진행 중인 모델 비교가 끝났는지, 설치 파일과 메모리가 충분한지 확인하세요.",
+        ) from None
+    with db() as c:
+        required(c, i, revision)
+    return result
 
 
 @app.post("/api/screens/{i}/multi-label")
