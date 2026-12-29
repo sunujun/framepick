@@ -1,0 +1,69 @@
+[
+  {
+    "id": "mortgage-escape",
+    "project": "Mortgage Tool Kit",
+    "title": "게스트 설정 창 키보드 닫기",
+    "goal": "For a guest using the calculator, Escape should dismiss the settings dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/BrewerIndustries/mortgage-tool-kit/commit/ba78b6ea52a56d5a13f9b050c858755f7e05474f",
+    "versions": [
+      {
+        "version": "28a9c1941692692d0c0c53f38cda29489abc2e29",
+        "url": "http://127.0.0.1:5064/"
+      },
+      {
+        "version": "ba78b6ea52a56d5a13f9b050c858755f7e05474f",
+        "url": "http://127.0.0.1:5062/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#guestBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#settingsBtn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "mortgage-close",
+    "project": "Mortgage Tool Kit",
+    "title": "게스트 설정 창 닫기 버튼",
+    "goal": "A guest should be able to dismiss the calculator settings dialog with its close button.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/BrewerIndustries/mortgage-tool-kit/commit/ba78b6ea52a56d5a13f9b050c858755f7e05474f",
+    "versions": [
+      {
+        "version": "28a9c1941692692d0c0c53f38cda29489abc2e29",
+        "url": "http://127.0.0.1:5064/"
+      },
+      {
+        "version": "ba78b6ea52a56d5a13f9b050c858755f7e05474f",
+        "url": "http://127.0.0.1:5062/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#guestBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#settingsBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#settingsClose"
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "project": "K to Career",
+    "source": "https://github.com/rmz9dkfy5f-pixel/k-to-career-website/commit/5e5413d8d2723c74096993a74040990fcad40a5f",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "f886fef6b59b4cdf6af784cf685d5a284afc07eb",
+        "url": "http://127.0.0.1:5070/"
+      },
+      {
+        "version": "5e5413d8d2723c74096993a74040990fcad40a5f",
+        "url": "http://127.0.0.1:5072/"
+      }
+    ],
+    "id": "career-return",
+    "title": "모바일 메뉴 닫기와 키보드 초점 복귀",
+    "goal": "Escape should dismiss the mobile navigation and restore focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.hamburger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "K to Career",
+    "source": "https://github.com/rmz9dkfy5f-pixel/k-to-career-website/commit/5e5413d8d2723c74096993a74040990fcad40a5f",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "f886fef6b59b4cdf6af784cf685d5a284afc07eb",
+        "url": "http://127.0.0.1:5070/"
+      },
+      {
+        "version": "5e5413d8d2723c74096993a74040990fcad40a5f",
+        "url": "http://127.0.0.1:5072/"
+      }
+    ],
+    "id": "career-results",
+    "title": "교육 성과 안내로 이동",
+    "goal": "From the mobile menu I should be able to see the outcomes of the education program, with the navigation out of the way.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.hamburger"
+      },
+      {
+        "action": "click",
+        "selector": "#mobileMenu a[href=\"#outcomes\"]"
+      }
+    ]
+  },
+  {
+    "project": "Krishnasankar",
+    "source": "https://github.com/krishnasankar/krishnasankar.github.io/commit/536f9373cdc4a3800bc0b3a9a9ecd6a8788e3b83",
+    "width": 480,
+    "height": 844,
+    "versions": [
+      {
+        "version": "85313a9415977f17daf2e6969a0e85b2ebaea89d",
+        "url": "http://127.0.0.1:5074/"
+      },
+      {
+        "version": "536f9373cdc4a3800bc0b3a9a9ecd6a8788e3b83",
+        "url": "http://127.0.0.1:5076/"
+      }
+    ],
+    "id": "krishna-dismiss",
+    "title": "키보드로 모바일 메뉴 닫기",
+    "goal": "I should be able to close the mobile navigation with Escape.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Krishnasankar",
+    "source": "https://github.com/krishnasankar/krishnasankar.github.io/commit/536f9373cdc4a3800bc0b3a9a9ecd6a8788e3b83",
+    "width": 480,
+    "height": 844,
+    "versions": [
+      {
+        "version": "85313a9415977f17daf2e6969a0e85b2ebaea89d",
+        "url": "http://127.0.0.1:5074/"
+      },
+      {
+        "version": "536f9373cdc4a3800bc0b3a9a9ecd6a8788e3b83",
+        "url": "http://127.0.0.1:5076/"
+      }
+    ],
+    "id": "krishna-skills",
+    "title": "기술 역량 소개로 이동",
+    "goal": "The mobile menu should take me to the technical skills section and leave its heading visible.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#nav-toggle"
+      },
+      {
+        "action": "click",
+        "selector": "#nav-menu a[href=\"#skills\"]"
+      }
+    ]
+  }
+]

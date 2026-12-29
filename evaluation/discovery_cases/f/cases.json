@@ -1,0 +1,120 @@
+[
+  {
+    "project": "ANC 2B01",
+    "source": "https://github.com/defrank1/anc-2b01-site/commit/f6e95cc00b67c87a68eb46e53104e769a5cdb4ad",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "02c0deee49e4dc9edfdb7d979db5475fb3289a73",
+        "url": "http://127.0.0.1:4810/"
+      },
+      {
+        "version": "f6e95cc00b67c87a68eb46e53104e769a5cdb4ad",
+        "url": "http://127.0.0.1:4812/"
+      }
+    ],
+    "id": "civic-escape",
+    "title": "모바일 탐색 메뉴를 키보드로 닫기",
+    "goal": "Escape should dismiss the mobile navigation and leave focus on the control that opened it.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "ANC 2B01",
+    "source": "https://github.com/defrank1/anc-2b01-site/commit/f6e95cc00b67c87a68eb46e53104e769a5cdb4ad",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "02c0deee49e4dc9edfdb7d979db5475fb3289a73",
+        "url": "http://127.0.0.1:4810/"
+      },
+      {
+        "version": "f6e95cc00b67c87a68eb46e53104e769a5cdb4ad",
+        "url": "http://127.0.0.1:4812/"
+      }
+    ],
+    "id": "civic-updates",
+    "title": "지역 소식 페이지로 이동한 뒤 탐색 메뉴 확인",
+    "goal": "The mobile navigation should be collapsed when a visitor reaches the page for local news and updates.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-toggle"
+      },
+      {
+        "action": "click",
+        "selector": "#primary-menu a[href=\"news.html\"]"
+      }
+    ]
+  },
+  {
+    "project": "Hillard Electric",
+    "source": "https://github.com/AnthonyG2001/Hillard-Electric-Redesign/commit/a7e0e2ef7f2e480e140efbb84fffcd7b9106fa40",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "5db1c4d40a7592c5f1dd5c731819762b24c63988",
+        "url": "http://127.0.0.1:4814/"
+      },
+      {
+        "version": "a7e0e2ef7f2e480e140efbb84fffcd7b9106fa40",
+        "url": "http://127.0.0.1:4820/"
+      }
+    ],
+    "id": "contractor-reverse",
+    "title": "모바일 탐색 메뉴에서 역방향 키보드 순환",
+    "goal": "In the newly opened mobile navigation, Shift+Tab should wrap keyboard focus to the last link without leaving the menu.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.site-header__toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "project": "Hillard Electric",
+    "source": "https://github.com/AnthonyG2001/Hillard-Electric-Redesign/commit/a7e0e2ef7f2e480e140efbb84fffcd7b9106fa40",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "5db1c4d40a7592c5f1dd5c731819762b24c63988",
+        "url": "http://127.0.0.1:4814/"
+      },
+      {
+        "version": "a7e0e2ef7f2e480e140efbb84fffcd7b9106fa40",
+        "url": "http://127.0.0.1:4820/"
+      }
+    ],
+    "id": "contractor-offering",
+    "title": "공사 서비스 소개 선택 후 메뉴 닫기",
+    "goal": "The mobile menu should close when a visitor chooses the section describing the electrical work the contractor offers.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.site-header__toggle"
+      },
+      {
+        "action": "click",
+        "selector": "#primary-nav a[href=\"#services\"]"
+      }
+    ]
+  }
+]

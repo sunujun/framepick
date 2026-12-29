@@ -1,0 +1,56 @@
+{
+  "46285882dffdf841d129363861dd9b24b53dd638": [
+    "cards.css",
+    "cards.js",
+    "site.css",
+    "style.css",
+    "writing/index.html"
+  ],
+  "c7b0a7f7df1863b165fa76f890308b41cda84ffc": [
+    "cards.css",
+    "cards.js",
+    "site.css",
+    "style.css",
+    "writing/index.html"
+  ],
+  "5821ecec80d48f6567b5ad21c8fc586db1c351c1": [
+    "css/style.css",
+    "index.html",
+    "js/main.js",
+    "js/site-data.js",
+    "js/site-render.js",
+    "js/vendor/ScrollTrigger.min.js",
+    "js/vendor/gsap.min.js"
+  ],
+  "9e6cd68ef5a9f7ea230617ba11ae5c7abc5d0c64": [
+    "css/style.css",
+    "index.html",
+    "js/main.js",
+    "js/site-data.js",
+    "js/site-render.js",
+    "js/vendor/ScrollTrigger.min.js",
+    "js/vendor/gsap.min.js"
+  ],
+  "d89c015dbca9b531ca17f186cbd6ae96244ee928": [
+    "assets/images/hero/home-hero.png",
+    "blog/index.html",
+    "css/main.css",
+    "js/main.js"
+  ],
+  "7ab7088ec4751aa1033c41c9468719a7fc11478e": [
+    "assets/images/hero/home-hero.png",
+    "blog/index.html",
+    "css/main.css",
+    "js/main.js"
+  ],
+  "be65bf25f0729c290888a34f7cbb66cfba35c963": [
+    "assets/css/style.css",
+    "assets/js/app.js",
+    "fabrics.html"
+  ],
+  "2d5c2bcf2c4593cd57caa1d7c67437d52ba2a7bb": [
+    "assets/css/style.css",
+    "assets/js/app.js",
+    "fabrics.html"
+  ]
+}

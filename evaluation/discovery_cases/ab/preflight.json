@@ -1,0 +1,90 @@
+[
+  {
+    "group": "ab",
+    "id": "career-return",
+    "version": "f886fef6b59b4cdf6af784cf685d5a284afc07eb",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "메뉴 링크가 계속 표시됨 · 메뉴 버튼에 초점"
+  },
+  {
+    "group": "ab",
+    "id": "career-return",
+    "version": "5e5413d8d2723c74096993a74040990fcad40a5f",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 초점"
+  },
+  {
+    "group": "ab",
+    "id": "career-results",
+    "version": "f886fef6b59b4cdf6af784cf685d5a284afc07eb",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Outcomes\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "ab",
+    "id": "career-results",
+    "version": "5e5413d8d2723c74096993a74040990fcad40a5f",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Outcomes\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "ab",
+    "id": "krishna-dismiss",
+    "version": "85313a9415977f17daf2e6969a0e85b2ebaea89d",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "메뉴 링크가 계속 표시됨"
+  },
+  {
+    "group": "ab",
+    "id": "krishna-dismiss",
+    "version": "536f9373cdc4a3800bc0b3a9a9ecd6a8788e3b83",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ab",
+    "id": "krishna-skills",
+    "version": "85313a9415977f17daf2e6969a0e85b2ebaea89d",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "[\"link\",\"Skills\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "ab",
+    "id": "krishna-skills",
+    "version": "536f9373cdc4a3800bc0b3a9a9ecd6a8788e3b83",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "[\"link\",\"Skills\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  }
+]

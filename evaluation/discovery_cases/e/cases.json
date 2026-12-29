@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fd-escape",
+    "project": "FocusDrop",
+    "title": "통계 창의 키보드 닫기",
+    "goal": "Escape should dismiss the activity statistics panel.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jasperfishy/focusdrop/commit/6e741f7f7f5d9e0f41992cbced0a34cc3cbe54c7",
+    "versions": [
+      {
+        "version": "6610d8331e27820a9a2c81b033f505e637bd446c",
+        "url": "http://127.0.0.1:4793/"
+      },
+      {
+        "version": "6e741f7f7f5d9e0f41992cbced0a34cc3cbe54c7",
+        "url": "http://127.0.0.1:4794/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#statsIconBtn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "fd-return",
+    "project": "FocusDrop",
+    "title": "환경 설정 창을 닫을 때 포커스 복원",
+    "goal": "Dismissing the preferences panel with its own close control should return keyboard focus to its launcher.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jasperfishy/focusdrop/commit/6e741f7f7f5d9e0f41992cbced0a34cc3cbe54c7",
+    "versions": [
+      {
+        "version": "6610d8331e27820a9a2c81b033f505e637bd446c",
+        "url": "http://127.0.0.1:4793/"
+      },
+      {
+        "version": "6e741f7f7f5d9e0f41992cbced0a34cc3cbe54c7",
+        "url": "http://127.0.0.1:4794/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#settingsIconBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#settingsClose"
+      }
+    ]
+  },
+  {
+    "id": "fd-dismiss",
+    "project": "FocusDrop",
+    "title": "통계 창의 닫기 버튼",
+    "goal": "The activity statistics panel should disappear when dismissed with its own close control.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jasperfishy/focusdrop/commit/6e741f7f7f5d9e0f41992cbced0a34cc3cbe54c7",
+    "versions": [
+      {
+        "version": "6610d8331e27820a9a2c81b033f505e637bd446c",
+        "url": "http://127.0.0.1:4793/"
+      },
+      {
+        "version": "6e741f7f7f5d9e0f41992cbced0a34cc3cbe54c7",
+        "url": "http://127.0.0.1:4794/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#statsIconBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#statsClose"
+      }
+    ]
+  }
+]

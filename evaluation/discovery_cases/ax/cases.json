@@ -1,0 +1,316 @@
+[
+  {
+    "id": "learning-modules",
+    "category": "async",
+    "project": "Lern-Cockpit",
+    "title": "학습 데이터 로드 후 첫 두 모듈 제목 표시",
+    "goal": "Click Module. When the study data loads, the module list should show Modul 1: Agile Fundamentals and Modul 2: Agile Facilitation.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Mimo659/aca_dahsboard/commit/adcb402835da4efdd19a7e2ac809fa8bf6c0c355",
+    "versions": [
+      {
+        "version": "ebd31da353ba449a845e79c27f1c331b52382448",
+        "url": "http://127.0.0.1:5760/aca_dahsboard/"
+      },
+      {
+        "version": "adcb402835da4efdd19a7e2ac809fa8bf6c0c355",
+        "url": "http://127.0.0.1:5761/aca_dahsboard/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a[href=\"#module\"]"
+      }
+    ]
+  },
+  {
+    "id": "savory-options",
+    "category": "async",
+    "project": "What Should I Eat",
+    "title": "아침 메뉴에서 짭짤한 음식 목록 표시",
+    "goal": "Click Breakfast Menu and then Savory. The loaded breakfast options should include an English Breakfast button.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/wendeshiro/What-Should-I-Eat/commit/b51d870058e97e1c7f035761c2292a25ae0f7255",
+    "versions": [
+      {
+        "version": "7bce6a509ad2e9d7c9f4c2923ef4b04934797e88",
+        "url": "http://127.0.0.1:5762/What-Should-I-Eat/manual.html"
+      },
+      {
+        "version": "b51d870058e97e1c7f035761c2292a25ae0f7255",
+        "url": "http://127.0.0.1:5763/What-Should-I-Eat/manual.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".button__bkfast"
+      },
+      {
+        "action": "click",
+        "selector": ".button__savory"
+      }
+    ]
+  },
+  {
+    "id": "court-language",
+    "category": "async",
+    "project": "Tennis Club Pazardzhik",
+    "title": "영어 번역 로드 후 제목과 탐색 메뉴 변경",
+    "goal": "Click EN. Once the English translation loads, the main heading should read Tennis Club Pazardzhik and the navigation should show Courts.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/IliyanBogdanov/tennis-club-pazardzhik/commit/367219aeaf5e37d8572e60ec76cb3696cf22155c",
+    "versions": [
+      {
+        "version": "3dd241584fc24902524f6de33bef84263000efa5",
+        "url": "http://127.0.0.1:5764/tennis-club-pazardzhik/"
+      },
+      {
+        "version": "367219aeaf5e37d8572e60ec76cb3696cf22155c",
+        "url": "http://127.0.0.1:5765/tennis-club-pazardzhik/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".lang-btn"
+      }
+    ]
+  },
+  {
+    "id": "pool-slots",
+    "category": "async",
+    "project": "Horaires des piscines",
+    "title": "월요일 수영장 이용 시간 표시",
+    "goal": "Select Lundi under Jour. The loaded schedule should show Piscine Sylvie-Bernier with a Lundi slot from 6 h 30 to 8 h 30.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ict4ngo/plateaux-sportifs-qc/commit/0019f044d54fa6633699bca6022a8dc87485b935",
+    "versions": [
+      {
+        "version": "b13bebb9360945a6e190f018d2f2f82428e07286",
+        "url": "http://127.0.0.1:5766/plateaux-sportifs-qc/"
+      },
+      {
+        "version": "0019f044d54fa6633699bca6022a8dc87485b935",
+        "url": "http://127.0.0.1:5767/plateaux-sportifs-qc/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "select",
+        "selector": "#day-filter",
+        "value": "Lundi"
+      }
+    ]
+  },
+  {
+    "id": "hot-menu",
+    "category": "async",
+    "project": "Hạt Vàng Café",
+    "title": "메뉴 로드 후 따뜻한 음료 카드 표시",
+    "goal": "Click the Nóng filter. When the menu loads, the hot drinks should include a Cà Phê Đen card.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Namne28/cafe-project/commit/9ead7dd8c50550b3bca7b15a00bb2c955753fb8d",
+    "versions": [
+      {
+        "version": "1f014f8c80ea914ebe2160a207fb617c913ce8db",
+        "url": "http://127.0.0.1:5768/cafe-project/public/index.html"
+      },
+      {
+        "version": "9ead7dd8c50550b3bca7b15a00bb2c955753fb8d",
+        "url": "http://127.0.0.1:5769/cafe-project/public/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-temp=\"hot\"]"
+      }
+    ]
+  },
+  {
+    "id": "snippet-editor",
+    "category": "async",
+    "project": "Aither",
+    "title": "예제 목록과 기본 편집기 내용 불러오기",
+    "goal": "Wait one second for the snippets to load. The snippet bar should include Vortex and the editor should show its Vortex example.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/rolandnsharp/aither/commit/f6c6962b5a6b8d0f2a2e2a4050cb95bff71794c3",
+    "versions": [
+      {
+        "version": "9b99bea527eee78e41265c00f91d2f402bba44bb",
+        "url": "http://127.0.0.1:5770/aither/"
+      },
+      {
+        "version": "f6c6962b5a6b8d0f2a2e2a4050cb95bff71794c3",
+        "url": "http://127.0.0.1:5771/aither/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "1000"
+      }
+    ]
+  },
+  {
+    "id": "startup-view",
+    "category": "async",
+    "project": "Pending Tracker",
+    "title": "로딩 문구가 사라진 뒤 로그인 화면 표시",
+    "goal": "Wait two seconds for the page to start. The loading message should disappear and the sign-in form should show Username and Password fields.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/luuducthang2027-bit/pendingNatcom/commit/77ebeac691fb6775f7392baaab32000f88c3ab4e",
+    "versions": [
+      {
+        "version": "6a357d560e6d0cfed87e17a2ac5b5b744cd96bb4",
+        "url": "http://127.0.0.1:5772/"
+      },
+      {
+        "version": "77ebeac691fb6775f7392baaab32000f88c3ab4e",
+        "url": "http://127.0.0.1:5773/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "2000"
+      }
+    ]
+  },
+  {
+    "id": "offer-missing",
+    "category": "form",
+    "project": "Core Venture Properties",
+    "title": "빈 제안 요청 폼에서 이름 입력란으로 포커스 이동",
+    "goal": "With the Request an Offer form empty, click Request an offer. Focus should move to the Name field.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Bunshin-Development-Studios/CoreVentureProperties/commit/31426c19c123cd5dedb79025db8178cccfd6898d",
+    "versions": [
+      {
+        "version": "93a6fb3da79adc7a9f83072aeabb2b2a070e0278",
+        "url": "http://127.0.0.1:5774/"
+      },
+      {
+        "version": "31426c19c123cd5dedb79025db8178cccfd6898d",
+        "url": "http://127.0.0.1:5775/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#submit-btn"
+      }
+    ]
+  },
+  {
+    "id": "title-removed",
+    "category": "form",
+    "project": "LaunchFolio",
+    "title": "직무명을 지운 뒤 포트폴리오 생성 버튼 비활성화",
+    "goal": "Enter Tester in Full Name and Developer in Job Title, then clear Job Title. The Generate Portfolio button should be disabled.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jatinpatware/launchfolio/commit/0a43b7352ac06f1c4b27648c3b7e2f7822cd44d0",
+    "versions": [
+      {
+        "version": "fdebf0683cbd6bc06766cf5c7b825ee64ec57132",
+        "url": "http://127.0.0.1:5776/app/index.html"
+      },
+      {
+        "version": "0a43b7352ac06f1c4b27648c3b7e2f7822cd44d0",
+        "url": "http://127.0.0.1:5777/app/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#name",
+        "value": "Tester"
+      },
+      {
+        "action": "fill",
+        "selector": "#title",
+        "value": "Developer"
+      },
+      {
+        "action": "fill",
+        "selector": "#title",
+        "value": ""
+      }
+    ]
+  },
+  {
+    "id": "player-reset",
+    "category": "data",
+    "project": "Odin Tic Tac Toe",
+    "title": "빈 보드에서 두 명 모드를 초기화하고 인원 선택 다시 표시",
+    "goal": "Click 2 Players. Wait one second without placing any marks, then click the ↺ reset button. The player count should reset to 1 Player and a dialog should offer 1 Player and 2 Players again.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/hussein-m-kandil/top-javascript-study/commit/43343ed1b61935b4bff203c6d096189e250fdb05",
+    "versions": [
+      {
+        "version": "3e3576b6489d845d358cbff0e091f33374849209",
+        "url": "http://127.0.0.1:5778/odin-tic-tac-toe/index.html"
+      },
+      {
+        "version": "43343ed1b61935b4bff203c6d096189e250fdb05",
+        "url": "http://127.0.0.1:5779/odin-tic-tac-toe/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button:text-is(\"2 Players\")"
+      },
+      {
+        "action": "wait",
+        "value": "1000"
+      },
+      {
+        "action": "click",
+        "selector": "button.reset"
+      }
+    ]
+  },
+  {
+    "id": "watch-reset",
+    "category": "data",
+    "project": "Stopwatch",
+    "title": "작동 중 초기화 후 숫자와 재시작 버튼 확인",
+    "goal": "Click START and then RESET while the stopwatch is running. All four time fields should return to zero and the middle button should read RESTART.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/rajputshashank003/Stopwatch-0.0.01/commit/33d0429dfbf48bfce0ce13af6584b4759864c08e",
+    "versions": [
+      {
+        "version": "3bdf6014ab65ac0bf33ef7e7005becc15a35e5dc",
+        "url": "http://127.0.0.1:5780/"
+      },
+      {
+        "version": "33d0429dfbf48bfce0ce13af6584b4759864c08e",
+        "url": "http://127.0.0.1:5781/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".restart"
+      },
+      {
+        "action": "click",
+        "selector": ".reset"
+      }
+    ]
+  }
+]

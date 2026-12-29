@@ -1,0 +1,62 @@
+[
+  {
+    "project": "focus-trap",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/focus-trap/focus-trap/commit/1baf62e20f18370f3852e7f0b636052aa91063e7",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4763/#demo-ifc",
+        "version": "cff561c588a20c3514b8dfacf53b44eb9c25f87d"
+      },
+      {
+        "url": "http://127.0.0.1:4764/#demo-ifc",
+        "version": "1baf62e20f18370f3852e7f0b636052aa91063e7"
+      }
+    ],
+    "id": "trap-backward",
+    "title": "키보드 역방향으로 마지막 버튼에 이동",
+    "goal": "In the 'initially focused container' demo, click 'activate trap' and press Shift+Tab once. Keyboard focus should move to the 'deactivate trap' button.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#activate-ifc"
+      },
+      {
+        "action": "press",
+        "selector": "#ifc:focus",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "project": "focus-trap",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/focus-trap/focus-trap/commit/1baf62e20f18370f3852e7f0b636052aa91063e7",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4763/#demo-ifc",
+        "version": "cff561c588a20c3514b8dfacf53b44eb9c25f87d"
+      },
+      {
+        "url": "http://127.0.0.1:4764/#demo-ifc",
+        "version": "1baf62e20f18370f3852e7f0b636052aa91063e7"
+      }
+    ],
+    "id": "trap-forward",
+    "title": "키보드 순방향으로 첫 버튼에 이동",
+    "goal": "In the 'initially focused container' demo, click 'activate trap' and press Tab once. Keyboard focus should move to the 'first' button.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#activate-ifc"
+      },
+      {
+        "action": "press",
+        "selector": "#ifc:focus",
+        "value": "Tab"
+      }
+    ]
+  }
+]

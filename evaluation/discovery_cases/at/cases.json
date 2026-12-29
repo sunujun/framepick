@@ -1,0 +1,237 @@
+[
+  {
+    "id": "cup-fixtures",
+    "project": "CupVerse",
+    "title": "경기 데이터 로드 후 조별 일정 표시",
+    "category": "async",
+    "goal": "Click Fixtures. Once the match data loads, the Group A schedule should include Mexico.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/NafeesMansoor/CupVerse/commit/ad6e5ee45608199d23476372cc7e18fbf255430a",
+    "versions": [
+      {
+        "version": "b7c5300e4973035e19dd08e476edf0e5da04167c",
+        "url": "http://127.0.0.1:5590/CupVerse/"
+      },
+      {
+        "version": "ad6e5ee45608199d23476372cc7e18fbf255430a",
+        "url": "http://127.0.0.1:5591/CupVerse/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a.nav-link[href=\"#matches\"]"
+      }
+    ]
+  },
+  {
+    "id": "encounter-roster",
+    "project": "Class 1-A Archive",
+    "title": "명단을 불러와 참가자 선택지 채우기",
+    "category": "async",
+    "goal": "Click Encounter. When the roster has loaded, Ren Suzuki should be available in the Roster select box.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/muchrob2/MHA-DND-archive/commit/3a21011684f35c50c03225ab3874fe7d735077b1",
+    "versions": [
+      {
+        "version": "32440bd3e34639e839c1a2c30afd3ac2d9b2affa",
+        "url": "http://127.0.0.1:5592/MHA-DND-archive/CLASS-1A/relationships.html"
+      },
+      {
+        "version": "3a21011684f35c50c03225ab3874fe7d735077b1",
+        "url": "http://127.0.0.1:5593/MHA-DND-archive/CLASS-1A/relationships.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav-btn:nth-of-type(3)"
+      }
+    ]
+  },
+  {
+    "id": "curso-module",
+    "project": "Sumaj Maki",
+    "title": "첫 수업의 상세 본문 로드",
+    "category": "async",
+    "goal": "Click Continuar Curso. The first lesson should load its title Inmunopatogénesis aplicada y endotipos clínicos and the lesson content.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/robpaz/varios/commit/62b7f94b5d90ec8656b26ae8680397fd9ccab041",
+    "versions": [
+      {
+        "version": "d39c7649ed05ecda184811585dcab2dde9b4ada2",
+        "url": "http://127.0.0.1:5594/varios/curso.scarleth/courses.html"
+      },
+      {
+        "version": "62b7f94b5d90ec8656b26ae8680397fd9ccab041",
+        "url": "http://127.0.0.1:5595/varios/curso.scarleth/courses.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#continueBtn"
+      }
+    ]
+  },
+  {
+    "id": "topics-tools",
+    "project": "AI Knowledge Hub",
+    "title": "외부 파일에서 주제를 불러와 도구 카드 표시",
+    "category": "async",
+    "goal": "Click the Tools category button. The loaded grid should show cards for Playwright and MCP Servers.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/KNTravels/Ai-Learning/commit/18449f8c4b2a52a8c1dfaaff0ae26c9d7513d7b9",
+    "versions": [
+      {
+        "version": "3243fd3609633fbb46b3e55f2355d542d72848a9",
+        "url": "http://127.0.0.1:5596/Ai-Learning/"
+      },
+      {
+        "version": "18449f8c4b2a52a8c1dfaaff0ae26c9d7513d7b9",
+        "url": "http://127.0.0.1:5597/Ai-Learning/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-category=\"Tools\"]"
+      }
+    ]
+  },
+  {
+    "id": "signal-log",
+    "project": "ProbBrain",
+    "title": "대시보드 초기 데이터 로드 후 검색",
+    "category": "async",
+    "goal": "Type US-Iran in Search signals. The loaded signal log should show two matching rows.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/vpjonny/probbrain-accuracy/commit/f159b04f0dd953636db37c64f51552d0e062285c",
+    "versions": [
+      {
+        "version": "5cdfd28844457c975c5f61f3672fe1bdd67f8511",
+        "url": "http://127.0.0.1:5598/probbrain-accuracy/"
+      },
+      {
+        "version": "f159b04f0dd953636db37c64f51552d0e062285c",
+        "url": "http://127.0.0.1:5599/probbrain-accuracy/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#signal-search",
+        "value": "US-Iran"
+      }
+    ]
+  },
+  {
+    "id": "bird-library",
+    "project": "WhatDatBird",
+    "title": "퀴즈 목록이 대륙별로 로드되는지 확인",
+    "category": "async",
+    "goal": "Wait two seconds for the quiz library. The Africa and Asia sections should be visible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/rutherfordecology/WhatDatBird/commit/bd8e7e02016c971a40f4cef03d21578bc5c330c8",
+    "versions": [
+      {
+        "version": "5762a0d48310ea96d1e2e4370f4a19dc019bcbe8",
+        "url": "http://127.0.0.1:5600/WhatDatBird/"
+      },
+      {
+        "version": "bd8e7e02016c971a40f4cef03d21578bc5c330c8",
+        "url": "http://127.0.0.1:5601/WhatDatBird/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "2000"
+      }
+    ]
+  },
+  {
+    "id": "spanish-map",
+    "project": "Spanish Rain",
+    "title": "단어 데이터 로드 후 지도 표시",
+    "category": "async",
+    "goal": "Wait two seconds for the vocabulary files to load. The stage map should replace the loading screen.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Focus-and-Create/rainyspako/commit/8068ea2321d11ab79ec882a196a9c833adbc7ef1",
+    "versions": [
+      {
+        "version": "9ebdad132bfbd85d7598e7e5f4055be3742c0003",
+        "url": "http://127.0.0.1:5602/rainyspako/"
+      },
+      {
+        "version": "8068ea2321d11ab79ec882a196a9c833adbc7ef1",
+        "url": "http://127.0.0.1:5603/rainyspako/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "2000"
+      }
+    ]
+  },
+  {
+    "id": "luong-load",
+    "project": "Lương Senpai",
+    "title": "비동기 초기화가 끝난 뒤 첫 화면 표시",
+    "category": "async",
+    "goal": "Wait four seconds for the home page to finish loading. The loading overlay should clear and the introduction should be visible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/luongkun/portfolio/commit/ada0a46b62f47a28729e0d60e901f6199213cf7a",
+    "versions": [
+      {
+        "version": "56ceb35bf512aad6ef954e7f5069aa23e4f7f880",
+        "url": "http://127.0.0.1:5604/"
+      },
+      {
+        "version": "ada0a46b62f47a28729e0d60e901f6199213cf7a",
+        "url": "http://127.0.0.1:5605/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "4000"
+      }
+    ]
+  },
+  {
+    "id": "ar-load",
+    "project": "AR Portfolio",
+    "title": "시작 애니메이션 종료 후 화면 차단 해제",
+    "category": "async",
+    "goal": "Wait five seconds for the progress animation to finish. The page loader should disappear and the main page should be accessible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Artechie0806/portfolio/commit/36d53775ab53494024293d936bb5788b3e0da825",
+    "versions": [
+      {
+        "version": "7afa0be4f12c61e47a45fc5eea306041db3e412e",
+        "url": "http://127.0.0.1:5606/"
+      },
+      {
+        "version": "36d53775ab53494024293d936bb5788b3e0da825",
+        "url": "http://127.0.0.1:5607/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "5000"
+      }
+    ]
+  }
+]

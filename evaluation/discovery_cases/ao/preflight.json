@@ -1,0 +1,298 @@
+[
+  {
+    "group": "ao",
+    "id": "ao-nametune",
+    "version": "2984bd7d84b178b9132dc15c9d61751231bd3940",
+    "trace": [
+      "[\"button\",\"Menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Categories 메뉴 링크 미표시"
+  },
+  {
+    "group": "ao",
+    "id": "ao-nametune",
+    "version": "39396698abf3582389fd2d5b9a4288a99bf19381",
+    "trace": [
+      "[\"button\",\"Menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Categories 메뉴 링크 표시"
+  },
+  {
+    "group": "ao",
+    "id": "ao-scan",
+    "version": "2260ce38f19d7df608c64db085a4403b8c19503f",
+    "trace": [
+      "[\"button\",\"Otwórz menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-scan",
+    "version": "fb63921317e3d9b334359609db35b4db10b650d9",
+    "trace": [
+      "[\"button\",\"Otwórz menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ao",
+    "id": "ao-klintsy",
+    "version": "6e17847c9ccb9f19b69a9f2c80cd1326e099fcd3",
+    "trace": [
+      "[\"button\",\"Меню\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-klintsy",
+    "version": "9de459810a302f137e0a278238792a5203759772",
+    "trace": [
+      "[\"button\",\"Меню\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ao",
+    "id": "ao-retinal",
+    "version": "519860a265c72695767b317428074b53c6c10fc6",
+    "trace": [
+      "[\"button\",\"Open menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "01 How it works 메뉴 링크로 포커스가 이동하지 않음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-retinal",
+    "version": "18cfcb770e90defaea169817a1f6180f44cfe192",
+    "trace": [
+      "[\"button\",\"Open menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "01 How it works 메뉴 링크로 포커스 이동"
+  },
+  {
+    "group": "ao",
+    "id": "ao-customstrat",
+    "version": "3d6417262252beed64b7ff461bce05c3835833b7",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-customstrat",
+    "version": "0bb2ffce49f52a8685318ef256f406c0aee5fccc",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ao",
+    "id": "ao-mitten",
+    "version": "6006cafe32a9562781179c35297a202683483f7c",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-mitten",
+    "version": "9077037db23ed239448cfbfbc58724c26e5f038d",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ao",
+    "id": "ao-cafe",
+    "version": "253ab2459389219571a75ec8a99969b610282cef",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-cafe",
+    "version": "3db1740ef3ffac5108a40ea3e222ce6f8ff7ae24",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ao",
+    "id": "ao-scrollless",
+    "version": "b94c30d7c5cb03fbba96e4241f9e877d7a7e4ac1",
+    "trace": [
+      "[\"button\",\"Menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Why Scrollless 메뉴 링크 미표시"
+  },
+  {
+    "group": "ao",
+    "id": "ao-scrollless",
+    "version": "1f80a614bbb56d2648b4400011cccce9824edc8c",
+    "trace": [
+      "[\"button\",\"Menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Why Scrollless 메뉴 링크 표시"
+  },
+  {
+    "group": "ao",
+    "id": "ao-wrad",
+    "version": "88dee3a0848728ad6bdd27da7ae0d332d93f6c7f",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-wrad",
+    "version": "ecd76de36f7d94414dc11a0215dafb149fe728f5",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ao",
+    "id": "ao-lunlalin",
+    "version": "46f1a4cd3a5cb2d833741c281228d7bdb4a17f92",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-lunlalin",
+    "version": "bc041c0559cca742a647735d7cd9ecf94954deb2",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ao",
+    "id": "ao-soni",
+    "version": "72c6a828fe532ab2231a51d803a9491f9eeb0244",
+    "trace": [
+      "[\"button\",\"Open menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Projects 메뉴 링크 미표시"
+  },
+  {
+    "group": "ao",
+    "id": "ao-soni",
+    "version": "0ef81de0325c736bd68a02d6e4243205bfab9b77",
+    "trace": [
+      "[\"button\",\"Open menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Projects 메뉴 링크 표시"
+  },
+  {
+    "group": "ao",
+    "id": "ao-chosen",
+    "version": "12cd4f9a50d9c28eb89288118da9561928f3a6ca",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ao",
+    "id": "ao-chosen",
+    "version": "11b3a0f4f45a3379c07e5f63d57d83733220ad2d",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  }
+]

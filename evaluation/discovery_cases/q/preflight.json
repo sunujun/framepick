@@ -1,0 +1,46 @@
+[
+  {
+    "group": "q",
+    "id": "voces-escape",
+    "version": "603cf9de68adae00d7f4ce63be366d6d05fbe20f",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "메뉴가 계속 표시됨 · 메뉴 버튼에 초점이 보이지 않음"
+  },
+  {
+    "group": "q",
+    "id": "voces-escape",
+    "version": "f9f712c1d159631915d8d48e776b1d67864a6eb5",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 초점 복귀"
+  },
+  {
+    "group": "q",
+    "id": "voces-team",
+    "version": "603cf9de68adae00d7f4ce63be366d6d05fbe20f",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "[\"link\",\"Personas del Proyecto\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 참여자 페이지 제목 확인"
+  },
+  {
+    "group": "q",
+    "id": "voces-team",
+    "version": "f9f712c1d159631915d8d48e776b1d67864a6eb5",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "[\"link\",\"Personas del Proyecto\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 참여자 페이지 제목 확인"
+  }
+]

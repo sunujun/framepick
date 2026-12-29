@@ -1,0 +1,46 @@
+[
+  {
+    "group": "v",
+    "id": "sundara-properties",
+    "version": "68c06249a01fa43d0087aefd2cc1cd6c85b7f9c0",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Portfolio\",1]"
+    ],
+    "defect": true,
+    "evidence": "메뉴가 닫힘 · 목적지 제목이 화면에 없음"
+  },
+  {
+    "group": "v",
+    "id": "sundara-properties",
+    "version": "eb90c8d5d3269c62c3ee8172855f94cb031a4219",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Portfolio\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "v",
+    "id": "sundara-acquisition",
+    "version": "68c06249a01fa43d0087aefd2cc1cd6c85b7f9c0",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Process\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "v",
+    "id": "sundara-acquisition",
+    "version": "eb90c8d5d3269c62c3ee8172855f94cb031a4219",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Process\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  }
+]

@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>구현 비교 · Framepick</title>
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="kr.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="visual.css" />
+    <script type="module" src="visual.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="/" class="brand"
+        ><img width="29" src="logo.svg" alt="" />Framepick</a
+      >
+      <span class="crumb">/</span><strong>구현 비교</strong>
+      <button class="ghost" id="history" disabled>
+        <i data-i="List"></i>비교 기록
+      </button>
+      <button class="primary" id="new" disabled>
+        <i data-i="Plus"></i>새 비교
+      </button>
+    </header>
+    <div id="message" role="status" hidden></div>
+    <main>
+      <section id="start" hidden>
+        <i data-i="Columns2"></i>
+        <h1>레퍼런스와 구현 화면 비교</h1>
+        <p>
+          라이브러리에서 화면을 고르고 개발 중인 페이지나 직접 찍은 이미지와
+          비교하세요.
+        </p>
+        <button id="first" class="primary">레퍼런스 선택</button>
+      </section>
+      <div id="work" hidden>
+        <div class="heading">
+          <div>
+            <h1><a id="title"></a></h1>
+            <p id="source"></p>
+          </div>
+          <div class="actions">
+            <button class="ghost" id="configure">
+              <i data-i="SlidersHorizontal"></i>조건 변경
+            </button>
+            <button id="again" class="primary">
+              <i data-i="RefreshCw"></i>다시 캡처
+            </button>
+          </div>
+        </div>
+        <div id="warnings" hidden></div>
+        <div class="desk">
+          <section class="stagebox" aria-label="구현 화면 비교">
+            <div class="toolbar">
+              <div
+                class="segment"
+                id="modes"
+                role="group"
+                aria-label="보기 방식"
+              >
+                <button data-mode="pair">
+                  <i data-i="Columns2"></i>나란히
+                </button>
+                <button data-mode="swipe">
+                  <i data-i="ArrowLeftRight"></i>겹쳐 보기
+                </button>
+                <button data-mode="diff">
+                  <i data-i="ScanSearch"></i>차이 강조
+                </button>
+              </div>
+              <div class="end">
+                <button
+                  class="ghost"
+                  id="draw"
+                  aria-pressed="false"
+                  title="드래그한 사각형을 비교에서 제외"
+                >
+                  <i data-i="Crop"></i>영역 제외
+                </button>
+                <button class="ghost" id="size" aria-pressed="false">
+                  <i data-i="Expand"></i><span>원본 크기</span>
+                </button>
+              </div>
+            </div>
+            <div id="guide"></div>
+            <div id="pan">
+              <div id="sheet">
+                <div
+                  id="visual"
+                  tabindex="0"
+                  aria-label="구현 화면. 요소를 눌러 실제 CSS를 확인하세요."
+                >
+                  <div id="base" class="surface">
+                    <img id="ref-image" alt="레퍼런스" draggable="false" />
+                  </div>
+                  <div id="live" class="surface">
+                    <img id="live-image" alt="구현 화면" draggable="false" />
+                    <img id="heat" alt="" draggable="false" />
+                    <div id="outside"></div>
+                    <div id="markers"></div>
+                    <span id="outline" hidden></span>
+                    <span id="rubber" hidden></span>
+                  </div>
+                  <div id="handle"><span>↔</span></div>
+                  <input
+                    type="range"
+                    id="divider"
+                    aria-label="겹친 화면 구분선"
+                    min="0"
+                    max="100"
+                    value="50"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="legend">
+              <span id="legend"></span><span id="scale"></span>
+            </div>
+          </section>
+          <aside class="inspector">
+            <section class="metrics">
+              <div class="line">
+                <h2>달라진 픽셀</h2>
+                <button class="ghost" id="options">
+                  <i data-i="Settings"></i><span id="level"></span>
+                </button>
+              </div>
+              <strong id="percent"></strong>
+              <p id="total"></p>
+              <button id="prior" hidden></button>
+            </section>
+            <section id="layout"></section>
+            <section id="review" aria-labelledby="review-title" hidden>
+              <div class="line">
+                <h2 id="review-title"><i data-i="ScanEye"></i>차이 분석</h2>
+                <button
+                  id="review-run"
+                  aria-describedby="review-status"
+                  hidden
+                ></button>
+              </div>
+              <p id="review-status" role="status" aria-live="polite"></p>
+              <div
+                id="review-filters"
+                role="group"
+                aria-label="분류별 차이 보기"
+                hidden
+              ></div>
+            </section>
+            <section id="inspect" hidden></section>
+            <section id="ignored" hidden></section>
+            <section class="diff-list">
+              <h2 id="count"></h2>
+              <div id="regions"></div>
+            </section>
+            <p class="fine">
+              이미지의 차이에는 문구와 표시 데이터도 포함돼요. 색으로 표시한
+              곳을 확인해 주세요.
+            </p>
+          </aside>
+        </div>
+        <div class="tail">
+          <a id="save" class="ghost" download="implementation.png"
+            ><i data-i="Download"></i>구현 이미지 저장</a
+          >
+          <button id="delete" class="ghost">
+            <i data-i="Trash2"></i>기록 삭제
+          </button>
+        </div>
+      </div>
+    </main>
+    <dialog id="setup" aria-labelledby="setup-title">
+      <div class="line">
+        <h2 id="setup-title">새 비교</h2>
+        <button class="icon" data-close aria-label="닫기">
+          <i data-i="X"></i>
+        </button>
+      </div>
+      <form id="run-form">
+        <div class="line label">
+          레퍼런스<button type="button" class="sub" id="add">
+            <i data-i="ImagePlus"></i>화면 추가
+          </button>
+        </div>
+        <input
+          type="file"
+          accept="image/png,image/jpeg,image/webp"
+          id="reference-file"
+          hidden
+        />
+        <button type="button" id="picked"></button>
+        <div id="picker">
+          <input
+            id="find"
+            type="search"
+            placeholder="라이브러리에서 제목 검색"
+            aria-label="레퍼런스 검색"
+          />
+          <div id="choices"></div>
+        </div>
+        <div class="line label">
+          구현 화면
+          <div
+            class="segment"
+            id="sources"
+            role="group"
+            aria-label="구현 화면 가져오기"
+          >
+            <button type="button" data-source="url">로컬 웹</button
+            ><button type="button" data-source="file">이미지</button>
+          </div>
+        </div>
+        <div id="from-web">
+          <input
+            type="text"
+            inputmode="url"
+            id="url"
+            maxlength="1024"
+            placeholder="http://localhost:3000/"
+            aria-label="로컬 개발 서버 주소"
+            autocomplete="off"
+          />
+          <div class="line label">
+            캡처 크기
+            <div class="presets">
+              <button type="button" data-preset="ref">원본</button
+              ><button type="button" data-preset="390,844">모바일</button
+              ><button type="button" data-preset="1440,900">데스크톱</button>
+            </div>
+          </div>
+          <div class="dims">
+            <label
+              >너비<input
+                type="number"
+                id="width"
+                min="320"
+                max="2560"
+              />px</label
+            >×
+            <label
+              >높이<input
+                type="number"
+                id="height"
+                min="320"
+                max="3000"
+              />px</label
+            >
+          </div>
+          <p id="alignment"></p>
+          <p>
+            로그인하지 않은 새 브라우저로 첫 화면을 캡처합니다. 같은 주소의 읽기
+            요청만 허용해요. 비밀 정보가 없는 로컬 주소를 사용하세요.
+          </p>
+        </div>
+        <div id="from-file" hidden>
+          <input
+            type="file"
+            id="actual"
+            accept="image/jpeg,image/webp,image/png"
+            aria-label="구현 화면 이미지"
+          />
+          <p>
+            로그인하거나 클릭한 뒤의 화면은 직접 찍어 비교하세요. 이미지에서는
+            실제 CSS를 확인할 수 없어요.
+          </p>
+        </div>
+        <p class="notice" id="setup-error" role="alert"></p>
+        <div class="line submit">
+          <span>이 Mac에만 저장됩니다</span
+          ><button class="primary" id="submit">비교 시작</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="log" aria-labelledby="log-title">
+      <div class="line">
+        <h2 id="log-title">비교 기록</h2>
+        <button class="icon" data-close aria-label="닫기">
+          <i data-i="X"></i>
+        </button>
+      </div>
+      <div id="logs"></div>
+    </dialog>
+    <dialog id="threshold" aria-labelledby="threshold-title">
+      <div class="line">
+        <h2 id="threshold-title">색상 차이 기준</h2>
+        <button class="icon" data-close aria-label="닫기">
+          <i data-i="X"></i>
+        </button>
+      </div>
+      <p>
+        빨강, 초록, 파랑 중 한 채널이라도 차이가 설정값을 넘으면 표시합니다.
+        값을 높이면 압축이나 글자 가장자리의 작은 차이가 줄어요.
+      </p>
+      <div class="line slider">
+        <input
+          type="range"
+          id="tolerance"
+          min="0"
+          max="120"
+          aria-label="색상 차이 기준"
+        /><output id="value"></output>
+      </div>
+      <div class="line submit">
+        <button id="default" class="ghost">기본값 26</button
+        ><button id="apply" class="primary">다시 계산</button>
+      </div>
+    </dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <div class="line">
+        <h2 id="confirm-title">비교 기록을 삭제할까요?</h2>
+      </div>
+      <p>
+        구현 이미지와 제외한 영역이 함께 삭제됩니다. 레퍼런스는 라이브러리에
+        남습니다.
+      </p>
+      <div class="line submit">
+        <button data-close class="ghost">취소</button
+        ><button id="remove" class="primary">삭제</button>
+      </div>
+    </dialog>
+  </body>
+</html>

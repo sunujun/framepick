@@ -1,0 +1,88 @@
+[
+  {
+    "group": "ac",
+    "id": "flyrank-call",
+    "version": "dd210cc9e60c40803e00d5814123f1350bfb9196",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "문의 영역의 통화 예약 항목에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ac",
+    "id": "flyrank-call",
+    "version": "853080447650bf224b82471510c2ccf5486076ee",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "문의 영역의 통화 예약 항목에 포커스가 보임"
+  },
+  {
+    "group": "ac",
+    "id": "flyrank-email",
+    "version": "dd210cc9e60c40803e00d5814123f1350bfb9196",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "문의 양식 이메일 입력란에 포커스가 보임"
+  },
+  {
+    "group": "ac",
+    "id": "flyrank-email",
+    "version": "853080447650bf224b82471510c2ccf5486076ee",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "문의 양식 이메일 입력란에 포커스가 보임"
+  },
+  {
+    "group": "ac",
+    "id": "volk-bypass",
+    "version": "ba4ff4fd3388a0d53a6617d4fe27b48551c7d939",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 포커스에서 본문으로 건너뛸 수 있는 바로가기가 없음"
+  },
+  {
+    "group": "ac",
+    "id": "volk-bypass",
+    "version": "9a382315898ffd5e2aa318eefab75a51c9982e5a",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "본문 바로가기에 포커스가 보임"
+  },
+  {
+    "group": "ac",
+    "id": "volk-math",
+    "version": "ba4ff4fd3388a0d53a6617d4fe27b48551c7d939",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "커뮤니티의 수학 동아리 링크에 포커스가 보임"
+  },
+  {
+    "group": "ac",
+    "id": "volk-math",
+    "version": "9a382315898ffd5e2aa318eefab75a51c9982e5a",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "커뮤니티의 수학 동아리 링크에 포커스가 보임"
+  }
+]

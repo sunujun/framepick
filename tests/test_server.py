@@ -472,22 +472,26 @@ def test_cascade_is_read_only_and_checks_screen_revision(client, monkeypatch):
     result = {"predicted": "목록", "first": "랜딩", "reviewed": True}
     called = []
 
-    def run(*_, enhanced):
-        called.append(enhanced)
+    def run(*_, enhanced, calibrated, evidence, fused, banner, search, surface, pixel, detector, spatial, refined, semantic, utility, focus, origin, layers, purpose, structure, joint, transition, motion, locality, contest, veto, stable, results, refresh=False):
+        called.append((enhanced, calibrated, evidence, fused, banner, search, surface, pixel, detector, spatial, refined, semantic, utility, focus, origin, layers, purpose, structure, joint, transition, motion, locality, contest, veto, stable, results))
         return result
 
     monkeypatch.setattr(server.classify_screen, "from_library", run)
     assert client.post(route, json={**body, "consensus": True}).status_code == 503
     monkeypatch.setattr(server.classify_screen, "signals_ready", lambda: True)
     assert client.post(route, json={**body, "consensus": True}).json() == result
-    assert called == [True]
+    flags = ("consensus", "calibrated", "evidence", "fused", "banner", "search", "surface", "pixel", "detector", "spatial", "refined", "semantic", "utility", "focus", "origin", "layers", "purpose", "structure", "joint", "transition", "motion", "locality", "contest", "veto", "stable", "results")
+    assert called == [tuple(key == "consensus" for key in flags)]
+    for i, method in enumerate(flags[1:], 1):
+        for other in flags[:i]:
+            assert client.post(route, json={**body, method: True, other: True}).status_code == 422
+        assert client.post(route, json={**body, method: True}).json() == result
     assert client.post(route, json=body).json() == result
     assert client.get("/api/library").json()["items"] == before["items"]
     assert not client.get("/api/library").json()["feedback"]
+    assert called == [tuple(key == mode for key in flags) for mode in (*flags, None)]
 
-    assert called == [True, False]
-
-    def replace(data, raw, *, enhanced):
+    def replace(data, raw, *, enhanced, calibrated, evidence, fused, banner, search, surface, pixel, detector, spatial, refined, semantic, utility, focus, origin, layers, purpose, structure, joint, transition, motion, locality, contest, veto, stable, results, refresh=False):
         with server.db() as c:
             c.execute("UPDATE screens SET revision=revision+1 WHERE id=?", (row["id"],))
         return result
@@ -495,3 +499,57 @@ def test_cascade_is_read_only_and_checks_screen_revision(client, monkeypatch):
     monkeypatch.setattr(server.classify_screen, "from_library", replace)
     assert client.post(route, json=body).status_code == 409
     assert client.post(route, json=body).status_code == 409
+
+
+def test_semantic_refresh_prevents_stale_hits_and_keeps_revision(client, monkeypatch):
+    row = upload(client, image()).json()
+    route = f"/api/screens/{row['id']}/classify"
+    before = client.get("/api/library").json()["items"]
+    request = {"revision": before[0]["revision"]}
+    app = server.classify_screen
+    monkeypatch.setattr(app, "ready", lambda: True)
+    calls = []
+
+    def classify(raw, *_, **kwargs):
+        assert kwargs["semantic"]
+        calls.append(raw)
+        return {
+            "predicted": "목록" if len(calls) == 1 else "상세",
+            "retry_status": "skip",
+            "error": None,
+        }
+
+    monkeypatch.setattr(app.compare_inference, "on_demand", classify)
+    assert client.post(route, json={**request, "refresh": True}).status_code == 422
+    request["semantic"] = True
+    assert client.post(route, json=request).json()["cache_hit"] is False
+    assert client.post(route, json=request).json()["cache_hit"] is True
+    new = client.post(route, json={**request, "refresh": True}).json()
+    assert new["predicted"] == "상세" and not new["cache_hit"]
+    assert client.post(route, json=request).json()["predicted"] == "상세"
+    assert len(calls) == 2
+    assert client.get("/api/library").json()["items"] == before
+
+
+@pytest.mark.parametrize("mode", ["transition", "motion", "locality", "contest", "veto", "stable", "results"])
+def test_transition_comparison_uses_selected_image_and_does_not_write(client,monkeypatch,mode):
+    previous=upload(client,image('blue')).json()
+    next_screen=upload(client,image('red')).json()
+    path=f"/api/screens/{next_screen['id']}/classify"
+    before=client.get('/api/library').json()
+    body=dict(revision=next(v["revision"] for v in before["items"] if v["id"]==next_screen["id"]),
+              before_id=str(previous["id"]), **{mode:True})
+    calls=[]
+    def run(data,raw,**kwargs):
+        assert kwargs[mode] and sum(kwargs[k] for k in ("transition","motion","locality","contest","veto","stable","results")) == 1
+        calls.append((raw,kwargs["previous"]))
+        return {"predicted":"기타"}
+    monkeypatch.setattr(server.classify_screen,"ready",lambda:True)
+    monkeypatch.setattr(server.classify_screen,"from_library",run)
+    assert client.post(path,json=body).status_code==200
+    assert len(calls)==1 and calls[0][0]!=calls[0][1]
+    assert client.post(path,json=dict(body,transition=False,motion=False,locality=False,contest=False,veto=False,stable=False,results=False)).status_code==422
+    assert client.post(path,json=dict(body,transition=True,motion=True)).status_code==422
+    assert client.post(path,json=dict(body,before_id=str(next_screen["id"]))).status_code==422
+    assert client.post(path,json=dict(body,before_id="9999999")).status_code==404
+    assert before["items"]==client.get('/api/library').json()["items"]

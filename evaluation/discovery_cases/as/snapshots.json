@@ -1,0 +1,211 @@
+[
+  {
+    "port": 5560,
+    "repo": "billyx86/javascript-calculator",
+    "commit": "c066a4de7e1e97df7e0f2065050d871bbbcd9ce3",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "10cfefb474757a38c9f2279145670d4f32a0a296c80307b4f335fc9bd0a46097",
+    "root": "samples/2/before"
+  },
+  {
+    "port": 5561,
+    "repo": "billyx86/javascript-calculator",
+    "commit": "c6f6e904d8573091c8e23b1037ca74fe1c267426",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "dbd1909d00804b32d44b2519dbeb964281754468b87da55e07f4ac07d1458366",
+    "root": "samples/2/after"
+  },
+  {
+    "port": 5562,
+    "repo": "mjfabricacaetanoauto-stack/simulador-pensoes",
+    "commit": "31f1d2b5f9b93150aa714a79a4a2f16300cae050",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "897958b34f8516db37438275ba55f56af87571cae0ca9c702e1d880f47ad7195",
+    "root": "samples/16/before"
+  },
+  {
+    "port": 5563,
+    "repo": "mjfabricacaetanoauto-stack/simulador-pensoes",
+    "commit": "f9af6138450374f017ae5668d12311511dec14df",
+    "paths": [
+      "index.html",
+      "simulator.js"
+    ],
+    "sha256": "360c165fc9d786701a432cb59639a394fa7bbb84ab8e9bfec5a959d850cf6615",
+    "root": "samples/16/after"
+  },
+  {
+    "port": 5564,
+    "repo": "M1llsie/M1llsie-summative-repository",
+    "commit": "06c07e9d4cb56c0bd88a9920141e588917f5c0dd",
+    "paths": [
+      "app/index.html"
+    ],
+    "sha256": "bfb352f6a6752fae77b523d55fd34dcf4d3c3ad2748418370aec58852d70447d",
+    "root": "samples/33/before"
+  },
+  {
+    "port": 5565,
+    "repo": "M1llsie/M1llsie-summative-repository",
+    "commit": "b58b7d4949a9d87e864938b24425cddf90421ae1",
+    "paths": [
+      "app/index.html"
+    ],
+    "sha256": "f2f7ca6acb7828afbdcd19e311e03a254253bf817f029555de422a0c3c70dfd9",
+    "root": "samples/33/after"
+  },
+  {
+    "port": 5566,
+    "repo": "Napier40/calculators",
+    "commit": "e1862fccac8ebb480727e45c7bcb8a535a3f305f",
+    "paths": [
+      "tip-calculator/index.html",
+      "tip-calculator/script.js",
+      "tip-calculator/style.css"
+    ],
+    "sha256": "c99b5c9504d8df8db5a33bc1b98e3025720f3eb01281fb5d256735fd6eb3ae44",
+    "root": "samples/320/before"
+  },
+  {
+    "port": 5567,
+    "repo": "Napier40/calculators",
+    "commit": "8aa4472eed177d91d24ede12c684818d59cbd1a0",
+    "paths": [
+      "tip-calculator/index.html",
+      "tip-calculator/script.js",
+      "tip-calculator/style.css"
+    ],
+    "sha256": "ed29ab10f31608a39f4282160c860a8998b78b3a391bb1fad2f20b09581a9dea",
+    "root": "samples/320/after"
+  },
+  {
+    "port": 5568,
+    "repo": "harshini16906/E-Commerece",
+    "commit": "c5cfeb3832db0bb0fcaaead44c5555af31f6d460",
+    "paths": [
+      "gift-haven/css/style.css",
+      "gift-haven/index.html",
+      "gift-haven/js/script.js"
+    ],
+    "sha256": "7f21ea1e770f8af9315606cd761a959914ff8ecaafde1464ade5cea4d79c5a54",
+    "root": "samples/412/before"
+  },
+  {
+    "port": 5569,
+    "repo": "harshini16906/E-Commerece",
+    "commit": "cffe102c2b4d3b2f8337527e0da0704704edc5fb",
+    "paths": [
+      "gift-haven/css/style.css",
+      "gift-haven/index.html",
+      "gift-haven/js/script.js"
+    ],
+    "sha256": "901b1574a8e2ab85a8b1b5516da310b87f8487a7c5dcd34cfcf57d6bbaa588ab",
+    "root": "samples/412/after"
+  },
+  {
+    "port": 5570,
+    "repo": "Julian-Bazo/odin-calculator",
+    "commit": "0941a593de1418dd0949909b1ebd437088cd5b54",
+    "paths": [
+      "index.html",
+      "javascript.js",
+      "styles.css"
+    ],
+    "sha256": "cf3d58802a367301b2be6a036ce846bfa04e9619aa62c111be349474dd507558",
+    "root": "samples/494/before"
+  },
+  {
+    "port": 5571,
+    "repo": "Julian-Bazo/odin-calculator",
+    "commit": "4cce23f957919e2489dce28eb3b6942dbf1a138d",
+    "paths": [
+      "index.html",
+      "javascript.js",
+      "styles.css"
+    ],
+    "sha256": "ad563983025b49c139cf82b8fc3f9bf3e4465b4e739459a66c197e58bfc44f51",
+    "root": "samples/494/after"
+  },
+  {
+    "port": 5572,
+    "repo": "avik-ch/simple-calculator",
+    "commit": "fdb0e1715f6e883127cecff4d9a39b1628fd70f7",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "78e57b170efe8b689110a6ae9e42c9f994d789bf50b4f85ac8fd3b97fb05b5c8",
+    "root": "samples/497/before"
+  },
+  {
+    "port": 5573,
+    "repo": "avik-ch/simple-calculator",
+    "commit": "cf4bcb3d7368d92bb91104776db65653161f3f0b",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "7900e4dd40a22d9d42fa1cd382bc4274365b5a87a4af8089c7a1888f75d768bd",
+    "root": "samples/497/after"
+  },
+  {
+    "port": 5574,
+    "repo": "rafa1510/calculator",
+    "commit": "90528a6d53db88ada0b93092c73c2a87a3537ed4",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "8d4eece6aacfaf1207aeb33804b48593c10b7a47e0379bc5862a3e08e9a6d8ba",
+    "root": "samples/498/before"
+  },
+  {
+    "port": 5575,
+    "repo": "rafa1510/calculator",
+    "commit": "93f45392556e998304ea36f25278a2c1255560e3",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "f9365e6f5a4052403f7aa8d952d47a6d158b392b2c185e5aade69e1ec0a158f5",
+    "root": "samples/498/after"
+  },
+  {
+    "port": 5576,
+    "repo": "jlcarg/project-calculator",
+    "commit": "2a3abac572a1f6d1fa13bacd47026893b62fe713",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "58ef9b1097c7b2c84802d099e4a7a9d90284cb041e1e3f143d41aed5946b7cd4",
+    "root": "samples/500/before"
+  },
+  {
+    "port": 5577,
+    "repo": "jlcarg/project-calculator",
+    "commit": "68af47046277cf9d2af1dcb82ffcd1e963497dda",
+    "paths": [
+      "index.html",
+      "script.js",
+      "style.css"
+    ],
+    "sha256": "ff476897176f0f21dc3709ab403c8410e6f2fa1a2c22bad3c56e5c91e7131a3d",
+    "root": "samples/500/after"
+  }
+]

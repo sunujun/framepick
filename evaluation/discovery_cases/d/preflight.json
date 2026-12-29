@@ -1,0 +1,46 @@
+[
+  {
+    "group": "d",
+    "id": "malin-dismiss",
+    "version": "9fa5dbbdf3c949bd28df2723d5f0081d3a7bca85",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "모바일 탐색 창이 계속 열려 있음 · 여는 버튼에 초점이 있음"
+  },
+  {
+    "group": "d",
+    "id": "malin-dismiss",
+    "version": "017500488fc1e6dc1735be0db9eae0bd192d8ba0",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "모바일 탐색 창이 닫힘 · 여는 버튼에 초점이 있음"
+  },
+  {
+    "group": "d",
+    "id": "malin-grounds",
+    "version": "9fa5dbbdf3c949bd28df2723d5f0081d3a7bca85",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"OUTSIDE\",1]"
+    ],
+    "defect": false,
+    "evidence": "모바일 탐색 창이 닫힘"
+  },
+  {
+    "group": "d",
+    "id": "malin-grounds",
+    "version": "017500488fc1e6dc1735be0db9eae0bd192d8ba0",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"OUTSIDE\",1]"
+    ],
+    "defect": false,
+    "evidence": "모바일 탐색 창이 닫힘"
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "group": "w",
+    "id": "ascend-quote",
+    "version": "762b12d155c1ea6dd432a5f53ace569b87c264b1",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "닫힌 메뉴 안의 링크에 포커스가 들어감"
+  },
+  {
+    "group": "w",
+    "id": "ascend-quote",
+    "version": "884b587e50a3cf79682dc0adee4ac7809c848068",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "본문의 무료 견적 링크에 포커스가 보임"
+  },
+  {
+    "group": "w",
+    "id": "ascend-area",
+    "version": "762b12d155c1ea6dd432a5f53ace569b87c264b1",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "하단 입스위치 서비스 지역 링크에 포커스가 보임"
+  },
+  {
+    "group": "w",
+    "id": "ascend-area",
+    "version": "884b587e50a3cf79682dc0adee4ac7809c848068",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "하단 입스위치 서비스 지역 링크에 포커스가 보임"
+  },
+  {
+    "group": "w",
+    "id": "notch-download",
+    "version": "ecd1d09f2558b374b2149f36deccdc57bead23ee",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "화면에 보이지 않는 맨 위로 버튼에 포커스가 들어감"
+  },
+  {
+    "group": "w",
+    "id": "notch-download",
+    "version": "ef4c865dcdcfeab0d64538a1b1835ce4a7a2d398",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "본문의 다운로드 링크에 포커스가 보임"
+  },
+  {
+    "group": "w",
+    "id": "notch-menu",
+    "version": "ecd1d09f2558b374b2149f36deccdc57bead23ee",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "모바일 메뉴 버튼에 포커스가 보임"
+  },
+  {
+    "group": "w",
+    "id": "notch-menu",
+    "version": "ef4c865dcdcfeab0d64538a1b1835ce4a7a2d398",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "모바일 메뉴 버튼에 포커스가 보임"
+  }
+]

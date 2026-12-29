@@ -1,0 +1,24 @@
+{
+  "5db8a2644ffbcd7c7b46a7c7525f3a3a20207870": [
+    "app.js",
+    "index.html",
+    "style.css"
+  ],
+  "e029da3735bed8cdd0d05f88a6da31c0282c559e": [
+    "app.js",
+    "index.html",
+    "style.css"
+  ],
+  "41adaa7415ef7123696d461390b48f21f9029bd0": [
+    "assets/css/site.css",
+    "assets/js/site.js",
+    "index.html",
+    "products/index.html"
+  ],
+  "f40413cc27c68c84fe4fb4f7c5a198cafdf99cdb": [
+    "assets/css/site.css",
+    "assets/js/site.js",
+    "index.html",
+    "products/index.html"
+  ]
+}

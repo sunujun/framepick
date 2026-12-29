@@ -1,0 +1,60 @@
+[
+  {
+    "project": "Arth Atelier",
+    "source": "https://github.com/mudani33/Arth-New/commit/6def2f7bcf866b298f514b4455c6007ef839c94e",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "77bf7fb4725acb0f24414424c00709d3b1e13a4a",
+        "url": "http://127.0.0.1:5040/traceability.html"
+      },
+      {
+        "version": "6def2f7bcf866b298f514b4455c6007ef839c94e",
+        "url": "http://127.0.0.1:5042/traceability.html"
+      }
+    ],
+    "id": "arth-catalogue",
+    "title": "의류 전체 목록과 분류 필터로 이동",
+    "goal": "I should be able to reach the full clothing catalogue with category filters from the mobile navigation.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#menuToggle"
+      },
+      {
+        "action": "click",
+        "selector": "#mobileMenu a[href=\"index.html#collection\"], #mobileMenu a[href=\"shop.html\"]"
+      }
+    ]
+  },
+  {
+    "project": "Arth Atelier",
+    "source": "https://github.com/mudani33/Arth-New/commit/6def2f7bcf866b298f514b4455c6007ef839c94e",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "77bf7fb4725acb0f24414424c00709d3b1e13a4a",
+        "url": "http://127.0.0.1:5040/traceability.html"
+      },
+      {
+        "version": "6def2f7bcf866b298f514b4455c6007ef839c94e",
+        "url": "http://127.0.0.1:5042/traceability.html"
+      }
+    ],
+    "id": "arth-story",
+    "title": "브랜드 소개 페이지로 이동",
+    "goal": "The mobile navigation should let me reach the brand story and see its introductory heading.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#menuToggle"
+      },
+      {
+        "action": "click",
+        "selector": "#mobileMenu a[href=\"about.html\"]"
+      }
+    ]
+  }
+]

@@ -1,0 +1,762 @@
+[
+  {
+    "sample": "001",
+    "owner": 0.973587,
+    "beforeOwner": "목록",
+    "ownerAction": "none",
+    "beforeProtection": "목록",
+    "protect": 0.038256,
+    "keep": false,
+    "group": "ambiguous_results",
+    "probe": {
+      "cue": "peers",
+      "result": "목록",
+      "seconds": 2.74581,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "002",
+    "owner": null,
+    "beforeOwner": "설정",
+    "ownerAction": "none",
+    "beforeProtection": "설정",
+    "protect": 0.086522,
+    "keep": false,
+    "group": "isolated",
+    "probe": {
+      "cue": "hero",
+      "result": "설정",
+      "seconds": 2.670862,
+      "inTrial": false,
+      "eligible": false
+    }
+  },
+  {
+    "sample": "003",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "004",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": 0.132172,
+    "keep": false,
+    "group": "changed_page",
+    "probe": {
+      "cue": "hero",
+      "result": "랜딩",
+      "seconds": 2.711444,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "005",
+    "owner": 0.00955,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": null,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "results",
+      "result": "목록",
+      "seconds": 2.703881,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "006",
+    "owner": 0.021884,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.012688,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.80634,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "007",
+    "owner": null,
+    "beforeOwner": "설정",
+    "ownerAction": "none",
+    "beforeProtection": "설정",
+    "protect": 0.039792,
+    "keep": false,
+    "group": "isolated",
+    "probe": {
+      "cue": "hero",
+      "result": "설정",
+      "seconds": 2.668438,
+      "inTrial": false,
+      "eligible": false
+    }
+  },
+  {
+    "sample": "008",
+    "owner": 0.013878,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.253338,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.699014,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "009",
+    "owner": 0.024685,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.015856,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "article",
+      "result": "기타",
+      "seconds": 2.69527,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "010",
+    "owner": 0.024739,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.019457,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "article",
+      "result": "기타",
+      "seconds": 2.756562,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "011",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "012",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "013",
+    "owner": 0.027724,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.200023,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "article",
+      "result": "기타",
+      "seconds": 2.702035,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "014",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "015",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "016",
+    "owner": 0.042584,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.012499,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.707431,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "017",
+    "owner": null,
+    "beforeOwner": "설정",
+    "ownerAction": "none",
+    "beforeProtection": "설정",
+    "protect": 0.18125,
+    "keep": false,
+    "group": "isolated",
+    "probe": {
+      "cue": "hero",
+      "result": "설정",
+      "seconds": 2.674724,
+      "inTrial": false,
+      "eligible": false
+    }
+  },
+  {
+    "sample": "018",
+    "owner": 0.019152,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": null,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "query",
+      "result": "기타",
+      "seconds": 2.708865,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "019",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "020",
+    "owner": 0.988202,
+    "beforeOwner": "목록",
+    "ownerAction": "none",
+    "beforeProtection": "목록",
+    "protect": null,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "results",
+      "result": "목록",
+      "seconds": 2.716477,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "021",
+    "owner": 0.419067,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.115917,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.712174,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "022",
+    "owner": null,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": null,
+    "keep": false,
+    "group": "risky_page",
+    "probe": {
+      "cue": "peers",
+      "result": "기타",
+      "seconds": 2.740871,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "023",
+    "owner": 0.028361,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.019779,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.705332,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "024",
+    "owner": null,
+    "beforeOwner": "설정",
+    "ownerAction": "none",
+    "beforeProtection": "설정",
+    "protect": 0.212425,
+    "keep": false,
+    "group": "isolated",
+    "probe": {
+      "cue": "hero",
+      "result": "설정",
+      "seconds": 2.74552,
+      "inTrial": false,
+      "eligible": false
+    }
+  },
+  {
+    "sample": "025",
+    "owner": 0.050168,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": null,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.753699,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "026",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "page",
+    "probe": {
+      "cue": "hero",
+      "result": "랜딩",
+      "seconds": 2.716203,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "027",
+    "owner": 0.047324,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.157927,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.746658,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "028",
+    "owner": 0.011189,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": null,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "query",
+      "result": "기타",
+      "seconds": 2.717374,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "029",
+    "owner": 0.019863,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.014537,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "article",
+      "result": "기타",
+      "seconds": 2.701502,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "030",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "031",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "032",
+    "owner": 0.044659,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.087074,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.737466,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "033",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "034",
+    "owner": null,
+    "beforeOwner": "설정",
+    "ownerAction": "none",
+    "beforeProtection": "설정",
+    "protect": 0.210216,
+    "keep": false,
+    "group": "isolated",
+    "probe": {
+      "cue": "hero",
+      "result": "설정",
+      "seconds": 2.696614,
+      "inTrial": false,
+      "eligible": false
+    }
+  },
+  {
+    "sample": "035",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "036",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "037",
+    "owner": null,
+    "beforeOwner": "상세",
+    "ownerAction": "none",
+    "beforeProtection": "상세",
+    "protect": null,
+    "keep": false,
+    "group": "risky_page",
+    "probe": {
+      "cue": "article",
+      "result": "상세",
+      "seconds": 2.716689,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "038",
+    "owner": 0.967706,
+    "beforeOwner": "목록",
+    "ownerAction": "none",
+    "beforeProtection": "목록",
+    "protect": 0.061915,
+    "keep": false,
+    "group": "ambiguous_results",
+    "probe": {
+      "cue": "results",
+      "result": "목록",
+      "seconds": 2.72399,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "039",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "040",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "041",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": 0.161065,
+    "keep": false,
+    "group": "changed_page",
+    "probe": {
+      "cue": "metrics",
+      "result": "대시보드",
+      "seconds": 2.715648,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "042",
+    "owner": null,
+    "beforeOwner": "로그인",
+    "ownerAction": "none",
+    "beforeProtection": "로그인",
+    "protect": null,
+    "keep": false,
+    "group": "modal",
+    "probe": {
+      "cue": "credentials",
+      "result": "로그인",
+      "seconds": 2.716654,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "043",
+    "owner": 0.777862,
+    "beforeOwner": "목록",
+    "ownerAction": "none",
+    "beforeProtection": "목록",
+    "protect": 0.014536,
+    "keep": false,
+    "group": "ambiguous_results",
+    "probe": {
+      "cue": "peers",
+      "result": "목록",
+      "seconds": 2.748467,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "044",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "page",
+    "probe": {
+      "cue": "schedule",
+      "result": "랜딩",
+      "seconds": 2.692879,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "045",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "046",
+    "owner": 0.006396,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": null,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "results",
+      "result": "목록",
+      "seconds": 2.736137,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "047",
+    "owner": 0.960574,
+    "beforeOwner": "목록",
+    "ownerAction": "none",
+    "beforeProtection": "목록",
+    "protect": 0.080362,
+    "keep": false,
+    "group": "ambiguous_results",
+    "probe": {
+      "cue": "results",
+      "result": "목록",
+      "seconds": 2.786758,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "048",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "isolated",
+    "probe": null
+  },
+  {
+    "sample": "049",
+    "owner": 0.038189,
+    "beforeOwner": "기타",
+    "ownerAction": "none",
+    "beforeProtection": "기타",
+    "protect": 0.012557,
+    "keep": false,
+    "group": "search",
+    "probe": {
+      "cue": "hero",
+      "result": "기타",
+      "seconds": 2.719793,
+      "inTrial": false,
+      "eligible": true
+    }
+  },
+  {
+    "sample": "050",
+    "owner": null,
+    "beforeOwner": "랜딩",
+    "ownerAction": "none",
+    "beforeProtection": "랜딩",
+    "protect": null,
+    "keep": false,
+    "group": "risky_page",
+    "probe": {
+      "cue": "hero",
+      "result": "랜딩",
+      "seconds": 2.713005,
+      "inTrial": false,
+      "eligible": true
+    }
+  }
+]

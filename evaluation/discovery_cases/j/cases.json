@@ -1,0 +1,62 @@
+[
+  {
+    "project": "bylx.dev",
+    "source": "https://github.com/alinelx/bylx/commit/63667bc279045d2a8e489f03e5e20223848c4f92",
+    "width": 1280,
+    "height": 800,
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4924/#projects",
+        "version": "b4e5dfd4c6a0d9eba9fb441e126ee836e3dd9b46"
+      },
+      {
+        "url": "http://127.0.0.1:4926/#projects",
+        "version": "63667bc279045d2a8e489f03e5e20223848c4f92"
+      }
+    ],
+    "id": "bylx-restore",
+    "title": "자동화 프로젝트 상세 창을 닫으면 기존 카드로 포커스 복귀",
+    "goal": "Dismissing the office workflow project details with Escape should return keyboard focus to the card that opened them.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-modal-target=\"casestudy-gas-modal\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "bylx.dev",
+    "source": "https://github.com/alinelx/bylx/commit/63667bc279045d2a8e489f03e5e20223848c4f92",
+    "width": 1280,
+    "height": 800,
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4924/#projects",
+        "version": "b4e5dfd4c6a0d9eba9fb441e126ee836e3dd9b46"
+      },
+      {
+        "url": "http://127.0.0.1:4926/#projects",
+        "version": "63667bc279045d2a8e489f03e5e20223848c4f92"
+      }
+    ],
+    "id": "bylx-dismiss",
+    "title": "문의 창에서 입력 없이 돌아가기",
+    "goal": "The contact form should disappear when dismissed with Escape.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.about-cta"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  }
+]

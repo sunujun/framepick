@@ -104,7 +104,43 @@ CASCADE = "cascade"
 CONSENSUS = "consensus"
 LAZY = "lazy"
 QUEUED = "queued"
-LOW_MEMORY = (LAZY, QUEUED)
+WINDOWED = "windowed"
+MAPPED = "mapped"
+COMPACT = "compact"
+CALIBRATED = "calibrated"
+EVIDENCE = "evidence"
+FUSED = "fused"
+BANNER = "banner"
+SEARCH = "search"
+SURFACE = "surface"
+PIXEL = "pixel"
+DETECTOR = "detector"
+SPATIAL = "spatial"
+REFINED = "refined"
+SEMANTIC = "semantic"
+UTILITY = "utility"
+FOCUS = "focus"
+ORIGIN = "origin"
+LAYERS = "layers"
+PURPOSE = "purpose"
+STRUCTURE = "structure"
+JOINT = "joint"
+TRANSITION = "transition"
+MOTION = "motion"
+LOCALITY = "locality"
+CONTEST = "contest"
+VETO = "veto"
+STABLE = "stable"
+RESULTS = "results"
+# Keep the numeric feature vector and prior state snapshot in the private report only.
+RESULT_FIELDS = ("result_kind", "kind_scores", "list_error_score", "before_list", "list_changed")
+RESULT_INTERNAL = ("list_features", "before_list_detail")
+MAPPED_LOADERS = (MAPPED, COMPACT, CALIBRATED, EVIDENCE, FUSED, BANNER, SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS)
+WINDOW_MAX_REVIEWS = 4
+WINDOW_TARGET_MS = 12_000
+SHORT_BATCH = (WINDOWED, *MAPPED_LOADERS)
+BATCHED = (QUEUED, *SHORT_BATCH)
+LOW_MEMORY = (LAZY, *BATCHED)
 ROUTERS = (CASCADE, CONSENSUS, *LOW_MEMORY)
 SWITCH_FIELDS = (
     "switch_ms",
@@ -121,6 +157,34 @@ NAMES = {
     CASCADE: "Qwen 4B → 8B",
     LAZY: "Qwen 4B → 8B (필요할 때 로드)",
     QUEUED: "Qwen 4B → 8B (모아서 재검토)",
+    WINDOWED: "Qwen 4B → 8B (짧게 모아 재검토)",
+    MAPPED: "Qwen 4B → 8B (빠른 교체)",
+    COMPACT: "Qwen 4B → 8B (4B 입력 축소)",
+    RESULTS: "Qwen 4B → 8B (검색 결과 구분·목록 교정)",
+    STABLE: "Qwen 4B → 8B (검색·배너 경합과 유형 보호)",
+    VETO: "Qwen 4B → 8B (후보별 제외·검색 결과 구분)",
+    CONTEST: "Qwen 4B → 8B (다중 후보·입력란 변화)",
+    LOCALITY: "Qwen 4B → 8B (검색 영역·화면 변화)",
+    MOTION: "Qwen 4B → 8B (변화 기반 판정 유지)",
+    TRANSITION: "Qwen 4B → 8B (판정 유지·화면 변화)",
+    JOINT: "Qwen 4B → 8B (상태 재판정·근거 통합)",
+    STRUCTURE: "Qwen 4B → 8B (모달 경계·반복 구조)",
+    PURPOSE: "Qwen 4B → 8B (활성 점수·모달 작업)",
+    LAYERS: "Qwen 4B → 8B (활성 상태·배너 탐지)",
+    ORIGIN: "Qwen 4B → 8B (요소 소속·첫 답 보호)",
+    FOCUS: "Qwen 4B → 8B (창 내부·변경 근거)",
+    UTILITY: "Qwen 4B → 8B (오류 예측·비용 고려)",
+    SEMANTIC: "Qwen 4B → 8B (UI 의미·추가 확인)",
+    REFINED: "Qwen 4B → 8B (영역 보정·판정 조정)",
+    SPATIAL: "Qwen 4B → 8B (영역 관계·선택 확대)",
+    DETECTOR: "Qwen 4B → 8B (학습형 영역 탐지)",
+    PIXEL: "Qwen 4B → 8B (아이콘·입력 영역 탐지)",
+    SURFACE: "Qwen 4B → 8B (검색창·작업 분리)",
+    SEARCH: "Qwen 4B → 8B (검색창 판정)",
+    BANNER: "Qwen 4B → 8B (배너 판정)",
+    FUSED: "Qwen 4B → 8B (통합 판정)",
+    EVIDENCE: "Qwen 4B → 8B (근거 비교)",
+    CALIBRATED: "Qwen 4B → 8B (유형별 재검토)",
     CONSENSUS: "Qwen 4B → 8B (불일치 반영)",
 }
 

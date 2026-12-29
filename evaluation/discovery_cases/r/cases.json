@@ -1,0 +1,63 @@
+[
+  {
+    "id": "hc-tab",
+    "title": "접힌 모바일 메뉴를 건너뛰는 키보드 이동",
+    "goal": "With the mobile menu collapsed, the second Tab stop from page load should be the visible theme switch.",
+    "project": "Hans Cho",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/hansbbans/personal-site/commit/c99a6a0e72033d4dac80b67a44051753b1daabb3",
+    "versions": [
+      {
+        "version": "d11291eda2d15baab8b7937141682378fdf7895c",
+        "url": "http://127.0.0.1:4984/"
+      },
+      {
+        "version": "c99a6a0e72033d4dac80b67a44051753b1daabb3",
+        "url": "http://127.0.0.1:4986/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "hc-dismiss",
+    "title": "키보드로 모바일 메뉴 닫기",
+    "goal": "Escape should dismiss the expanded mobile navigation panel.",
+    "project": "Hans Cho",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/hansbbans/personal-site/commit/c99a6a0e72033d4dac80b67a44051753b1daabb3",
+    "versions": [
+      {
+        "version": "d11291eda2d15baab8b7937141682378fdf7895c",
+        "url": "http://127.0.0.1:4984/"
+      },
+      {
+        "version": "c99a6a0e72033d4dac80b67a44051753b1daabb3",
+        "url": "http://127.0.0.1:4986/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".mobile-menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  }
+]

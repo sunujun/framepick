@@ -1,0 +1,170 @@
+[
+  {
+    "id": "vtc-return",
+    "project": "VTC Visualizer",
+    "title": "직접 입력 창을 닫은 뒤 포커스 복귀",
+    "goal": "Dismissing the manual data entry dialog with Escape should return focus to the control that opened it.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/manricheon/vtc-visualizer/commit/3184cf8bd037658c7a44ddc9005d72434080a20f",
+    "versions": [
+      {
+        "version": "09f5e1310fdd749c3588c79a047b2b4e52da1576",
+        "url": "http://127.0.0.1:4775/"
+      },
+      {
+        "version": "3184cf8bd037658c7a44ddc9005d72434080a20f",
+        "url": "http://127.0.0.1:4776/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#btnPaste"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "vtc-cycle",
+    "project": "VTC Visualizer",
+    "title": "직접 입력 창의 역방향 키보드 탐색",
+    "goal": "Backward keyboard navigation with Shift+Tab from the first field of the manual data entry dialog should wrap to its last action without leaving the dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/manricheon/vtc-visualizer/commit/3184cf8bd037658c7a44ddc9005d72434080a20f",
+    "versions": [
+      {
+        "version": "09f5e1310fdd749c3588c79a047b2b4e52da1576",
+        "url": "http://127.0.0.1:4775/"
+      },
+      {
+        "version": "3184cf8bd037658c7a44ddc9005d72434080a20f",
+        "url": "http://127.0.0.1:4776/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#btnPaste"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "vtc-forward",
+    "project": "VTC Visualizer",
+    "title": "데이터 입력 후 다음 포커스",
+    "goal": "The next Tab stop from the pasted data editor should be the action that cancels the import.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/manricheon/vtc-visualizer/commit/3184cf8bd037658c7a44ddc9005d72434080a20f",
+    "versions": [
+      {
+        "version": "09f5e1310fdd749c3588c79a047b2b4e52da1576",
+        "url": "http://127.0.0.1:4775/"
+      },
+      {
+        "version": "3184cf8bd037658c7a44ddc9005d72434080a20f",
+        "url": "http://127.0.0.1:4776/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#btnPaste"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "maio-keep",
+    "project": "Maio OS",
+    "title": "목록 필터의 키보드 동작",
+    "goal": "Escape in the project list filter should release input focus and leave the project window visible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/targetpraks/targetpraks.github.io/commit/cdbc9e6e7279be14a178a4b3dc84213ac1ae5ef5",
+    "versions": [
+      {
+        "version": "5b0add28a6283ba40aef4a329cf9b7417313253d",
+        "url": "http://127.0.0.1:4785/"
+      },
+      {
+        "version": "cdbc9e6e7279be14a178a4b3dc84213ac1ae5ef5",
+        "url": "http://127.0.0.1:4786/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "click",
+        "selector": ".dockbtn[data-open=\"projects\"]"
+      },
+      {
+        "action": "click",
+        "selector": "input[data-filter=\"projects\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "maio-dismiss",
+    "project": "Maio OS",
+    "title": "목록 창을 닫은 뒤 필터가 숨겨지는지 확인",
+    "goal": "Dismissing the project window should remove its list and filter from view.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/targetpraks/targetpraks.github.io/commit/cdbc9e6e7279be14a178a4b3dc84213ac1ae5ef5",
+    "versions": [
+      {
+        "version": "5b0add28a6283ba40aef4a329cf9b7417313253d",
+        "url": "http://127.0.0.1:4785/"
+      },
+      {
+        "version": "cdbc9e6e7279be14a178a4b3dc84213ac1ae5ef5",
+        "url": "http://127.0.0.1:4786/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "click",
+        "selector": ".dockbtn[data-open=\"projects\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button.wclose[aria-label=\"Close Projects\"]"
+      }
+    ]
+  }
+]

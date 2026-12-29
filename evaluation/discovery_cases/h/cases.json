@@ -1,0 +1,121 @@
+[
+  {
+    "project": "Okane App",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/education-tools-hash/for-all-children-to-learn/commit/55ee4900febffb2f103e7e917042438a176dac17",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4826/okane-app.html",
+        "version": "971a60655208726457d019619384826abcbf789f"
+      },
+      {
+        "url": "http://127.0.0.1:4822/okane-app.html",
+        "version": "55ee4900febffb2f103e7e917042438a176dac17"
+      }
+    ],
+    "id": "okane-progress",
+    "title": "학습 기록 창을 닫으면 실행 버튼으로 포커스 복귀",
+    "goal": "Dismissing the learning history with Escape should restore keyboard focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[onclick=\"openRecordsModal()\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Okane App",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/education-tools-hash/for-all-children-to-learn/commit/55ee4900febffb2f103e7e917042438a176dac17",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4826/okane-app.html",
+        "version": "971a60655208726457d019619384826abcbf789f"
+      },
+      {
+        "url": "http://127.0.0.1:4822/okane-app.html",
+        "version": "55ee4900febffb2f103e7e917042438a176dac17"
+      }
+    ],
+    "id": "okane-help",
+    "title": "사용 설명 창을 키보드로 닫기",
+    "goal": "The instructions for using the app should disappear when dismissed with Escape.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[onclick=\"openHelpModal()\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Ratna Jagadeesh Portfolio",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ratnajagadeesharava/ratnajagadeesharava.github.io/commit/dc124d7cbc68205f178ae3c93a20b41e5d25f5ba",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4828/",
+        "version": "883f533011b5df089c4935e90658d0b5e2972c0c"
+      },
+      {
+        "url": "http://127.0.0.1:4824/",
+        "version": "dc124d7cbc68205f178ae3c93a20b41e5d25f5ba"
+      }
+    ],
+    "id": "portfolio-tools",
+    "title": "웹 개발 기술 목록의 실제 표시 여부",
+    "goal": "The web development category in the expertise section should visibly list the browser technologies the developer uses.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a.nav-link[href=\"#skills\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[data-tab=\"frontend\"]"
+      }
+    ]
+  },
+  {
+    "project": "Ratna Jagadeesh Portfolio",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ratnajagadeesharava/ratnajagadeesharava.github.io/commit/dc124d7cbc68205f178ae3c93a20b41e5d25f5ba",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4828/",
+        "version": "883f533011b5df089c4935e90658d0b5e2972c0c"
+      },
+      {
+        "url": "http://127.0.0.1:4824/",
+        "version": "dc124d7cbc68205f178ae3c93a20b41e5d25f5ba"
+      }
+    ],
+    "id": "portfolio-quick",
+    "title": "빠른 탐색 창의 키보드 닫기",
+    "goal": "Escape should dismiss the site-wide quick navigation popup.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#cmd-trigger"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  }
+]

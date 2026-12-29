@@ -1,0 +1,136 @@
+[
+  {
+    "project": "a11y-dialog",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/KittyGiraudel/a11y-dialog/commit/8fd7a7f063b4eda0f50ec78cd8f7c9a327205837",
+    "versions": [
+      {
+        "version": "b51ee5894427740109e9dce551154d11d7307d6e",
+        "url": "http://127.0.0.1:4753/dialog/"
+      },
+      {
+        "version": "8fd7a7f063b4eda0f50ec78cd8f7c9a327205837",
+        "url": "http://127.0.0.1:4754/dialog/"
+      }
+    ],
+    "id": "dialog-tip",
+    "title": "이메일 도움말만 닫기",
+    "goal": "Open the first 'Open the dialog window' button, then click the '!' email help button. Press Escape once. Only the popover should close, leaving the parent dialog open.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-a11y-dialog-show=\"my-dialog\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[popovertarget]"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "a11y-dialog",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/KittyGiraudel/a11y-dialog/commit/8fd7a7f063b4eda0f50ec78cd8f7c9a327205837",
+    "versions": [
+      {
+        "version": "b51ee5894427740109e9dce551154d11d7307d6e",
+        "url": "http://127.0.0.1:4753/dialog/"
+      },
+      {
+        "version": "8fd7a7f063b4eda0f50ec78cd8f7c9a327205837",
+        "url": "http://127.0.0.1:4754/dialog/"
+      }
+    ],
+    "id": "dialog-dismiss",
+    "title": "이메일 도움말 없이 대화상자 닫기",
+    "goal": "Open the first 'Open the dialog window' button, then press Escape. The dialog should close and keyboard focus should return to the button that opened it.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-a11y-dialog-show=\"my-dialog\"]"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "GLightbox",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/biati-digital/glightbox/commit/7bc74f941d2d6df9c1eb1b7d2e517a70e1f37589",
+    "versions": [
+      {
+        "version": "80482c7132a3e0d7b1fc12898fd8c247ca47b8f6",
+        "url": "http://127.0.0.1:4753/gallery/#examples"
+      },
+      {
+        "version": "7bc74f941d2d6df9c1eb1b7d2e517a70e1f37589",
+        "url": "http://127.0.0.1:4754/gallery/#examples"
+      }
+    ],
+    "id": "gallery-sixth",
+    "title": "여섯 번째 사진에서 닫기 버튼까지 키보드 이동",
+    "goal": "Open the sixth image link in the gallery. Press Tab twice. Keyboard focus should be on the Close button.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a[href=\"demo/img/large/gm6.jpg\"]"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "project": "GLightbox",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/biati-digital/glightbox/commit/7bc74f941d2d6df9c1eb1b7d2e517a70e1f37589",
+    "versions": [
+      {
+        "version": "80482c7132a3e0d7b1fc12898fd8c247ca47b8f6",
+        "url": "http://127.0.0.1:4753/gallery/#examples"
+      },
+      {
+        "version": "7bc74f941d2d6df9c1eb1b7d2e517a70e1f37589",
+        "url": "http://127.0.0.1:4754/gallery/#examples"
+      }
+    ],
+    "id": "gallery-first",
+    "title": "첫 번째 사진에서 닫기 버튼까지 키보드 이동",
+    "goal": "Open the first image link in the gallery. Press Tab twice. Keyboard focus should be on the Close button.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a[href=\"demo/img/large/gm1.jpg\"]"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      }
+    ]
+  }
+]

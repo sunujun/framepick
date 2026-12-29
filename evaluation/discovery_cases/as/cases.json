@@ -1,0 +1,295 @@
+[
+  {
+    "id": "calc-sign",
+    "category": "data",
+    "project": "Basic Calculator",
+    "title": "입력한 숫자의 부호 변경",
+    "goal": "Click 7, then +/-. The calculator display should show -7.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/billyx86/javascript-calculator/commit/c6f6e904d8573091c8e23b1037ca74fe1c267426",
+    "versions": [
+      {
+        "version": "c066a4de7e1e97df7e0f2065050d871bbbcd9ce3",
+        "url": "http://127.0.0.1:5560/"
+      },
+      {
+        "version": "c6f6e904d8573091c8e23b1037ca74fe1c267426",
+        "url": "http://127.0.0.1:5561/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[id=\"7\"]"
+      },
+      {
+        "action": "click",
+        "selector": "#sign"
+      }
+    ]
+  },
+  {
+    "id": "monthly-total",
+    "category": "data",
+    "project": "Simulador Fundo Pensões",
+    "title": "모의 월급으로 월별·연간 합계 계산",
+    "goal": "Enter 1200 in Vencimento Base Mensal and click Calcular Contribuição Ideal. The combined totals should show 63,00 € /mês and 756,00 € /ano.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/mjfabricacaetanoauto-stack/simulador-pensoes/commit/f9af6138450374f017ae5668d12311511dec14df",
+    "versions": [
+      {
+        "version": "31f1d2b5f9b93150aa714a79a4a2f16300cae050",
+        "url": "http://127.0.0.1:5562/"
+      },
+      {
+        "version": "f9af6138450374f017ae5668d12311511dec14df",
+        "url": "http://127.0.0.1:5563/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#salary",
+        "value": "1200"
+      },
+      {
+        "action": "click",
+        "selector": "#calculateBtn"
+      }
+    ]
+  },
+  {
+    "id": "digit-input",
+    "category": "data",
+    "project": "Web Calculator",
+    "title": "버튼의 숫자와 표시 값 일치",
+    "goal": "Click 2 once. The calculator display should show 2.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/M1llsie/M1llsie-summative-repository/commit/b58b7d4949a9d87e864938b24425cddf90421ae1",
+    "versions": [
+      {
+        "version": "06c07e9d4cb56c0bd88a9920141e588917f5c0dd",
+        "url": "http://127.0.0.1:5564/app/index.html"
+      },
+      {
+        "version": "b58b7d4949a9d87e864938b24425cddf90421ae1",
+        "url": "http://127.0.0.1:5565/app/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button:text-is(\"2\")"
+      }
+    ]
+  },
+  {
+    "id": "split-bill",
+    "category": "data",
+    "project": "Tip Calculator",
+    "title": "팁을 포함한 총액과 인당 금액 계산",
+    "goal": "Enter 40 in Bill Amount and 2 in Number of People. Click 20% and then Calculate. Tip Amount should be $8.00, Total Bill $48.00 and the total per person $24.00.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/Napier40/calculators/commit/8aa4472eed177d91d24ede12c684818d59cbd1a0",
+    "versions": [
+      {
+        "version": "e1862fccac8ebb480727e45c7bcb8a535a3f305f",
+        "url": "http://127.0.0.1:5566/tip-calculator/index.html"
+      },
+      {
+        "version": "8aa4472eed177d91d24ede12c684818d59cbd1a0",
+        "url": "http://127.0.0.1:5567/tip-calculator/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#bill-amount",
+        "value": "40"
+      },
+      {
+        "action": "fill",
+        "selector": "#num-people",
+        "value": "2"
+      },
+      {
+        "action": "click",
+        "selector": "button[data-tip=\"20\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[onclick=\"calcTip()\"]"
+      }
+    ]
+  },
+  {
+    "id": "cart-count",
+    "category": "data",
+    "project": "Gift Haven",
+    "title": "상품 한 개 추가 후 장바구니 수량 표시",
+    "goal": "Click the + button on Luxury Watch once. The Cart link in the header should show a count of 1.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/harshini16906/E-Commerece/commit/cffe102c2b4d3b2f8337527e0da0704704edc5fb",
+    "versions": [
+      {
+        "version": "c5cfeb3832db0bb0fcaaead44c5555af31f6d460",
+        "url": "http://127.0.0.1:5568/gift-haven/index.html"
+      },
+      {
+        "version": "cffe102c2b4d3b2f8337527e0da0704704edc5fb",
+        "url": "http://127.0.0.1:5569/gift-haven/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[onclick*=\"Luxury Watch\"]"
+      }
+    ]
+  },
+  {
+    "id": "fresh-digit",
+    "category": "data",
+    "project": "Jbaz’s Calculator",
+    "title": "계산을 마친 뒤 새 숫자 입력",
+    "goal": "Click 3, +, 2, = and then 7. The display should show 7 as the start of a new calculation.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/Julian-Bazo/odin-calculator/commit/4cce23f957919e2489dce28eb3b6942dbf1a138d",
+    "versions": [
+      {
+        "version": "0941a593de1418dd0949909b1ebd437088cd5b54",
+        "url": "http://127.0.0.1:5570/"
+      },
+      {
+        "version": "4cce23f957919e2489dce28eb3b6942dbf1a138d",
+        "url": "http://127.0.0.1:5571/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button:text-is(\"3\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"+\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"2\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"=\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"7\")"
+      }
+    ]
+  },
+  {
+    "id": "erase-digit",
+    "category": "data",
+    "project": "Simple Calculator",
+    "title": "마지막 숫자 삭제 후 0 표시",
+    "goal": "Click 5 and then DEL. The calculator display should return to 0.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/avik-ch/simple-calculator/commit/cf4bcb3d7368d92bb91104776db65653161f3f0b",
+    "versions": [
+      {
+        "version": "fdb0e1715f6e883127cecff4d9a39b1628fd70f7",
+        "url": "http://127.0.0.1:5572/"
+      },
+      {
+        "version": "cf4bcb3d7368d92bb91104776db65653161f3f0b",
+        "url": "http://127.0.0.1:5573/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button:text-is(\"5\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"DEL\")"
+      }
+    ]
+  },
+  {
+    "id": "repeat-plus",
+    "category": "data",
+    "project": "Rafa Calculator",
+    "title": "덧셈 연산자를 두 번 누른 뒤 피연산자 유지",
+    "goal": "Click 5, +, + and then = without entering a second number. The calculator display should still show 5.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/rafa1510/calculator/commit/93f45392556e998304ea36f25278a2c1255560e3",
+    "versions": [
+      {
+        "version": "90528a6d53db88ada0b93092c73c2a87a3537ed4",
+        "url": "http://127.0.0.1:5574/"
+      },
+      {
+        "version": "93f45392556e998304ea36f25278a2c1255560e3",
+        "url": "http://127.0.0.1:5575/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button:text-is(\"5\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"+\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"+\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"=\")"
+      }
+    ]
+  },
+  {
+    "id": "hold-operand",
+    "category": "data",
+    "project": "Project Calculator",
+    "title": "연산자 입력 직후 첫 번째 숫자 유지",
+    "goal": "Click 3 and then +. The calculator display should keep showing 3 until the next digit is entered.",
+    "width": 1280,
+    "height": 860,
+    "source": "https://github.com/jlcarg/project-calculator/commit/68af47046277cf9d2af1dcb82ffcd1e963497dda",
+    "versions": [
+      {
+        "version": "2a3abac572a1f6d1fa13bacd47026893b62fe713",
+        "url": "http://127.0.0.1:5576/"
+      },
+      {
+        "version": "68af47046277cf9d2af1dcb82ffcd1e963497dda",
+        "url": "http://127.0.0.1:5577/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button:text-is(\"3\")"
+      },
+      {
+        "action": "click",
+        "selector": "button:text-is(\"+\")"
+      }
+    ]
+  }
+]

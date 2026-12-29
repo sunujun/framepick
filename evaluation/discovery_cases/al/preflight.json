@@ -1,0 +1,300 @@
+[
+  {
+    "group": "al",
+    "id": "al-destiny",
+    "version": "e80e79d9fb7d1d8b2a648222369c3126670775b5",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-destiny",
+    "version": "24e798666f320a7c9295004c6431dd3d1320fb4f",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "al",
+    "id": "al-cabling",
+    "version": "1f24af20bd917ed19450538943aa8a2c1c5bb507",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Estimator 메뉴 링크 미표시"
+  },
+  {
+    "group": "al",
+    "id": "al-cabling",
+    "version": "46743e5e13ab9998be106207c716f2e0cb7d86b2",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Estimator 메뉴 링크 표시"
+  },
+  {
+    "group": "al",
+    "id": "al-repairs",
+    "version": "b1ad82b3e0be6a000f8fc250df30ac1ab07390ab",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Book a Repair 메뉴 링크로 포커스가 이동하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-repairs",
+    "version": "b367b457caa6e539c6533b130aaee18250b40401",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Book a Repair 메뉴 링크로 포커스 이동"
+  },
+  {
+    "group": "al",
+    "id": "al-codigit",
+    "version": "a6abde66ebd0e56ef7ff8529806785920949a20a",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "al",
+    "id": "al-codigit",
+    "version": "e8e038c1fec3ccb0d68cae0001cfda80773ad26b",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "al",
+    "id": "al-buffalo",
+    "version": "1d436e378913feb2031f702f8adfe41f08e171e7",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "About 메뉴 링크로 포커스가 이동하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-buffalo",
+    "version": "b077cf95b710589e21656ff53d3bce04ef358981",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "About 메뉴 링크로 포커스 이동"
+  },
+  {
+    "group": "al",
+    "id": "al-mamoor",
+    "version": "ab5ab48b23bab4166d5ac1ea517014947b56a89c",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-mamoor",
+    "version": "f3bd979ef6502ddba02c0b3a2f1dba1f7f3fc20f",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "al",
+    "id": "al-aissatou",
+    "version": "9b07167732c1dfee0f1a9c64557a9bb4aab360b4",
+    "trace": [
+      "[\"button\",\"Ouvrir le menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "al",
+    "id": "al-aissatou",
+    "version": "0feda9d23803c2f988ba449b28e96af452ac52fc",
+    "trace": [
+      "[\"button\",\"Ouvrir le menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "al",
+    "id": "al-kyeong",
+    "version": "298f3665efcc51a771e50894e16eb836807fc306",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-kyeong",
+    "version": "07a3e6be675d9e28273a0da69fed66150d4a1192",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "al",
+    "id": "al-ameerah",
+    "version": "9f7e91b8f080a3b62d4dd42e0e7682055f08154e",
+    "trace": [
+      "[\"button\",\"MENU\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "al",
+    "id": "al-ameerah",
+    "version": "9188f96ebfcfaeb3f4b9f6a17931c3ea928d6b1e",
+    "trace": [
+      "[\"button\",\"MENU\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "al",
+    "id": "al-travis",
+    "version": "8ec9ca04eb3d732b57de7855e94c25739514ca75",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-travis",
+    "version": "7e4e4852b2ba928b06361eec6d847fd5d8c27db1",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "al",
+    "id": "al-lisync",
+    "version": "8cbea87ec055c86c0a7236f84640691968252657",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "al",
+    "id": "al-lisync",
+    "version": "5e166f4a6233c85da08590cbb10b285c45ed6111",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "al",
+    "id": "al-result",
+    "version": "53af86ff061994786bc947b10688386693140f4b",
+    "trace": [
+      "[\"button\",\"Открыть меню\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Школа 메뉴 링크로 포커스가 이동하지 않음"
+  },
+  {
+    "group": "al",
+    "id": "al-result",
+    "version": "7a389774ada6b0b9024af28b9f6c8b9a60ce4987",
+    "trace": [
+      "[\"button\",\"Открыть меню\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Школа 메뉴 링크로 포커스 이동"
+  }
+]

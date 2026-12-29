@@ -1,0 +1,250 @@
+[
+  {
+    "group": "az",
+    "id": "az-explorer",
+    "version": "827adc8012fa039cf6762b2b1c86ccf1c9cdd223",
+    "trace": [
+      "[\"ref-click\",\"[data-view=explorer]\",1]",
+      "[\"ref-fill\",\"#f-search\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "선수 표의 행 0개 · 빈 결과 안내 없음"
+  },
+  {
+    "group": "az",
+    "id": "az-explorer",
+    "version": "8b884f6379f23605dae8c0bb0eb064272dddd0e1",
+    "trace": [
+      "[\"tab\",\"Player Explorer\",1]",
+      "[\"ref-fill\",\"#f-search\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "선수 표의 행 1개 · 빈 결과 안내 표시"
+  },
+  {
+    "group": "az",
+    "id": "az-writing",
+    "version": "46285882dffdf841d129363861dd9b24b53dd638",
+    "trace": [
+      "[\"button\",\"POETRY 5\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "시 작품 일치 5개 · 다른 항목 20개"
+  },
+  {
+    "group": "az",
+    "id": "az-writing",
+    "version": "c7b0a7f7df1863b165fa76f890308b41cda84ffc",
+    "trace": [
+      "[\"button\",\"POETRY 5\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "시 작품 일치 5개 · 다른 항목 0개"
+  },
+  {
+    "group": "az",
+    "id": "az-footwear",
+    "version": "16e0365844614b2d6d57a68f65ebf582a42a20e9",
+    "trace": [
+      "[\"button\",\"Footwear\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "신발 일치 1개 · 다른 항목 7개"
+  },
+  {
+    "group": "az",
+    "id": "az-footwear",
+    "version": "c81d4143a493d414602919efa29fe47ea486c549",
+    "trace": [
+      "[\"button\",\"Show Footwear\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "신발 일치 2개 · 다른 항목 0개"
+  },
+  {
+    "group": "az",
+    "id": "az-resources",
+    "version": "c23bc918eb587e017a3182c76236f72c26e04006",
+    "trace": [
+      "[\"button\",\"Search this site (Cmd+K)\",1]",
+      "[\"ref-fill\",\"#search-input\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "검색 결과 2개 · 분류 표기 agentic-ai / agentic-ai"
+  },
+  {
+    "group": "az",
+    "id": "az-resources",
+    "version": "bdcd8318dd37cf219e5cb0c5c5ebfcc6c79b8f2b",
+    "trace": [
+      "[\"button\",\"Search this site (Cmd+K)\",1]",
+      "[\"ref-fill\",\"#search-input\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "검색 결과 2개 · 분류 표기 agentic ai / agentic ai"
+  },
+  {
+    "group": "az",
+    "id": "az-portfolio",
+    "version": "5821ecec80d48f6567b5ad21c8fc586db1c351c1",
+    "trace": [
+      "[\"button\",\"Websites\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "작품 3개 · 더 보기 표시"
+  },
+  {
+    "group": "az",
+    "id": "az-portfolio",
+    "version": "9e6cd68ef5a9f7ea230617ba11ae5c7abc5d0c64",
+    "trace": [
+      "[\"button\",\"Websites\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "작품 3개 · 더 보기 숨김"
+  },
+  {
+    "group": "az",
+    "id": "az-seoul",
+    "version": "112558223ad71aad3d11230ab6e36065b90e4800",
+    "trace": [
+      "[\"button\",\"FOOD\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "식품 카드 일치 2개 · 다른 항목 2개"
+  },
+  {
+    "group": "az",
+    "id": "az-seoul",
+    "version": "c1384408909ef1b7c3d06fc22b7e750b18c5597d",
+    "trace": [
+      "[\"button\",\"FOOD\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "식품 카드 일치 2개 · 다른 항목 0개"
+  },
+  {
+    "group": "az",
+    "id": "az-topics",
+    "version": "d89c015dbca9b531ca17f186cbd6ae96244ee928",
+    "trace": [
+      "[\"button\",\"SLOTS\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "분류 버튼 1개 · 표시된 글 3개"
+  },
+  {
+    "group": "az",
+    "id": "az-topics",
+    "version": "7ab7088ec4751aa1033c41c9468719a7fc11478e",
+    "trace": [
+      "[\"button\",\"SLOTS\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "분류 버튼 10개 · 표시된 글 3개"
+  },
+  {
+    "group": "az",
+    "id": "az-tools",
+    "version": "780a4af15d30f50359010864c5da4ae072d06879",
+    "trace": [
+      "[\"ref-fill\",\"#heroSearch\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Word Counter 검색 결과 일치 0개 · 다른 항목 0개"
+  },
+  {
+    "group": "az",
+    "id": "az-tools",
+    "version": "d8d81cf6a87247582d1ea297a789d6045636d25f",
+    "trace": [
+      "[\"ref-fill\",\"#heroSearch\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Word Counter 검색 결과 일치 1개 · 다른 항목 0개"
+  },
+  {
+    "group": "az",
+    "id": "az-guides",
+    "version": "6530db1bea8ca88a9cac46d6da81b3268d363b61",
+    "trace": [
+      "[\"button\",\"APIs & agentic AI\",1]",
+      "[\"ref-fill\",\"#q\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "API Mastery Track 일치 1개 · 다른 항목 12개"
+  },
+  {
+    "group": "az",
+    "id": "az-guides",
+    "version": "eb49a9fb354de4972ae51c29b32afd981285b8c2",
+    "trace": [
+      "[\"button\",\"APIs & agentic AI\",1]",
+      "[\"ref-fill\",\"#q\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "API Mastery Track 일치 1개 · 다른 항목 0개"
+  },
+  {
+    "group": "az",
+    "id": "az-fabrics",
+    "version": "be65bf25f0729c290888a34f7cbb66cfba35c963",
+    "trace": [
+      "[\"button\",\"Linen\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "원단 6종 · premium linen, pure cotton, cotton printed, cotton twill & oxford, linen–cotton blend, formal pant cloth & shirting"
+  },
+  {
+    "group": "az",
+    "id": "az-fabrics",
+    "version": "2d5c2bcf2c4593cd57caa1d7c67437d52ba2a7bb",
+    "trace": [
+      "[\"button\",\"Linen\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "원단 2종 · premium linen, linen–cotton blend"
+  },
+  {
+    "group": "az",
+    "id": "az-batteries",
+    "version": "04abb698c75df36a4eb54d68e9bff1768292cfa9",
+    "trace": [
+      "[\"button\",\"Batteries 2\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "배터리 제품 일치 2개 · 다른 항목 13개"
+  },
+  {
+    "group": "az",
+    "id": "az-batteries",
+    "version": "cd49dd46495248631e2135c1cda05475302fc8a4",
+    "trace": [
+      "[\"button\",\"Batteries 2\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "배터리 제품 일치 2개 · 다른 항목 0개"
+  }
+]

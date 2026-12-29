@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ffc-focus",
+    "project": "Free for Creators",
+    "title": "명령 창 종료 후 포커스 복귀",
+    "goal": "Escape should dismiss the command palette and restore keyboard focus to its launcher.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/skyzhao1223/free-for-creators/commit/c188d1d42cd9a40f3ca692d9c0bbeb4aee564f55",
+    "versions": [
+      {
+        "version": "5fd717206c1cd94df88ea891e4c4eb7b5572b32a",
+        "url": "http://127.0.0.1:4970/"
+      },
+      {
+        "version": "c188d1d42cd9a40f3ca692d9c0bbeb4aee564f55",
+        "url": "http://127.0.0.1:4972/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#pal-open"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ffc-down",
+    "project": "Free for Creators",
+    "title": "명령 창에서 다음 항목 선택",
+    "goal": "The down arrow should move the selection in a newly opened command palette to the second suggestion.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/skyzhao1223/free-for-creators/commit/c188d1d42cd9a40f3ca692d9c0bbeb4aee564f55",
+    "versions": [
+      {
+        "version": "5fd717206c1cd94df88ea891e4c4eb7b5572b32a",
+        "url": "http://127.0.0.1:4970/"
+      },
+      {
+        "version": "c188d1d42cd9a40f3ca692d9c0bbeb4aee564f55",
+        "url": "http://127.0.0.1:4972/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#pal-open"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "ArrowDown"
+      }
+    ]
+  },
+  {
+    "id": "pp-escape",
+    "project": "Pandion Plots",
+    "title": "모바일 가이드 목차 닫기",
+    "goal": "Escape should dismiss the mobile guide’s table of contents.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/torryscott/pandion/commit/22843818c3e645a619fc30b48b6dd1fb6292ce5c",
+    "versions": [
+      {
+        "version": "b9329cc963e09bb194d3b3cca60968f9f813224c",
+        "url": "http://127.0.0.1:4974/"
+      },
+      {
+        "version": "22843818c3e645a619fc30b48b6dd1fb6292ce5c",
+        "url": "http://127.0.0.1:4976/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamb"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "pp-section",
+    "project": "Pandion Plots",
+    "title": "가이드 본문 이동 후 목차 상태",
+    "goal": "Choosing the section on how to select a chart from the mobile contents drawer should show the section heading and hide the drawer.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/torryscott/pandion/commit/22843818c3e645a619fc30b48b6dd1fb6292ce5c",
+    "versions": [
+      {
+        "version": "b9329cc963e09bb194d3b3cca60968f9f813224c",
+        "url": "http://127.0.0.1:4974/"
+      },
+      {
+        "version": "22843818c3e645a619fc30b48b6dd1fb6292ce5c",
+        "url": "http://127.0.0.1:4976/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamb"
+      },
+      {
+        "action": "click",
+        "selector": "#navlinks a[href=\"#choosing\"]"
+      }
+    ]
+  }
+]

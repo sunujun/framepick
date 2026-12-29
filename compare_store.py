@@ -14,7 +14,30 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 
 import compare_signals
 from compare_inference import CLASSES, MAX_EDGE
-from compare_models import CONSENSUS, LOW_MEMORY, ROUTERS, SWITCH_FIELDS
+import review_evidence
+import review_fused
+import review_banner
+import review_search
+import review_surface
+import review_pixel
+import review_detector
+import review_spatial
+import review_refined
+import review_semantic
+import review_utility
+import review_focus
+import review_origin
+import review_layers
+import review_purpose
+import review_structure
+import review_joint
+import review_transition
+import review_motion
+import review_locality
+import review_contest
+import review_veto
+import review_stable
+from compare_models import BANNER, SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS, RESULT_FIELDS, FUSED, CALIBRATED, EVIDENCE, CONSENSUS, LOW_MEMORY, ROUTERS, SWITCH_FIELDS
 
 ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}")
 RUN_ID = re.compile(r"[0-9]{8}-[0-9]{6}-[a-f0-9]{8}")
@@ -113,6 +136,17 @@ def freeze(manifest, target):
         ids.add(key.lower())
         digests.add(digest)
         (target / f"{key}.jpg").write_bytes(encoded)
+        previous = {}
+        if "before" in row:
+            name=row["before"]
+            if not isinstance(name,str) or not name or Path(name).is_absolute():
+                raise ValueError("이전 이미지에는 상대 경로가 필요합니다.")
+            source=(base/name).resolve()
+            if not source.is_relative_to(base):
+                raise ValueError("이전 이미지가 데이터셋 폴더 밖에 있습니다.")
+            prior=normalize(source)
+            (target / f"{key}.before.jpg").write_bytes(prior)
+            previous["before_sha256"]=hashlib.sha256(prior).hexdigest()
         samples.append(
             {
                 "id": key,
@@ -120,6 +154,7 @@ def freeze(manifest, target):
                 "label": label,
                 "note": note,
                 "sha256": digest,
+                **previous,
             }
         )
     # File names, local paths, notes and URL hosts never influence predictions.
@@ -127,11 +162,27 @@ def freeze(manifest, target):
 
 
 def dataset_digest(samples):
-    pairs = [[s["sha256"], s["label"]] for s in samples]
+    pairs = [[s["sha256"],s["label"],s["before_sha256"]] if "before_sha256" in s
+             else [s["sha256"], s["label"]] for s in samples]
     digest = hashlib.sha256(
         json.dumps(pairs, separators=(",", ":")).encode()
     ).hexdigest()
     return digest
+
+
+def previous_image(folder, sample):
+    if "before_sha256" not in sample:
+        return None
+    key=sample["id"]
+    if not ID.fullmatch(key):
+        raise ValueError("이전 이미지 ID 오류")
+    path=folder/"images"/(key+".before.jpg")
+    if path.is_symlink() or path.parent.is_symlink():
+        raise ValueError("이전 이미지 경로 오류")
+    raw=path.read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=sample["before_sha256"]:
+        raise ValueError("평가 도중 이전 이미지가 변경됐습니다.")
+    return raw
 
 
 def model_image(folder, sample):
@@ -158,8 +209,73 @@ def csv_output(report):
     fields = ROUTE_FIELDS if any(m["id"] in ROUTERS for m in report["models"]) else ()
     if any(m["id"] == CONSENSUS for m in report["models"]):
         fields += compare_signals.FIELDS
+    if any(m["id"] in (CALIBRATED, EVIDENCE, FUSED, BANNER, SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        if "effective_threshold" not in fields:
+            fields += ("effective_threshold",)
+        fields += ("high_review",)
+    if any(m["id"] in (EVIDENCE, FUSED, BANNER, SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_evidence.FIELDS
+    if any(m["id"] in (FUSED, BANNER, SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_fused.FIELDS
+    if any(m['id'] in (BANNER, SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report['models']):
+        fields += review_banner.FIELDS
+    if any(m["id"] in (SEARCH, SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_search.FIELDS
+    if any(m["id"] in (SURFACE, PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_surface.FIELDS
+    if any(m["id"] in (PIXEL, DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_pixel.FIELDS
+    if any(m["id"] in (DETECTOR, SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_detector.FIELDS
+    if any(m["id"] in (SPATIAL, REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_spatial.FIELDS
+    if any(m["id"] in (REFINED, SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_refined.FIELDS
+    if any(m["id"] in (SEMANTIC, UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_semantic.FIELDS
+    if any(m["id"] in (UTILITY, FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_utility.FIELDS
+    if any(m["id"] in (FOCUS, ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_focus.FIELDS
+    if any(m["id"] in (ORIGIN, LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_origin.FIELDS
+    if any(m["id"] in (LAYERS, PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_layers.FIELDS
+    if any(m["id"] in (PURPOSE, STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_purpose.FIELDS
+    if any(m["id"] in (STRUCTURE, JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_structure.FIELDS
+    if any(m["id"] in (JOINT, TRANSITION, MOTION, LOCALITY, CONTEST, VETO, STABLE, RESULTS) for m in report["models"]):
+        fields += review_joint.FIELDS
+    if any(m["id"] in (STABLE, RESULTS) for m in report["models"]):
+        fields += review_stable.FIELDS
+    elif any(m["id"] == VETO for m in report["models"]):
+        fields += review_veto.FIELDS
+    elif any(m["id"] == CONTEST for m in report["models"]):
+        fields += review_contest.FIELDS
+    elif any(m["id"] == LOCALITY for m in report["models"]):
+        fields += review_locality.FIELDS
+    elif any(m["id"] == MOTION for m in report["models"]):
+        fields += review_motion.FIELDS
+    elif any(m["id"] == TRANSITION for m in report["models"]):
+        fields += review_transition.FIELDS
+    if any(m["id"] == RESULTS for m in report["models"]):
+        fields += RESULT_FIELDS
     if any(m["id"] in LOW_MEMORY for m in report["models"]):
         fields += SWITCH_FIELDS
+    for extra in ("review_batch_end", "ready_ms", "peak_rss_mib"):
+        if any(extra in r for m in report["models"] for r in m["rows"]):
+            fields += (extra,)
+    # Keep one value per model for whole-batch times. An in-progress
+    # export may not contain input #1 yet, or have a final wall time.
+    summary = tuple(
+        field for field in ("prepare_ms", "batch_wall_ms")
+        if any(field in model for model in report["models"])
+    )
+    limits = tuple(
+        field for field in ("first_image_max_tokens", "review_image_max_tokens")
+        if any(field in model.get("params", {}) for model in report["models"])
+    )
     writer.writerow(
         [
             "sample",
@@ -171,14 +287,17 @@ def csv_output(report):
             "peak_mib",
             "error",
             *fields,
+            *summary,
+            *limits,
         ]
     )
     positions = {s["id"]: i for i, s in enumerate(report.get("samples", []), 1)}
     for model in report["models"]:
         for index, row in enumerate(model["rows"], 1):
+            sample = positions.get(row.get("id"), index)
             writer.writerow(
                 [
-                    positions.get(row.get("id"), index),
+                    sample,
                     model["id"],
                     row["label"],
                     row["predicted"],
@@ -187,6 +306,8 @@ def csv_output(report):
                     row["peak_mib"],
                     row["error"],
                     *(row.get(k) for k in fields),
+                    *(model.get(k) if sample == 1 else None for k in summary),
+                    *(model.get("params", {}).get(k) for k in limits),
                 ]
             )
     return stream.getvalue().encode("utf-8-sig")
@@ -272,13 +393,26 @@ def expose(report):
                 "peak_mib": pred["peak_mib"],
                 **{
                     k: pred[k]
-                    for k in (*ROUTE_FIELDS, *compare_signals.FIELDS, *SWITCH_FIELDS)
+                    for k in (
+                        *ROUTE_FIELDS, *compare_signals.FIELDS, *SWITCH_FIELDS,
+                        "ready_ms", "review_batch_end", "peak_rss_mib", "high_review", *review_evidence.FIELDS, *review_fused.FIELDS, *review_banner.FIELDS, *review_search.FIELDS, *review_surface.FIELDS, *review_pixel.FIELDS, *review_detector.FIELDS, *review_spatial.FIELDS, *review_refined.FIELDS, *review_semantic.FIELDS, *review_utility.FIELDS, *review_focus.FIELDS, *review_origin.FIELDS, *review_layers.FIELDS, *review_purpose.FIELDS, *review_structure.FIELDS, *review_joint.FIELDS, *review_stable.FIELDS, *RESULT_FIELDS,
+                    )
                     if k in pred
                 },
             }
         models.append(
             {
                 **{k: v for k, v in m.items() if k not in ("rows", "params")},
+                "params": {
+                    k: m["params"][k]
+                    for k in (
+                        "window_max_reviews", "window_target_ms", "load_mode", "policy",
+                        "context", "read_ahead", "first_image_max_tokens",
+                        "review_image_max_tokens", "calibration_samples", "calibration_limits",
+                        "first_edge", "review_edge", "focus_width", "focus_height",
+                    )
+                    if k in m.get("params", {})
+                },
                 "mlflow": mlflow_url(report, m["id"]),
             }
         )

@@ -1,0 +1,61 @@
+[
+  {
+    "project": "Engineering Portfolio",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/IkramJeelani/portfolio/commit/344f667032973269d27811d1b43daaffed56a3ae",
+    "versions": [
+      {
+        "version": "f0635645fe521336c235dbc50973bf307be78945",
+        "url": "http://127.0.0.1:4757/"
+      },
+      {
+        "version": "344f667032973269d27811d1b43daaffed56a3ae",
+        "url": "http://127.0.0.1:4758/"
+      }
+    ],
+    "id": "ij-escape",
+    "title": "모바일 메뉴에서 Escape로 닫기",
+    "goal": "Click Open menu, then press Escape. The navigation menu should close.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Engineering Portfolio",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/IkramJeelani/portfolio/commit/344f667032973269d27811d1b43daaffed56a3ae",
+    "versions": [
+      {
+        "version": "f0635645fe521336c235dbc50973bf307be78945",
+        "url": "http://127.0.0.1:4757/"
+      },
+      {
+        "version": "344f667032973269d27811d1b43daaffed56a3ae",
+        "url": "http://127.0.0.1:4758/"
+      }
+    ],
+    "id": "ij-projects",
+    "title": "모바일 메뉴에서 프로젝트로 이동",
+    "goal": "Click Open menu, then choose Projects. The navigation menu should close and the Projects section should be visible.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav-toggle"
+      },
+      {
+        "action": "click",
+        "selector": "header nav a[href=\"#projects\"]"
+      }
+    ]
+  }
+]

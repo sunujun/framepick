@@ -1,0 +1,262 @@
+[
+  {
+    "group": "ak",
+    "id": "sb-main",
+    "version": "06273c03f33ec258854e30f8407f2c34ae506349",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skip to main content에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "sb-main",
+    "version": "127932f219b05e2279663437cdcb994ebe2fcaec",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skip to main content에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "meeting-main",
+    "version": "c645c8b87a6e95b3d60c5a50d3f07a4a3ca9f875",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "تخطَّ إلى المحتوى에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "meeting-main",
+    "version": "25ba4e0815d2e289f6111cd57eec06c823e0a598",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "تخطَّ إلى المحتوى에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "jq-main",
+    "version": "c343f3bc6a3ec6d1a4f44c702d1dbc21311e4d85",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skip to main content에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "jq-main",
+    "version": "3e7eee591af86ecd53dceb13ed672eef7778e2b1",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skip to main content에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "bs-content",
+    "version": "4a6b646cb04d7cd6adc2f65ec800f547279dd8e8",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skip to content에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "bs-content",
+    "version": "4ef45aab101c11e683cf159995efbe19bd8b94ee",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skip to content에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "ninefold-core",
+    "version": "b8a89684012b46860c2f3557416e400da3e07ba6",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Ninefold 가운데 Ake 버튼에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "ninefold-core",
+    "version": "ea1ad0fd6b0220411e8d3dda70756b6f969cb87a",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Ninefold 가운데 Ake 버튼에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "yoga-stretch",
+    "version": "430434a400cc2b33559fb081949f94340625b4bb",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:ArrowRight"
+    ],
+    "defect": true,
+    "evidence": "Stretching 탭에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "yoga-stretch",
+    "version": "4b2a0333f301bba76ee9c0dca9da2e01d05fafe8",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:ArrowRight"
+    ],
+    "defect": false,
+    "evidence": "Stretching 탭에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "dgs-import",
+    "version": "c445b22a91b5b4a3b5c529157830604d946859a0",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "캐릭터 JSON 파일 가져오기 영역에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "dgs-import",
+    "version": "35b5a5fe3208f2d3976b24cf387fb76610f13e84",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "캐릭터 JSON 파일 가져오기 영역에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "classroom-mute",
+    "version": "0b20dd735e03299e799bc46a67a1a99e50e3f45b",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "교실 상단 음소거 버튼에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "classroom-mute",
+    "version": "71bfe8b62d47bc779e525d55c4947a7e7f33a05e",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "교실 상단 음소거 버튼에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "ledger-cover",
+    "version": "e4e86f48d8e317ee0c26404d296afbf6e03f9a19",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 장 The Broken Pact 카드에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "ledger-cover",
+    "version": "03109cc4254eda5b2d96dd7b9dcb3c574f19f4f9",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 장 The Broken Pact 카드에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "motiv-new",
+    "version": "64c4678311f6818c6eb5530215c020905a24817c",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Feladatok의 + Új 버튼에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "motiv-new",
+    "version": "6638f078adf8e7373485b44b58cff16d147d36c8",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Feladatok의 + Új 버튼에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "rhw-main",
+    "version": "c8aef3dfedf71af29b5e6db7d2b27a214f4f419c",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 화면의 상담 예약 링크에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "rhw-main",
+    "version": "1f25a9f861d3001c2619a1bfe4ef265b40fb1a31",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 화면의 상담 예약 링크에 포커스가 도달함"
+  },
+  {
+    "group": "ak",
+    "id": "neo-primary",
+    "version": "7f2b0a2bb36aa546be8310a88333a4f9e48c15f6",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 화면의 평가 예약 링크에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ak",
+    "id": "neo-primary",
+    "version": "7767531dd7a3187e43d004f272de7e3ca73e356f",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 화면의 평가 예약 링크에 포커스가 도달함"
+  }
+]

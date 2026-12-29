@@ -186,7 +186,7 @@ def test_only_image_goes_to_auxiliary_and_reviewer(monkeypatch):
 
 def test_standalone_missing_signal_keeps_token_routing(monkeypatch):
     @contextmanager
-    def slot(key, *, warmup):
+    def slot(key, *, warmup, mapped, compact=False):
         yield key
 
     @contextmanager

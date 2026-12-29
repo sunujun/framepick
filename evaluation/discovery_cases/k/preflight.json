@@ -1,0 +1,48 @@
+[
+  {
+    "group": "k",
+    "id": "csp-dismiss",
+    "version": "54384ce597b1abdc0d686b8914b36c31ff29055b",
+    "trace": [
+      "[\"button\",\"Section menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "메뉴가 열려 있음 · 초점이 복귀하지 않음"
+  },
+  {
+    "group": "k",
+    "id": "csp-dismiss",
+    "version": "5c20a2b9944bfd32d22d3a5dcd75f3093445d3ae",
+    "trace": [
+      "[\"button\",\"Section menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴를 연 요소로 초점 복귀"
+  },
+  {
+    "group": "k",
+    "id": "csp-studies",
+    "version": "54384ce597b1abdc0d686b8914b36c31ff29055b",
+    "trace": [
+      "[\"button\",\"Section menu\",1]",
+      "[\"link\",\"Work\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 작업 사례 제목이 보임"
+  },
+  {
+    "group": "k",
+    "id": "csp-studies",
+    "version": "5c20a2b9944bfd32d22d3a5dcd75f3093445d3ae",
+    "trace": [
+      "[\"button\",\"Section menu\",1]",
+      "[\"link\",\"Work\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 작업 사례 제목이 보임"
+  }
+]

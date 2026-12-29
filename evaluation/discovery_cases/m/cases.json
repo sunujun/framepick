@@ -1,0 +1,92 @@
+[
+  {
+    "id": "lumen-wrap",
+    "project": "LUMEN Gallery",
+    "title": "사진 미리보기에서 포커스 순환",
+    "goal": "In the enlarged photo-viewing screenshot, Tab from the close control should wrap to the previous-image control without leaving the viewer.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Stamir36/lumen-gallery/commit/fae25e8e93cd84cc54e4bade19a422ca768105a8",
+    "versions": [
+      {
+        "version": "b216178779603f0945e1aa101326160a23fdcca4",
+        "url": "http://127.0.0.1:4938/#screenshots"
+      },
+      {
+        "version": "fae25e8e93cd84cc54e4bade19a422ca768105a8",
+        "url": "http://127.0.0.1:4940/#screenshots"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.shot[data-src=\"assets/screen3.jpg\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "lumen-advance",
+    "project": "LUMEN Gallery",
+    "title": "키보드로 다음 미리보기 확인",
+    "goal": "The right arrow key should advance the enlarged photo-viewing screenshot to the video playback preview.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Stamir36/lumen-gallery/commit/fae25e8e93cd84cc54e4bade19a422ca768105a8",
+    "versions": [
+      {
+        "version": "b216178779603f0945e1aa101326160a23fdcca4",
+        "url": "http://127.0.0.1:4938/#screenshots"
+      },
+      {
+        "version": "fae25e8e93cd84cc54e4bade19a422ca768105a8",
+        "url": "http://127.0.0.1:4940/#screenshots"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.shot[data-src=\"assets/screen3.jpg\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "ArrowRight"
+      }
+    ]
+  },
+  {
+    "id": "lumen-restore",
+    "project": "LUMEN Gallery",
+    "title": "설정 화면 미리보기에서 포커스 복원",
+    "goal": "Dismissing the enlarged settings screenshot with Escape should return keyboard focus to its thumbnail.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Stamir36/lumen-gallery/commit/fae25e8e93cd84cc54e4bade19a422ca768105a8",
+    "versions": [
+      {
+        "version": "b216178779603f0945e1aa101326160a23fdcca4",
+        "url": "http://127.0.0.1:4938/#screenshots"
+      },
+      {
+        "version": "fae25e8e93cd84cc54e4bade19a422ca768105a8",
+        "url": "http://127.0.0.1:4940/#screenshots"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.shot[data-src=\"assets/screen2.jpg\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  }
+]

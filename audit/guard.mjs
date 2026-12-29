@@ -87,7 +87,7 @@ async function resolve(host, own) {
 
 async function policy(
   value,
-  { appPort = 4699, trackingPort = 4807, allowLocal = false } = {},
+  { appPort = 4699, trackingPort = 4807, allowLocal = false, localOnly = false } = {},
 ) {
   const url = parseURL(value);
   // This entry URL is visible to history and exports. Keep credentials out
@@ -134,6 +134,7 @@ async function policy(
     9515,
   ]);
   const local = LOOPBACK.has(url.hostname) && allowLocal === true;
+  if (localOnly && (!local || url.protocol !== "http:")) throw new Error(PRIVATE);
   if (local && value.split(/[/?#]/)[2].toLowerCase() !== url.host)
     throw new Error(INVALID);
   const own = new Set(
@@ -146,6 +147,7 @@ async function policy(
   );
   const pins = new Map();
   async function destination(u) {
+    if (localOnly && u.origin !== url.origin) throw new Error(PRIVATE);
     const port = Number(u.port || (u.protocol === "https:" ? 443 : 80));
     const host = u.hostname.replace(/^\[|\]$/g, "").replace(/\.$/, "");
     let addresses;

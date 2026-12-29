@@ -1,0 +1,141 @@
+[
+  {
+    "project": "W3C ARIA Authoring Practices",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/w3c/aria-practices/commit/15b87d9dbe97639d077c2e0f79179bb6dc70dc1b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4773/examples/menubar/menubar-1/menubar-1.html#code-ex-1",
+        "version": "dc1ed44e7fad6509d27df5a82c200a86739ebb32"
+      },
+      {
+        "url": "http://127.0.0.1:4774/examples/menubar/menubar-1/menubar-1.html#code-ex-1",
+        "version": "15b87d9dbe97639d077c2e0f79179bb6dc70dc1b"
+      }
+    ],
+    "id": "uni-fees",
+    "title": "학비 하위 메뉴에서 한 단계만 닫기",
+    "goal": "For prospective students browsing the university’s cost-of-study submenu, Escape should close only the inner menu and leave keyboard focus on its parent item.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menubar1 > li:nth-child(2) > a"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "ArrowDown"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "ArrowDown"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "ArrowRight"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "W3C ARIA Authoring Practices",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/w3c/aria-practices/commit/15b87d9dbe97639d077c2e0f79179bb6dc70dc1b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4773/examples/menubar/menubar-1/menubar-1.html#code-ex-1",
+        "version": "dc1ed44e7fad6509d27df5a82c200a86739ebb32"
+      },
+      {
+        "url": "http://127.0.0.1:4774/examples/menubar/menubar-1/menubar-1.html#code-ex-1",
+        "version": "15b87d9dbe97639d077c2e0f79179bb6dc70dc1b"
+      }
+    ],
+    "id": "uni-study",
+    "title": "학과 안내 메뉴를 닫고 포커스 복귀",
+    "goal": "Dismissing the university’s degree programs dropdown with Escape should return focus to its top-level opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menubar1 > li:nth-child(3) > a"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "ArrowDown"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Accessible Modal Window",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/scottaohara/accessible_modal_window/commit/18f3fd305a62bda596f0cb2f9b26ae612e64dc48",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4783/",
+        "version": "6f8277356c4427a3d5dbb37b7a7756710dfbc9ec"
+      },
+      {
+        "url": "http://127.0.0.1:4784/",
+        "version": "74af0f97505d5d64a0feb9397b519a6c0290cd2a"
+      }
+    ],
+    "id": "warning-key",
+    "title": "키보드로 경고창을 닫고 포커스 복귀",
+    "goal": "The urgent warning dialog should close with Escape and restore keyboard focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-modal-open=\"modal_5\"]"
+      },
+      {
+        "action": "press",
+        "selector": "#modal_5 [data-autofocus]:focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Accessible Modal Window",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/scottaohara/accessible_modal_window/commit/18f3fd305a62bda596f0cb2f9b26ae612e64dc48",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4783/",
+        "version": "6f8277356c4427a3d5dbb37b7a7756710dfbc9ec"
+      },
+      {
+        "url": "http://127.0.0.1:4784/",
+        "version": "74af0f97505d5d64a0feb9397b519a6c0290cd2a"
+      }
+    ],
+    "id": "warning-back",
+    "title": "경고창에서 동의하지 않고 돌아가기",
+    "goal": "Declining the urgent warning with the negative response should close the dialog and return focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-modal-open=\"modal_5\"]"
+      },
+      {
+        "action": "click",
+        "selector": "#modal_5 button[data-modal-close-btn]:first-of-type"
+      }
+    ]
+  }
+]

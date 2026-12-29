@@ -1,0 +1,46 @@
+[
+  {
+    "group": "y",
+    "id": "arth-catalogue",
+    "version": "77bf7fb4725acb0f24414424c00709d3b1e13a4a",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Shop All\",1]"
+    ],
+    "defect": true,
+    "evidence": "메뉴가 닫힘 · 전체 상품 제목과 분류 필터 미확인"
+  },
+  {
+    "group": "y",
+    "id": "arth-catalogue",
+    "version": "6def2f7bcf866b298f514b4455c6007ef839c94e",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Shop\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 전체 상품 제목과 분류 필터 확인"
+  },
+  {
+    "group": "y",
+    "id": "arth-story",
+    "version": "77bf7fb4725acb0f24414424c00709d3b1e13a4a",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Our Brand\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 브랜드 소개 제목 확인"
+  },
+  {
+    "group": "y",
+    "id": "arth-story",
+    "version": "6def2f7bcf866b298f514b4455c6007ef839c94e",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Our Brand\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 브랜드 소개 제목 확인"
+  }
+]

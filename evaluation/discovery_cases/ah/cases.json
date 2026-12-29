@@ -1,0 +1,359 @@
+[
+  {
+    "id": "aventra-main",
+    "project": "Aventra AI",
+    "title": "서비스 소개보다 먼저 본문으로 건너뛰기",
+    "goal": "The first Tab on the homepage should show the Skip to main content link before How It Works.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Larsonjames811/Aventra-ai/commit/7aa8669501ad48074332db53f7ab27434bac03cf",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5200/",
+        "version": "9a25a23aaf1a310d2feac6848638842df689aa5e"
+      },
+      {
+        "url": "http://127.0.0.1:5201/",
+        "version": "7aa8669501ad48074332db53f7ab27434bac03cf"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "kcg-content",
+    "project": "Kaan Can Güner",
+    "title": "터키어 홈 화면에서 본문 바로가기 노출",
+    "goal": "On the Turkish homepage, press Tab once. The visible skip link İçeriğe geç should have focus.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Kcguner/profile/commit/d26c16ee1835e96f7e47c05b2ac5c24172622c78",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5202/",
+        "version": "7e9b13213d6e70b64fe11d34bb6cdfaaa348bbdf"
+      },
+      {
+        "url": "http://127.0.0.1:5203/",
+        "version": "d26c16ee1835e96f7e47c05b2ac5c24172622c78"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "givegrow-logo",
+    "project": "Give&Grow International",
+    "title": "중복된 본문 바로가기를 건너뛰고 로고로 이동",
+    "goal": "Press Tab twice from the start. Focus should reach the Give&Grow logo link in the header.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/SebasGiveandGrow/givegrow-website/commit/85fe89cda7ea2de9acd28afdb0d2125c4dea02cb",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5204/",
+        "version": "938115cf918039bb88cfa4a4ea96c51a35864112"
+      },
+      {
+        "url": "http://127.0.0.1:5205/",
+        "version": "85fe89cda7ea2de9acd28afdb0d2125c4dea02cb"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "umliva-jump",
+    "project": "Umliva",
+    "title": "독일어 홈 화면의 첫 번째 링크",
+    "goal": "On the homepage, the first Tab should reveal the visible skip link Zum Inhalt springen.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Umliva/umliva.github.io/commit/5fe08d03291ee8de59bee20882d3eb3fcb6f9356",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5206/",
+        "version": "6393a80c0852be7ab7349ca18492db0ade582814"
+      },
+      {
+        "url": "http://127.0.0.1:5207/",
+        "version": "5fe08d03291ee8de59bee20882d3eb3fcb6f9356"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "santhosh-skip",
+    "project": "Santhosh Kumar N",
+    "title": "상단 내비게이션 전에 본문 바로가기 표시",
+    "goal": "Press Tab once. The visible Skip to content link should receive focus before Home.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/santhosh12133/Personal-portfolio/commit/1163a525676fef78ee69102c485396fb88e17c01",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5208/",
+        "version": "4c64e25fc2de5559968501de38d73ff3994a3772"
+      },
+      {
+        "url": "http://127.0.0.1:5209/",
+        "version": "1163a525676fef78ee69102c485396fb88e17c01"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "ousl-upload",
+    "project": "Course Adder Helper OUSL",
+    "title": "과목 목록 파일 업로드 영역으로 역방향 이동",
+    "goal": "Press Shift+Tab once from the end of the upload page. The Click or drag & drop upload area should have focus.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/kelum-dev/course-adder-helper-OUSL/commit/7595876a828f8708c09e22ad33752c5d49ad8c3c",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5210/",
+        "version": "39408231b037a3a650bf72a65147ce2013c138c1"
+      },
+      {
+        "url": "http://127.0.0.1:5211/",
+        "version": "7595876a828f8708c09e22ad33752c5d49ad8c3c"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "inova-question",
+    "project": "InovaShot",
+    "title": "FAQ에서 첫 질문으로 이동",
+    "goal": "From the FAQ section, press Tab once. Focus should move to the O que é o InovaShot e como ele funciona? button.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Luiza140528/InovaShot/commit/c9c37047a696086dd2beb90bcecf7f6882007657",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5212/#faq",
+        "version": "d237e8a8bc96a868383085007d9f2019b0bbc7e9"
+      },
+      {
+        "url": "http://127.0.0.1:5213/#faq",
+        "version": "c9c37047a696086dd2beb90bcecf7f6882007657"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "chami-filter",
+    "project": "Chami Photography",
+    "title": "갤러리에서 두 번째 사진 필터로 이동",
+    "goal": "Starting in Photos, press Tab twice. The Sky filter button should have keyboard focus.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Chami537/chami537.github.io/commit/6c93e3759ecb205eaddd6aef72106d4a6e11ea23",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5214/#photos",
+        "version": "4907baced9336304b706ba2b57aff1ed95f3d519"
+      },
+      {
+        "url": "http://127.0.0.1:5215/#photos",
+        "version": "6c93e3759ecb205eaddd6aef72106d4a6e11ea23"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "arch-simplicity",
+    "project": "Arch Essentials",
+    "title": "첫 번째 브랜드 원칙 카드로 이동",
+    "goal": "From the Philosophy section, the first Tab should reach the Simplicity card.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/steven6443/archess/commit/85c6551ecb49dbbb133098f9c9d9fb016058a90a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5216/#philosophy",
+        "version": "c5538fc68ebf1dc9d3b1af013b277be4e0e33caa"
+      },
+      {
+        "url": "http://127.0.0.1:5217/#philosophy",
+        "version": "85c6551ecb49dbbb133098f9c9d9fb016058a90a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "sve-contact",
+    "project": "Светлана",
+    "title": "모바일에서 닫힌 메뉴를 지나 연락 링크로 이동",
+    "goal": "On mobile, with the menu closed, press Tab four times. Focus should reach the Написать в Telegram link.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/sveguru27/sites-portfolio/commit/b014d50745f4d2ed59e753a66e2898f83d58e90d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5218/",
+        "version": "8d9d8ce0b237d4842d90a49fb20b5d62b154e7a0"
+      },
+      {
+        "url": "http://127.0.0.1:5219/",
+        "version": "b014d50745f4d2ed59e753a66e2898f83d58e90d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "homerun-plans",
+    "project": "Homerun Practice",
+    "title": "훈련 계획 탭에 키보드로 접근",
+    "goal": "Press Tab five times from the start of Practice Planner. Focus should move to the Skill Plans tab.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/chassejs/homerun-practice-app/commit/b531513430673d7c34188d8422b2096b52930bb6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5220/",
+        "version": "80f582de1b363d811a2eb0f943c125f5857b06b9"
+      },
+      {
+        "url": "http://127.0.0.1:5221/",
+        "version": "b531513430673d7c34188d8422b2096b52930bb6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "axisrow-footer",
+    "project": "axisrow",
+    "title": "닫힌 효과 패널을 건너뛰고 마지막 링크로 이동",
+    "goal": "With the effects panel closed, the first Shift+Tab from the end of the page should focus the Demoscene Classics link.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/axisrow/axisrow.github.io/commit/6ef915d4e7df4c07a621ec141faa225667cfda3e",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5222/",
+        "version": "94fbd595bab600974f3f1e22cb8cf8d6521ce775"
+      },
+      {
+        "url": "http://127.0.0.1:5223/",
+        "version": "6ef915d4e7df4c07a621ec141faa225667cfda3e"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  }
+]

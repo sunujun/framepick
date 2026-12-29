@@ -1,0 +1,307 @@
+[
+  {
+    "id": "sync-panel",
+    "project": "時代華語",
+    "title": "동기화 설정창 닫은 후 버튼으로 복귀",
+    "goal": "Click Cài đặt Sync. Press Escape to close the sync dialog and return focus to Cài đặt Sync.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/ziafu000/taiwan-chinese-book1/commit/427b9e693d630cde82f8376c2feeed9235692c66",
+    "versions": [
+      {
+        "version": "9a9d778089d3c4757bc60cba39a85530ec2f6751",
+        "url": "http://127.0.0.1:5460/"
+      },
+      {
+        "version": "427b9e693d630cde82f8376c2feeed9235692c66",
+        "url": "http://127.0.0.1:5461/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.btn[onclick=\"openSyncModal()\"]"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "staging-picker",
+    "project": "Media Manager",
+    "title": "설정에서 첫 경로 선택창 열고 닫기",
+    "goal": "In Settings click the first Browse button for Container Staging TV. Press Escape to close the path picker.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Teichoui/staging-manager/commit/0c67955bbeaa020183e96e8c998bcc599f10a44d",
+    "versions": [
+      {
+        "version": "5e3d4c530743fa7188e4001f52701592ea4b6da9",
+        "url": "http://127.0.0.1:5462/"
+      },
+      {
+        "version": "0c67955bbeaa020183e96e8c998bcc599f10a44d",
+        "url": "http://127.0.0.1:5463/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[onclick=\"switchTab('settings')\"]"
+      },
+      {
+        "action": "click",
+        "selector": "#staging_tv + button"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "eric-contact",
+    "project": "Eric Zunkley",
+    "title": "문의창의 이름 입력란으로 이동",
+    "goal": "On mobile click Email Eric Zunkley. Focus should move to the Your name field inside the contact dialog.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/ericdoesit/website/commit/c60ae14573193eba0e12d3cd4a109d3977a7d3d9",
+    "versions": [
+      {
+        "version": "19592ac34a920663ac97be64836a4622aeb14796",
+        "url": "http://127.0.0.1:5464/"
+      },
+      {
+        "version": "c60ae14573193eba0e12d3cd4a109d3977a7d3d9",
+        "url": "http://127.0.0.1:5465/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#email-btn"
+      }
+    ]
+  },
+  {
+    "id": "clarity-intro",
+    "project": "Clarity Desk",
+    "title": "시작 안내창 마지막 버튼에서 첫 버튼으로 순환",
+    "goal": "Press Shift+Tab once to reach Explore first on the welcome dialog, then Tab once. Focus should wrap to Set up profile inside the dialog.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/SanghpalBhakte/Clarity-Desk/commit/4ef077ee2b540d71dd2d97977f923b948ab06b70",
+    "versions": [
+      {
+        "version": "2795c8836455a1066fa6755f719d105c5f243741",
+        "url": "http://127.0.0.1:5466/"
+      },
+      {
+        "version": "4ef077ee2b540d71dd2d97977f923b948ab06b70",
+        "url": "http://127.0.0.1:5467/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "value": "Shift+Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "diccio-actions",
+    "project": "DiccioPeques",
+    "title": "빠른 실행 도구의 즐겨찾기로 이동",
+    "goal": "Click Menú de acciones. Focus should move to Favoritos inside the action panel.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/NSorribas/Dicciopeques/commit/0f0c338e2f7b28ccf39949b5a721bf5cbfba76a5",
+    "versions": [
+      {
+        "version": "44e79db6a65453f695adb879d9ecbaa7da38b19f",
+        "url": "http://127.0.0.1:5468/"
+      },
+      {
+        "version": "0f0c338e2f7b28ccf39949b5a721bf5cbfba76a5",
+        "url": "http://127.0.0.1:5469/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#fabToggle"
+      }
+    ]
+  },
+  {
+    "id": "renoverse-sheet",
+    "project": "Renoverse",
+    "title": "첫 탐색 링크에서 패널 안의 마지막 링크로 이동",
+    "goal": "Open the mobile menu. Press Shift+Tab once from Home. Focus should wrap to Book a demo inside the navigation panel.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/renoverseai/renoverse-marketing-site/commit/253878d11f405653eafff9a1386d6a5612cf4324",
+    "versions": [
+      {
+        "version": "0539c4884f61a67989dee8dce9b9c34b1fd1b8f4",
+        "url": "http://127.0.0.1:5470/"
+      },
+      {
+        "version": "253878d11f405653eafff9a1386d6a5612cf4324",
+        "url": "http://127.0.0.1:5471/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav-toggle"
+      },
+      {
+        "action": "press",
+        "value": "Shift+Tab",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "neumact-drawer",
+    "project": "neumACt R&I",
+    "title": "메뉴 링크에서 닫고 탐색 버튼으로 복귀",
+    "goal": "Open navigation on mobile, press Tab once, then Escape. The drawer should close and focus should return to Open navigation.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Baraka124/neumaC-research-innovation/commit/9badff3346537f169051f1d3a24a5ce757ab8f02",
+    "versions": [
+      {
+        "version": "80a5f0aa57beb26fe136410aaa0a2eee9a4baf47",
+        "url": "http://127.0.0.1:5472/"
+      },
+      {
+        "version": "9badff3346537f169051f1d3a24a5ce757ab8f02",
+        "url": "http://127.0.0.1:5473/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#mobToggle"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "nisa-panel",
+    "project": "Nisa Alkan",
+    "title": "전체 화면 탐색 패널 닫기",
+    "goal": "Open the Menu on mobile. Pressing Escape should close the navigation overlay.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/doreblau-blip/nisa-portfolio/commit/40bbca6d8be00c4eaf95bd355a0356ecbe8468cb",
+    "versions": [
+      {
+        "version": "23704ffd34532bd799fc7fb1f0a4561434c28f4d",
+        "url": "http://127.0.0.1:5474/"
+      },
+      {
+        "version": "40bbca6d8be00c4eaf95bd355a0356ecbe8468cb",
+        "url": "http://127.0.0.1:5475/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menu-trigger"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "garibay-work",
+    "project": "Salvador Garibay Media",
+    "title": "작업 링크로 이동 후 메뉴 닫고 버튼으로 복귀",
+    "goal": "Open Menu on mobile. Press Tab to reach Work, then Escape. The menu should close and focus should return to the Menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Artestry/salvadorgaribaymedia-site-pages/commit/e040ef8dac7d5dd2e72dc517659ae51b8e117bd7",
+    "versions": [
+      {
+        "version": "0544163fe435e7d54bec8991fd0e11b99c9bffea",
+        "url": "http://127.0.0.1:5476/"
+      },
+      {
+        "version": "e040ef8dac7d5dd2e72dc517659ae51b8e117bd7",
+        "url": "http://127.0.0.1:5477/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-btn"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "kenneth-dropdown",
+    "project": "Kenneth Torcuator",
+    "title": "모바일 포트폴리오의 메뉴 닫기",
+    "goal": "On a phone, click Open menu. Press Escape to close the navigation panel.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/daikendy/Engineering-Portfolio/commit/e718b0e829952f39365e90c29e430877b02ebc65",
+    "versions": [
+      {
+        "version": "55f86807f2ee52df71e131d75d816fe8e93c41fc",
+        "url": "http://127.0.0.1:5478/"
+      },
+      {
+        "version": "e718b0e829952f39365e90c29e430877b02ebc65",
+        "url": "http://127.0.0.1:5479/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuBtn"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  }
+]

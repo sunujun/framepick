@@ -1,0 +1,5311 @@
+[
+  {
+    "sample": "001",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.051172782262906794,
+      "modal": 0.002718810879471527,
+      "inline": 0.9371350681353766,
+      "other": 0.00897333872224504
+    },
+    "selected": false,
+    "score": 0.239155,
+    "proposal": [
+      0.0,
+      0.085,
+      1.0,
+      0.045
+    ],
+    "ms": 19.169,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9557031,
+      "open_score": 0.0003165,
+      "change_ms": 6.368,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.11448395188904863,
+        "modal": 0.001887733377886828,
+        "banner": 0.137375908183103,
+        "page": 0.7462524065499616
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9557031,
+      "open_score": 0.0003165,
+      "change_ms": 11.707,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0070685,
+      "motion_stay": 0.0,
+      "motion_close": 0.9929315,
+      "motion_banner": 0.0,
+      "motion_control": 0.0,
+      "motion_kind": "close",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.11448395188904863,
+        "modal": 0.001887733377886828,
+        "banner": 0.137375908183103,
+        "page": 0.7462524065499616
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "002",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.04480917216471293,
+      "modal": 0.004852369356208337,
+      "inline": 0.8999438930040581,
+      "other": 0.05039456547502074
+    },
+    "selected": false,
+    "score": 0.774015,
+    "proposal": [
+      0.015625,
+      0.555,
+      0.678125,
+      0.415
+    ],
+    "ms": 28.576,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.030875,
+      "open_score": 0.3876485,
+      "change_ms": 8.421,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.02062695181088261,
+        "modal": 0.0018378771503501578,
+        "banner": 0.37690513098810374,
+        "page": 0.6006300400506634
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.030875,
+      "open_score": 0.3876485,
+      "change_ms": 15.791,
+      "before_transition": "랜딩",
+      "gate_candidate": "search",
+      "gate_score": 0.720719,
+      "gate_override": true,
+      "opened_by_change": true,
+      "surface_after_gate": "search",
+      "transition_state_changed": true,
+      "transition_banner_changed": false,
+      "motion_open": 0.675987,
+      "motion_stay": 0.050434,
+      "motion_close": 0.2073784,
+      "motion_banner": 0.0249013,
+      "motion_control": 0.0412994,
+      "motion_kind": "open",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.02062695181088261,
+        "modal": 0.0018378771503501578,
+        "banner": 0.37690513098810374,
+        "page": 0.6006300400506634
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "003",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0675
+      ]
+    ],
+    "probabilities": {
+      "search": 0.014846661757237744,
+      "modal": 0.004798296289011967,
+      "inline": 0.2175396482714811,
+      "other": 0.7628153936822692
+    },
+    "selected": false,
+    "score": 0.775201,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.19
+    ],
+    "ms": 19.388,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0042188,
+      "open_score": 0.3014641,
+      "change_ms": 6.984,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.008413027822850947,
+        "modal": 0.0022102892945778004,
+        "banner": 0.717847142692499,
+        "page": 0.27152954019007225
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0042188,
+      "open_score": 0.3014641,
+      "change_ms": 12.267,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0258868,
+      "motion_stay": 0.0026042,
+      "motion_close": 0.0,
+      "motion_banner": 0.939817,
+      "motion_control": 0.031692,
+      "motion_kind": "banner",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.008413027822850947,
+        "modal": 0.0022102892945778004,
+        "banner": 0.717847142692499,
+        "page": 0.27152954019007225
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "004",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0678410136214962,
+      "modal": 0.0021328861853497135,
+      "inline": 0.8751672712285846,
+      "other": 0.05485882896456935
+    },
+    "selected": false,
+    "score": 0.290977,
+    "proposal": [
+      0.0,
+      0.26,
+      1.0,
+      0.12
+    ],
+    "ms": 15.918,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9534687,
+      "open_score": 0.0003165,
+      "change_ms": 5.91,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.05245758703514335,
+        "modal": 0.0014281371182370713,
+        "banner": 0.07523442292230595,
+        "page": 0.8708798529243136
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9534687,
+      "open_score": 0.0003165,
+      "change_ms": 10.451,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0234375,
+      "motion_stay": 0.0,
+      "motion_close": 0.9765625,
+      "motion_banner": 0.0,
+      "motion_control": 0.0,
+      "motion_kind": "close",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.05245758703514335,
+        "modal": 0.0014281371182370713,
+        "banner": 0.07523442292230595,
+        "page": 0.8708798529243136
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "005",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9984954334278856,
+      "modal": 0.001100902608301795,
+      "inline": 0.00026859672626766305,
+      "other": 0.00013506723754493395
+    },
+    "selected": false,
+    "score": 0.088655,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.14
+    ],
+    "ms": 17.048,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.18518518515089163
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.18518518515089163
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0001563,
+      "open_score": 0.2039908,
+      "change_ms": 6.139,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9993194411717854,
+        "modal": 0.0005294635969827411,
+        "banner": 4.136751295826472e-05,
+        "page": 0.00010972771827355565
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0001563,
+      "open_score": 0.2039908,
+      "change_ms": 9.868,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0127138,
+      "motion_stay": 0.4918161,
+      "motion_close": 0.0090241,
+      "motion_banner": 0.1362286,
+      "motion_control": 0.3502174,
+      "motion_kind": "stay",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9993194411717854,
+        "modal": 0.0005294635969827411,
+        "banner": 4.136751295826472e-05,
+        "page": 0.00010972771827355565
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        0.4,
+        0.055
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "006",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05875
+      ]
+    ],
+    "probabilities": {
+      "search": 0.08209982781382609,
+      "modal": 0.018068468114558322,
+      "inline": 0.6086690750623696,
+      "other": 0.2911626290092461
+    },
+    "selected": true,
+    "score": 0.959757,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.055
+    ],
+    "ms": 18.565,
+    "transition": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.055
+      ],
+      "iou": 0.9361702127659576,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.055
+      ],
+      "iou": 0.9361702127659576,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.1603438,
+      "open_score": 0.0058968,
+      "change_ms": 6.328,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.019291088474401658,
+        "modal": 0.005143772617732611,
+        "banner": 0.6410604685741065,
+        "page": 0.3345046703337593
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.1603438,
+      "open_score": 0.0058968,
+      "change_ms": 10.461,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.1159111,
+      "motion_stay": 0.0407749,
+      "motion_close": 0.8198806,
+      "motion_banner": 0.0086806,
+      "motion_control": 0.0147528,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.019291088474401658,
+        "modal": 0.005143772617732611,
+        "banner": 0.6410604685741065,
+        "page": 0.3345046703337593
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "007",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9705243380383614,
+      "modal": 0.028270338610060085,
+      "inline": 0.0007197587931901234,
+      "other": 0.00048556455838840394
+    },
+    "selected": false,
+    "score": 0.124353,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.04
+    ],
+    "ms": 16.945,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2438192064874506,
+        0.12157653598554785,
+        0.5025772810210989,
+        0.6996735305289042
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2438192064874506,
+        0.12157653598554785,
+        0.5025772810210989,
+        0.6996735305289042
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.6299844,
+      "open_score": 0.7323586,
+      "change_ms": 7.399,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9894079273614504,
+        "modal": 0.010259050544326275,
+        "banner": 0.00016151123426340537,
+        "page": 0.00017151085995992243
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.6299844,
+      "open_score": 0.7323586,
+      "change_ms": 12.663,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.7976453,
+      "motion_stay": 0.0549067,
+      "motion_close": 0.0975978,
+      "motion_banner": 0.0,
+      "motion_control": 0.0498502,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9894079273614504,
+        "modal": 0.010259050544326275,
+        "banner": 0.00016151123426340537,
+        "page": 0.00017151085995992243
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0425
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "008",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0475
+      ]
+    ],
+    "probabilities": {
+      "search": 0.001317437114889538,
+      "modal": 0.008506249628967968,
+      "inline": 0.17531164796956242,
+      "other": 0.8148646652865801
+    },
+    "selected": false,
+    "score": 0.740867,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 21.851,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0015313,
+      "open_score": 0.199344,
+      "change_ms": 7.944,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.001987757397072675,
+        "modal": 0.012452046408213645,
+        "banner": 0.980567592050147,
+        "page": 0.0049926041445667035
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0015313,
+      "open_score": 0.199344,
+      "change_ms": 12.76,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0194672,
+      "motion_stay": 0.0322103,
+      "motion_close": 0.0013021,
+      "motion_banner": 0.7255089,
+      "motion_control": 0.2215115,
+      "motion_kind": "banner",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.001987757397072675,
+        "modal": 0.012452046408213645,
+        "banner": 0.980567592050147,
+        "page": 0.0049926041445667035
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "009",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.8099081259185866,
+      "modal": 0.16201422009918592,
+      "inline": 0.007906568190688095,
+      "other": 0.020171085791539346
+    },
+    "selected": false,
+    "score": 0.915139,
+    "proposal": [
+      0.0,
+      0.93,
+      1.0,
+      0.07
+    ],
+    "ms": 13.983,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8281094,
+      "open_score": 0.6682172,
+      "change_ms": 6.851,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.7273273340457238,
+        "modal": 0.08207446369816615,
+        "banner": 0.18698717779090493,
+        "page": 0.003611024465205115
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8281094,
+      "open_score": 0.6682172,
+      "change_ms": 11.457,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.7704324,
+      "motion_stay": 0.0422681,
+      "motion_close": 0.1751467,
+      "motion_banner": 0.0,
+      "motion_control": 0.0121528,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.7273273340457238,
+        "modal": 0.08207446369816615,
+        "banner": 0.18698717779090493,
+        "page": 0.003611024465205115
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0375
+      ],
+      [
+        0.0,
+        0.9,
+        1.0,
+        0.1
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "010",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.82,
+        1.0,
+        0.18
+      ]
+    ],
+    "probabilities": {
+      "search": 0.021457269877900965,
+      "modal": 0.0028652841353015287,
+      "inline": 0.8072040974383944,
+      "other": 0.16847334854840318
+    },
+    "selected": true,
+    "score": 0.898017,
+    "proposal": [
+      0.30625,
+      0.79,
+      0.678125,
+      0.18
+    ],
+    "ms": 17.341,
+    "transition": {
+      "state": "inline",
+      "box": [
+        0.30625,
+        0.79,
+        0.678125,
+        0.18
+      ],
+      "iou": 0.5077211043518952,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": [
+        0.30625,
+        0.79,
+        0.678125,
+        0.18
+      ],
+      "iou": 0.5077211043518952,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1441663,
+      "change_ms": 6.328,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.010658885231746355,
+        "modal": 0.0009180007980666831,
+        "banner": 0.9877521278803761,
+        "page": 0.0006709860898108655
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1441663,
+      "change_ms": 10.693,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0005787,
+      "motion_stay": 0.1750866,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.8243347,
+      "motion_kind": "control",
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.010658885231746355,
+        "modal": 0.0009180007980666831,
+        "banner": 0.9877521278803761,
+        "page": 0.0006709860898108655
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "011",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.045
+      ]
+    ],
+    "probabilities": {
+      "search": 0.019635597211744106,
+      "modal": 0.0018346465816441008,
+      "inline": 0.1323442110028512,
+      "other": 0.8461855452037605
+    },
+    "selected": false,
+    "score": 0.369159,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 17.0,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0024375,
+      "open_score": 0.2169744,
+      "change_ms": 7.513,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.768634,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.05510206429872486,
+        "modal": 0.018077697119403355,
+        "banner": 0.36707976062321357,
+        "page": 0.5597404779586582
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0024375,
+      "open_score": 0.2169744,
+      "change_ms": 11.16,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.462356,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0475191,
+      "motion_stay": 0.1369996,
+      "motion_close": 0.0324506,
+      "motion_banner": 0.5459543,
+      "motion_control": 0.2370764,
+      "motion_kind": "banner",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.05510206429872486,
+        "modal": 0.018077697119403355,
+        "banner": 0.36707976062321357,
+        "page": 0.5597404779586582
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "012",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.008291767149878544,
+      "modal": 0.9635339083820301,
+      "inline": 0.001709884566293945,
+      "other": 0.026464439901797365
+    },
+    "selected": false,
+    "score": 0.319861,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.1
+    ],
+    "ms": 17.749,
+    "transition": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.263021,
+        0.225,
+        0.473958,
+        0.558333
+      ],
+      "raw_iou": 0.9745328455014852,
+      "dialog_box": [
+        0.263021,
+        0.225,
+        0.473958,
+        0.558333
+      ],
+      "dialog_iou": 0.9745328455014852
+    },
+    "motion": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.263021,
+        0.225,
+        0.473958,
+        0.558333
+      ],
+      "raw_iou": 0.9745328455014852,
+      "dialog_box": [
+        0.263021,
+        0.225,
+        0.473958,
+        0.558333
+      ],
+      "dialog_iou": 0.9745328455014852
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1172379,
+      "change_ms": 7.704,
+      "before_transition": "기타",
+      "gate_candidate": "modal",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "modal",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "modal",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.004929005032474539,
+        "modal": 0.9726059322457802,
+        "banner": 0.021690009265152965,
+        "page": 0.000775053456592345
+      },
+      "image_identical": true,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1172379,
+      "change_ms": 11.425,
+      "before_transition": "기타",
+      "gate_candidate": "modal",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "modal",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0003472,
+      "motion_stay": 0.2397336,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.7599191,
+      "motion_kind": "control",
+      "prior_state": "modal",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.004929005032474539,
+        "modal": 0.9726059322457802,
+        "banner": 0.021690009265152965,
+        "page": 0.000775053456592345
+      },
+      "image_identical": true,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.265625,
+        0.21875,
+        0.46875,
+        0.5625
+      ]
+    ]
+  },
+  {
+    "sample": "013",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9999494605633884,
+      "modal": 1.7336174196537337e-05,
+      "inline": 5.771754076963311e-06,
+      "other": 2.7431508338091177e-05
+    },
+    "selected": false,
+    "score": 0.041238,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.27
+    ],
+    "ms": 14.938,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2469918223051467,
+        0.12061299438292218,
+        0.5128720866397065,
+        0.18271830948415568
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2469918223051467,
+        0.12061299438292218,
+        0.5128720866397065,
+        0.18271830948415568
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1868966,
+      "change_ms": 5.637,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9999154471357186,
+        "modal": 3.818713888394253e-05,
+        "banner": 6.7600668295257116e-06,
+        "page": 3.960565856797604e-05
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1868966,
+      "change_ms": 9.129,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0,
+      "motion_stay": 0.9046503,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.0953497,
+      "motion_kind": "stay",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9999154471357186,
+        "modal": 3.818713888394253e-05,
+        "banner": 6.7600668295257116e-06,
+        "page": 3.960565856797604e-05
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "014",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.8968992683481305,
+      "modal": 0.1022656972341945,
+      "inline": 0.00015283512475321604,
+      "other": 0.0006821992929217941
+    },
+    "selected": false,
+    "score": 0.532772,
+    "proposal": [
+      0.015625,
+      0.875,
+      0.9125,
+      0.095
+    ],
+    "ms": 24.1,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.21090924856834964,
+        0.12091517603880725,
+        0.5697524217677383,
+        0.4852968487887605
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.21090924856834964,
+        0.12091517603880725,
+        0.5697524217677383,
+        0.4852968487887605
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.3420781,
+      "open_score": 0.1293553,
+      "change_ms": 8.741,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9249947062673488,
+        "modal": 0.07455502564334127,
+        "banner": 0.000196832476898043,
+        "page": 0.0002534356124118675
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.3420781,
+      "open_score": 0.1293553,
+      "change_ms": 13.288,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.3072081,
+      "motion_stay": 0.1832485,
+      "motion_close": 0.1668302,
+      "motion_banner": 0.0104167,
+      "motion_control": 0.3322966,
+      "motion_kind": "control",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9249947062673488,
+        "modal": 0.07455502564334127,
+        "banner": 0.000196832476898043,
+        "page": 0.0002534356124118675
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.10125
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "015",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998866176690723,
+      "modal": 1.0868557020961916e-06,
+      "inline": 9.04481141528453e-05,
+      "other": 2.1847361072768702e-05
+    },
+    "selected": false,
+    "score": 0.606001,
+    "proposal": [
+      0.0,
+      0.055,
+      1.0,
+      0.085
+    ],
+    "ms": 19.215,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.01978970259061341,
+        0.17820165256396564,
+        0.9719120010687732,
+        0.15258921285625615
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.01978970259061341,
+        0.17820165256396564,
+        0.9719120010687732,
+        0.15258921285625615
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.6849688,
+      "open_score": 0.8998077,
+      "change_ms": 6.851,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9971388425929008,
+        "modal": 2.7963820132145762e-05,
+        "banner": 0.002288484864947302,
+        "page": 0.0005447087220198377
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.6849688,
+      "open_score": 0.8998077,
+      "change_ms": 11.051,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.920905,
+      "motion_stay": 0.0308293,
+      "motion_close": 0.0023431,
+      "motion_banner": 0.0089286,
+      "motion_control": 0.036994,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9971388425929008,
+        "modal": 2.7963820132145762e-05,
+        "banner": 0.002288484864947302,
+        "page": 0.0005447087220198377
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0775,
+        1.0,
+        0.0625
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "016",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.045
+      ]
+    ],
+    "probabilities": {
+      "search": 0.09276231927175063,
+      "modal": 0.002514476721357708,
+      "inline": 0.37625825329586515,
+      "other": 0.5284649507110266
+    },
+    "selected": false,
+    "score": 0.319852,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.045
+    ],
+    "ms": 16.704,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0012344,
+      "open_score": 0.2717629,
+      "change_ms": 7.598,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": 0.469878,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.2945743091983347,
+        "modal": 0.004636027012588939,
+        "banner": 0.4138947363100905,
+        "page": 0.2868949274789858
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0012344,
+      "open_score": 0.2717629,
+      "change_ms": 13.196,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": 0.659534,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0358008,
+      "motion_stay": 0.0993901,
+      "motion_close": 0.0124027,
+      "motion_banner": 0.536297,
+      "motion_control": 0.3161094,
+      "motion_kind": "banner",
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.2945743091983347,
+        "modal": 0.004636027012588939,
+        "banner": 0.4138947363100905,
+        "page": 0.2868949274789858
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "017",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.075,
+        1.0,
+        0.04125
+      ]
+    ],
+    "probabilities": {
+      "search": 0.633735974772893,
+      "modal": 3.894382462515249e-05,
+      "inline": 0.3599039391687823,
+      "other": 0.006321142233699562
+    },
+    "selected": false,
+    "score": 0.65188,
+    "proposal": [
+      0.0,
+      0.12,
+      1.0,
+      0.14
+    ],
+    "ms": 19.98,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0031522890862920594,
+        0.008853329100692767,
+        0.9968477109137079,
+        0.219960682283177
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0031522890862920594,
+        0.008853329100692767,
+        0.9968477109137079,
+        0.219960682283177
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.5655625,
+      "open_score": 0.5755452,
+      "change_ms": 7.583,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.48502740299475644,
+        "modal": 0.0008948322903984685,
+        "banner": 0.30220742703143655,
+        "page": 0.21187033768340857
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.5655625,
+      "open_score": 0.5755452,
+      "change_ms": 11.663,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.6872383,
+      "motion_stay": 0.0280048,
+      "motion_close": 0.2454226,
+      "motion_banner": 0.0,
+      "motion_control": 0.0393343,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.48502740299475644,
+        "modal": 0.0008948322903984685,
+        "banner": 0.30220742703143655,
+        "page": 0.21187033768340857
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "018",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04
+      ]
+    ],
+    "probabilities": {
+      "search": 0.014386710615461252,
+      "modal": 0.004363025604665889,
+      "inline": 0.499151266340134,
+      "other": 0.4820989974397389
+    },
+    "selected": false,
+    "score": 0.515889,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 20.645,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0022812,
+      "open_score": 0.2823053,
+      "change_ms": 8.687,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.80703,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.010018679583933893,
+        "modal": 0.01195628130626695,
+        "banner": 0.23451383804584683,
+        "page": 0.7435112010639524
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0022812,
+      "open_score": 0.2823053,
+      "change_ms": 12.898,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.536511,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0456992,
+      "motion_stay": 0.0633221,
+      "motion_close": 0.0,
+      "motion_banner": 0.6942681,
+      "motion_control": 0.1967106,
+      "motion_kind": "banner",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.010018679583933893,
+        "modal": 0.01195628130626695,
+        "banner": 0.23451383804584683,
+        "page": 0.7435112010639524
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "019",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.03
+      ],
+      [
+        0.0,
+        0.92625,
+        1.0,
+        0.07375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.07497089542717328,
+      "modal": 0.0018776930675188134,
+      "inline": 0.2022034155838662,
+      "other": 0.7209479959214418
+    },
+    "selected": false,
+    "score": 0.72338,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.03
+    ],
+    "ms": 18.149,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.015375,
+      "open_score": 0.4126769,
+      "change_ms": 8.225,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.04012132998141734,
+        "modal": 0.002498540865207607,
+        "banner": 0.850088938862329,
+        "page": 0.10729119029104606
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.015375,
+      "open_score": 0.4126769,
+      "change_ms": 12.627,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.2028622,
+      "motion_stay": 0.2147138,
+      "motion_close": 0.0410714,
+      "motion_banner": 0.0733521,
+      "motion_control": 0.4680005,
+      "motion_kind": "control",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.04012132998141734,
+        "modal": 0.002498540865207607,
+        "banner": 0.850088938862329,
+        "page": 0.10729119029104606
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "020",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.627109363531309,
+      "modal": 0.07426341813353356,
+      "inline": 0.26011096629611635,
+      "other": 0.03851625203904112
+    },
+    "selected": false,
+    "score": 0.81292,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 16.195,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1652119,
+      "change_ms": 7.815,
+      "before_transition": "기타",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.24398350725896162,
+        "modal": 0.0908446014771108,
+        "banner": 0.664346672280281,
+        "page": 0.000825218983646625
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1652119,
+      "change_ms": 11.734,
+      "before_transition": "기타",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0026042,
+      "motion_stay": 0.1441746,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.8532213,
+      "motion_kind": "control",
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.24398350725896162,
+        "modal": 0.0908446014771108,
+        "banner": 0.664346672280281,
+        "page": 0.000825218983646625
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.20546875,
+        0.025,
+        0.6,
+        0.64875
+      ]
+    ]
+  },
+  {
+    "sample": "021",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9997973335399921,
+      "modal": 6.335057300037354e-05,
+      "inline": 0.00013677486846914674,
+      "other": 2.541018538483444e-06
+    },
+    "selected": false,
+    "score": 0.920178,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.055
+    ],
+    "ms": 17.402,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.04103612147209873,
+        0.08035461015328701,
+        0.9276608570558027,
+        0.09418627929005097
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.04103612147209873,
+        0.08035461015328701,
+        0.9276608570558027,
+        0.09418627929005097
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8078437,
+      "open_score": 0.6156505,
+      "change_ms": 7.808,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9874005854534845,
+        "modal": 0.0006206071043193864,
+        "banner": 0.01192852032919626,
+        "page": 5.028711299981392e-05
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8078437,
+      "open_score": 0.6156505,
+      "change_ms": 12.549,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.8083612,
+      "motion_stay": 0.0212456,
+      "motion_close": 0.1467725,
+      "motion_banner": 0.0,
+      "motion_control": 0.0236207,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9874005854534845,
+        "modal": 0.0006206071043193864,
+        "banner": 0.01192852032919626,
+        "page": 5.028711299981392e-05
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05125
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "022",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04
+      ]
+    ],
+    "probabilities": {
+      "search": 0.03496294645388046,
+      "modal": 0.002176169387877369,
+      "inline": 0.956532132097676,
+      "other": 0.006328752060566285
+    },
+    "selected": false,
+    "score": 0.622733,
+    "proposal": [
+      0.015625,
+      0.79,
+      0.9125,
+      0.18
+    ],
+    "ms": 22.778,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1698891,
+      "change_ms": 8.981,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.037996521263751123,
+        "modal": 0.0022010388505326914,
+        "banner": 0.1920766975598038,
+        "page": 0.7677257423259124
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1698891,
+      "change_ms": 14.351,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.000217,
+      "motion_stay": 0.0450721,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.9547109,
+      "motion_kind": "control",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.037996521263751123,
+        "modal": 0.0022010388505326914,
+        "banner": 0.1920766975598038,
+        "page": 0.7677257423259124
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "023",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.8825,
+        1.0,
+        0.1175
+      ]
+    ],
+    "probabilities": {
+      "search": 0.010986534047866672,
+      "modal": 0.00027996373102503005,
+      "inline": 0.9350490245245264,
+      "other": 0.05368447769658193
+    },
+    "selected": true,
+    "score": 0.97427,
+    "proposal": [
+      0.0,
+      0.885,
+      1.0,
+      0.11
+    ],
+    "ms": 22.878,
+    "transition": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.885,
+        1.0,
+        0.11
+      ],
+      "iou": 0.9361702127659574,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.885,
+        1.0,
+        0.11
+      ],
+      "iou": 0.9361702127659574,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0007187,
+      "open_score": 0.2239993,
+      "change_ms": 7.858,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.005680877399470161,
+        "modal": 0.00015855269808345,
+        "banner": 0.9915654546795842,
+        "page": 0.0025951152228621543
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0007187,
+      "open_score": 0.2239993,
+      "change_ms": 12.368,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0277902,
+      "motion_stay": 0.2703562,
+      "motion_close": 0.0,
+      "motion_banner": 0.1030731,
+      "motion_control": 0.5987805,
+      "motion_kind": "control",
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.005680877399470161,
+        "modal": 0.00015855269808345,
+        "banner": 0.9915654546795842,
+        "page": 0.0025951152228621543
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "024",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.033815619535090276,
+      "modal": 0.0024991545218069674,
+      "inline": 0.9558344073640953,
+      "other": 0.007850818579007435
+    },
+    "selected": true,
+    "score": 0.836474,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.135
+    ],
+    "ms": 32.571,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0267656,
+      "open_score": 0.3487654,
+      "change_ms": 9.622,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.765848,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.024391907574593835,
+        "modal": 0.0018977081005551544,
+        "banner": 0.21245367385994085,
+        "page": 0.7612567104649102
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0267656,
+      "open_score": 0.3487654,
+      "change_ms": 16.035,
+      "before_transition": "랜딩",
+      "gate_candidate": "search",
+      "gate_score": 0.669171,
+      "gate_override": true,
+      "opened_by_change": true,
+      "surface_after_gate": "search",
+      "transition_state_changed": true,
+      "transition_banner_changed": true,
+      "motion_open": 0.4775037,
+      "motion_stay": 0.0537535,
+      "motion_close": 0.3598738,
+      "motion_banner": 0.0561347,
+      "motion_control": 0.0527343,
+      "motion_kind": "open",
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.024391907574593835,
+        "modal": 0.0018977081005551544,
+        "banner": 0.21245367385994085,
+        "page": 0.7612567104649102
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "025",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05875
+      ]
+    ],
+    "probabilities": {
+      "search": 0.02371991597420202,
+      "modal": 0.013703875210426488,
+      "inline": 0.233637528609691,
+      "other": 0.7289386802056805
+    },
+    "selected": false,
+    "score": 0.392715,
+    "proposal": [
+      0.015625,
+      0.69,
+      0.359375,
+      0.28
+    ],
+    "ms": 19.67,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0041719,
+      "open_score": 0.2979343,
+      "change_ms": 9.137,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.010286816488071289,
+        "modal": 0.007982117701557408,
+        "banner": 0.08182837331106489,
+        "page": 0.8999026924993064
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0041719,
+      "open_score": 0.2979343,
+      "change_ms": 15.205,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": 0.342717,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.1409855,
+      "motion_stay": 0.005741,
+      "motion_close": 0.0125921,
+      "motion_banner": 0.7331057,
+      "motion_control": 0.1075757,
+      "motion_kind": "banner",
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.010286816488071289,
+        "modal": 0.007982117701557408,
+        "banner": 0.08182837331106489,
+        "page": 0.8999026924993064
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "026",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.12536215483503757,
+      "modal": 0.0004509124159014277,
+      "inline": 0.8499019996740178,
+      "other": 0.024284933075043293
+    },
+    "selected": false,
+    "score": 0.092573,
+    "proposal": [
+      0.34375,
+      0.805,
+      0.3125,
+      0.175
+    ],
+    "ms": 15.428,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.26461602230207926,
+        0.07588087190247822,
+        0.4717187293958416,
+        0.5378831871950436
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.26461602230207926,
+        0.07588087190247822,
+        0.4717187293958416,
+        0.5378831871950436
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1793697,
+      "change_ms": 6.553,
+      "before_transition": "상세",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.14579532414554783,
+        "modal": 0.0023668044604215057,
+        "banner": 0.017859720745276433,
+        "page": 0.8339781506487542
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1793697,
+      "change_ms": 11.013,
+      "before_transition": "상세",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0,
+      "motion_stay": 0.8461055,
+      "motion_close": 0.0039062,
+      "motion_banner": 0.0,
+      "motion_control": 0.1499882,
+      "motion_kind": "stay",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.14579532414554783,
+        "modal": 0.0023668044604215057,
+        "banner": 0.017859720745276433,
+        "page": 0.8339781506487542
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "027",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9930780789870791,
+      "modal": 6.520911419488065e-05,
+      "inline": 0.006568942107663266,
+      "other": 0.0002877697910627141
+    },
+    "selected": false,
+    "score": 0.939762,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.19
+    ],
+    "ms": 27.437,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.2111111111111111
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.2111111111111111
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0363281,
+      "open_score": 0.2361418,
+      "change_ms": 9.133,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9609014439372616,
+        "modal": 0.0002763932170687975,
+        "banner": 0.009399016954654798,
+        "page": 0.0294231458910148
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0363281,
+      "open_score": 0.2361418,
+      "change_ms": 14.428,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.2274562,
+      "motion_stay": 0.2000059,
+      "motion_close": 0.0979416,
+      "motion_banner": 0.0273438,
+      "motion_control": 0.4472526,
+      "motion_kind": "control",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9609014439372616,
+        "modal": 0.0002763932170687975,
+        "banner": 0.009399016954654798,
+        "page": 0.0294231458910148
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.85875,
+        1.0,
+        0.14125
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "028",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.095
+      ]
+    ],
+    "probabilities": {
+      "search": 0.0798618122565519,
+      "modal": 0.009881441825355138,
+      "inline": 0.7095114301374331,
+      "other": 0.2007453157806598
+    },
+    "selected": false,
+    "score": 0.644916,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.13
+    ],
+    "ms": 18.273,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0001563,
+      "open_score": 0.2784588,
+      "change_ms": 7.805,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.028668664266099618,
+        "modal": 0.00919181054460601,
+        "banner": 0.868651932037599,
+        "page": 0.0934875931516953
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0001563,
+      "open_score": 0.2784588,
+      "change_ms": 12.475,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0135462,
+      "motion_stay": 0.3734732,
+      "motion_close": 0.0042892,
+      "motion_banner": 0.2133407,
+      "motion_control": 0.3953507,
+      "motion_kind": "control",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.028668664266099618,
+        "modal": 0.00919181054460601,
+        "banner": 0.868651932037599,
+        "page": 0.0934875931516953
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "029",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.01609679530561103,
+      "modal": 0.0066633042019697926,
+      "inline": 0.019077460529663873,
+      "other": 0.9581624399627553
+    },
+    "selected": false,
+    "score": 0.719813,
+    "proposal": [
+      0.30625,
+      0.69,
+      0.678125,
+      0.28
+    ],
+    "ms": 16.045,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.3046875,
+        0.5125,
+        0.4322916666666667,
+        0.19166666666666668
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.3046875,
+        0.5125,
+        0.4322916666666667,
+        0.19166666666666668
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8917969,
+      "open_score": 0.3068669,
+      "change_ms": 7.082,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.1029580935627179,
+        "modal": 0.013223897132147867,
+        "banner": 0.46926557190595414,
+        "page": 0.41455243739918013
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8917969,
+      "open_score": 0.3068669,
+      "change_ms": 10.563,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.4523092,
+      "motion_stay": 0.0509053,
+      "motion_close": 0.4844592,
+      "motion_banner": 0.0,
+      "motion_control": 0.0123264,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.1029580935627179,
+        "modal": 0.013223897132147867,
+        "banner": 0.46926557190595414,
+        "page": 0.41455243739918013
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "030",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.008486491217393907,
+      "modal": 0.9431434125231675,
+      "inline": 0.0033950916436656423,
+      "other": 0.04497500461577297
+    },
+    "selected": false,
+    "score": 0.164756,
+    "proposal": [
+      0.49375,
+      0.79,
+      0.490625,
+      0.18
+    ],
+    "ms": 22.189,
+    "transition": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.424479,
+        0.233333,
+        0.369792,
+        0.533333
+      ],
+      "raw_iou": 0.6211991085343896,
+      "dialog_box": [
+        0.424479,
+        0.233333,
+        0.369792,
+        0.533333
+      ],
+      "dialog_iou": 0.6211991085343896
+    },
+    "motion": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.424479,
+        0.233333,
+        0.369792,
+        0.533333
+      ],
+      "raw_iou": 0.6211991085343896,
+      "dialog_box": [
+        0.424479,
+        0.233333,
+        0.369792,
+        0.533333
+      ],
+      "dialog_iou": 0.6211991085343896
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.6802812,
+      "open_score": 0.8306605,
+      "change_ms": 8.142,
+      "before_transition": "기타",
+      "gate_candidate": "modal",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "modal",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "modal",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.002491065128251659,
+        "modal": 0.989957889496837,
+        "banner": 0.0044791990697906105,
+        "page": 0.0030718463051206957
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.6802812,
+      "open_score": 0.8306605,
+      "change_ms": 13.065,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": 0.50772,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "modal",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.8856606,
+      "motion_stay": 0.0293561,
+      "motion_close": 0.041596,
+      "motion_banner": 0.0,
+      "motion_control": 0.0433873,
+      "motion_kind": "open",
+      "prior_state": "modal",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.002491065128251659,
+        "modal": 0.989957889496837,
+        "banner": 0.0044791990697906105,
+        "page": 0.0030718463051206957
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.20703125,
+        0.23125,
+        0.5859375,
+        0.53875
+      ]
+    ]
+  },
+  {
+    "sample": "031",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0790820391380794,
+      "modal": 0.01791479033222898,
+      "inline": 0.6156076050171702,
+      "other": 0.2873955655125215
+    },
+    "selected": false,
+    "score": 0.526057,
+    "proposal": [
+      0.34375,
+      0.9,
+      0.3125,
+      0.08
+    ],
+    "ms": 21.131,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9444375,
+      "open_score": 0.0044831,
+      "change_ms": 6.872,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.016741589969923174,
+        "modal": 0.008491353873944871,
+        "banner": 0.10034243517972227,
+        "page": 0.8744246209764097
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9444375,
+      "open_score": 0.0044831,
+      "change_ms": 9.329,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0551727,
+      "motion_stay": 0.0092147,
+      "motion_close": 0.9237269,
+      "motion_banner": 0.0086806,
+      "motion_control": 0.0032051,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.016741589969923174,
+        "modal": 0.008491353873944871,
+        "banner": 0.10034243517972227,
+        "page": 0.8744246209764097
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "032",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9905441079670413,
+      "modal": 0.0036456725550628568,
+      "inline": 0.005689171642755298,
+      "other": 0.00012104783514059442
+    },
+    "selected": false,
+    "score": 0.037993,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.435
+    ],
+    "ms": 14.724,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777750000001,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777750000001,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1902242,
+      "change_ms": 6.264,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9913200649090802,
+        "modal": 0.002737722606691964,
+        "banner": 0.0014961677713370412,
+        "page": 0.004446044712890784
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1902242,
+      "change_ms": 9.193,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0,
+      "motion_stay": 0.9512277,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.0487723,
+      "motion_kind": "stay",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9913200649090802,
+        "modal": 0.002737722606691964,
+        "banner": 0.0014961677713370412,
+        "page": 0.004446044712890784
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "033",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.03726493809374641,
+      "modal": 0.0028748002359305393,
+      "inline": 0.27050299851775517,
+      "other": 0.6893572631525678
+    },
+    "selected": false,
+    "score": 0.633812,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 15.966,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.138763,
+      "change_ms": 6.823,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.04637783135381631,
+        "modal": 0.0015019092798753957,
+        "banner": 0.895038295840851,
+        "page": 0.05708196352545725
+      },
+      "image_identical": true,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.138763,
+      "change_ms": 10.459,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0020833,
+      "motion_stay": 0.4901447,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.507772,
+      "motion_kind": "control",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.04637783135381631,
+        "modal": 0.0015019092798753957,
+        "banner": 0.895038295840851,
+        "page": 0.05708196352545725
+      },
+      "image_identical": true,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "034",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0475
+      ]
+    ],
+    "probabilities": {
+      "search": 0.027073259352231416,
+      "modal": 0.013622287222218562,
+      "inline": 0.253898684372259,
+      "other": 0.7054057690532911
+    },
+    "selected": false,
+    "score": 0.721295,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 22.642,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.5871563,
+      "open_score": 0.0342344,
+      "change_ms": 8.137,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.017694922435611445,
+        "modal": 0.007366372483551548,
+        "banner": 0.5965890088321858,
+        "page": 0.3783496962486512
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.5871563,
+      "open_score": 0.0342344,
+      "change_ms": 12.737,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0888682,
+      "motion_stay": 0.0055556,
+      "motion_close": 0.8990658,
+      "motion_banner": 0.0,
+      "motion_control": 0.0065104,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.017694922435611445,
+        "modal": 0.007366372483551548,
+        "banner": 0.5965890088321858,
+        "page": 0.3783496962486512
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "035",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9090375492483999,
+      "modal": 0.07442347889956569,
+      "inline": 0.013031975858415448,
+      "other": 0.0035069959936189056
+    },
+    "selected": false,
+    "score": 0.972874,
+    "proposal": [
+      0.0,
+      0.89,
+      1.0,
+      0.11
+    ],
+    "ms": 17.853,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.33683259647367,
+        0.04835363360222539,
+        0.62141571155266,
+        0.7626019733580491
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.33683259647367,
+        0.04835363360222539,
+        0.62141571155266,
+        0.7626019733580491
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.779375,
+      "open_score": 0.2211084,
+      "change_ms": 7.13,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9639154586331267,
+        "modal": 0.024773577160290963,
+        "banner": 0.011256858867047827,
+        "page": 5.410533953453811e-05
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.779375,
+      "open_score": 0.2211084,
+      "change_ms": 12.17,
+      "before_transition": "목록",
+      "gate_candidate": "modal",
+      "gate_score": 0.055423,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.4349964,
+      "motion_stay": 0.0380965,
+      "motion_close": 0.5152999,
+      "motion_banner": 0.0,
+      "motion_control": 0.0116071,
+      "motion_kind": "close",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9639154586331267,
+        "modal": 0.024773577160290963,
+        "banner": 0.011256858867047827,
+        "page": 5.410533953453811e-05
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.88875,
+        1.0,
+        0.11125
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "036",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.03101064795319,
+      "modal": 0.013671918525088216,
+      "inline": 0.23269090373097598,
+      "other": 0.7226265297907458
+    },
+    "selected": false,
+    "score": 0.615816,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.125
+    ],
+    "ms": 18.158,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1880973,
+      "change_ms": 7.1,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.026483098844027397,
+        "modal": 0.00857267859687436,
+        "banner": 0.4319600962584478,
+        "page": 0.5329841263006505
+      },
+      "image_identical": true,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1880973,
+      "change_ms": 10.918,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0034722,
+      "motion_stay": 0.2133722,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.7831556,
+      "motion_kind": "control",
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.026483098844027397,
+        "modal": 0.00857267859687436,
+        "banner": 0.4319600962584478,
+        "page": 0.5329841263006505
+      },
+      "image_identical": true,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "037",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9619905401518739,
+      "modal": 0.037626787283139985,
+      "inline": 0.0003097486352098313,
+      "other": 7.292392977630213e-05
+    },
+    "selected": false,
+    "score": 0.72686,
+    "proposal": [
+      0.015625,
+      0.875,
+      0.359375,
+      0.095
+    ],
+    "ms": 19.529,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2306794827441231,
+        0.1419492102824869,
+        0.5430519448530664,
+        0.37680700012690127
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2306794827441231,
+        0.1419492102824869,
+        0.5430519448530664,
+        0.37680700012690127
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.2517438,
+      "change_ms": 8.359,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9839786951450348,
+        "modal": 0.015306759787205004,
+        "banner": 0.00045534101668093084,
+        "page": 0.0002592040510792648
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.2517438,
+      "change_ms": 11.698,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0,
+      "motion_stay": 0.2861799,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.7138201,
+      "motion_kind": "control",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9839786951450348,
+        "modal": 0.015306759787205004,
+        "banner": 0.00045534101668093084,
+        "page": 0.0002592040510792648
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04375
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "038",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05125
+      ]
+    ],
+    "probabilities": {
+      "search": 0.0035814230654939543,
+      "modal": 0.0006231209745929932,
+      "inline": 0.18964769509641732,
+      "other": 0.8061477608634958
+    },
+    "selected": false,
+    "score": 0.732542,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.08
+    ],
+    "ms": 19.877,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8887344,
+      "open_score": 0.1237031,
+      "change_ms": 7.482,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.003464687162414685,
+        "modal": 0.0012318283284943035,
+        "banner": 0.937160519934123,
+        "page": 0.05814296457496804
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8887344,
+      "open_score": 0.1237031,
+      "change_ms": 11.235,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.2724708,
+      "motion_stay": 0.024241,
+      "motion_close": 0.6933523,
+      "motion_banner": 0.0,
+      "motion_control": 0.0099359,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.003464687162414685,
+        "modal": 0.0012318283284943035,
+        "banner": 0.937160519934123,
+        "page": 0.05814296457496804
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "039",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ]
+    ],
+    "probabilities": {
+      "search": 0.025871169635601255,
+      "modal": 0.006903257272649513,
+      "inline": 0.2880965158336988,
+      "other": 0.6791290572580504
+    },
+    "selected": false,
+    "score": 0.62672,
+    "proposal": [
+      0.0,
+      0.61,
+      1.0,
+      0.34
+    ],
+    "ms": 24.381,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8566094,
+      "open_score": 0.0169305,
+      "change_ms": 8.052,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.692138,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.01733163387013325,
+        "modal": 0.008932908617992312,
+        "banner": 0.35727404551671427,
+        "page": 0.6164614119951601
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.8566094,
+      "open_score": 0.0169305,
+      "change_ms": 13.306,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": 0.681217,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "motion_open": 0.0285584,
+      "motion_stay": 0.0,
+      "motion_close": 0.9676537,
+      "motion_banner": 0.0,
+      "motion_control": 0.0037879,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.01733163387013325,
+        "modal": 0.008932908617992312,
+        "banner": 0.35727404551671427,
+        "page": 0.6164614119951601
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "040",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.02758989804789357,
+      "modal": 0.013631402291561841,
+      "inline": 0.25090309522761856,
+      "other": 0.707875604432926
+    },
+    "selected": false,
+    "score": 0.52503,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.07
+    ],
+    "ms": 21.179,
+    "transition": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0021875,
+      "open_score": 0.2152509,
+      "change_ms": 7.864,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.027995876534787877,
+        "modal": 0.009428798459760052,
+        "banner": 0.4244451093195496,
+        "page": 0.5381302156859025
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0021875,
+      "open_score": 0.2152509,
+      "change_ms": 13.043,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0626903,
+      "motion_stay": 0.2519611,
+      "motion_close": 0.0210937,
+      "motion_banner": 0.0715085,
+      "motion_control": 0.5927463,
+      "motion_kind": "control",
+      "prior_state": "other",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.027995876534787877,
+        "modal": 0.009428798459760052,
+        "banner": 0.4244451093195496,
+        "page": 0.5381302156859025
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "041",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.997581033284735,
+      "modal": 6.339811068492377e-05,
+      "inline": 0.0019692157431645554,
+      "other": 0.00038635286141557577
+    },
+    "selected": false,
+    "score": 0.220979,
+    "proposal": [
+      0.0,
+      0.025,
+      1.0,
+      0.045
+    ],
+    "ms": 16.674,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23510535160599824,
+        0.06546494171054727,
+        0.4997459797880035,
+        0.08129761697890543
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23510535160599824,
+        0.06546494171054727,
+        0.4997459797880035,
+        0.08129761697890543
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.2020346,
+      "change_ms": 7.124,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9971854437052177,
+        "modal": 0.00010338022718076395,
+        "banner": 0.0004366451581965033,
+        "page": 0.0022745309094051036
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.2020346,
+      "change_ms": 10.523,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0,
+      "motion_stay": 0.9727059,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.0272941,
+      "motion_kind": "stay",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9971854437052177,
+        "modal": 0.00010338022718076395,
+        "banner": 0.0004366451581965033,
+        "page": 0.0022745309094051036
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "042",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.03875
+      ]
+    ],
+    "probabilities": {
+      "search": 0.09207449619326438,
+      "modal": 0.0005716330967147468,
+      "inline": 0.8835248567696369,
+      "other": 0.02382901394038386
+    },
+    "selected": false,
+    "score": 0.671955,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 19.858,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "control",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0005469,
+      "open_score": 0.1369731,
+      "change_ms": 6.383,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": 0.650275,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.11757413310622544,
+        "modal": 0.001219506130756815,
+        "banner": 0.5573320041661252,
+        "page": 0.32387435659689257
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0005469,
+      "open_score": 0.1369731,
+      "change_ms": 9.911,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": 0.607573,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0041667,
+      "motion_stay": 0.3301419,
+      "motion_close": 0.0,
+      "motion_banner": 0.0227273,
+      "motion_control": 0.6429642,
+      "motion_kind": "control",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.11757413310622544,
+        "modal": 0.001219506130756815,
+        "banner": 0.5573320041661252,
+        "page": 0.32387435659689257
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "043",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.07
+      ]
+    ],
+    "probabilities": {
+      "search": 0.8318903017159321,
+      "modal": 5.324761097960313e-05,
+      "inline": 0.11703645659467522,
+      "other": 0.05101999407841314
+    },
+    "selected": false,
+    "score": 0.913005,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 19.101,
+    "transition": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.025709197358586566,
+        0.06838404740121393,
+        0.9573650365328268,
+        0.18599605903744723
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.025709197358586566,
+        0.06838404740121393,
+        0.9573650365328268,
+        0.18599605903744723
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0045469,
+      "open_score": 0.2747279,
+      "change_ms": 8.334,
+      "before_transition": "랜딩",
+      "gate_candidate": "page",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "page",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.30263694616461395,
+        "modal": 0.0008159046121607792,
+        "banner": 0.3397966629436844,
+        "page": 0.35675048627954087
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0045469,
+      "open_score": 0.2747279,
+      "change_ms": 12.346,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": 0.736332,
+      "gate_override": true,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": true,
+      "motion_open": 0.0368888,
+      "motion_stay": 0.0186617,
+      "motion_close": 0.0013021,
+      "motion_banner": 0.8366997,
+      "motion_control": 0.1064478,
+      "motion_kind": "banner",
+      "prior_state": "inline",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.30263694616461395,
+        "modal": 0.0008159046121607792,
+        "banner": 0.3397966629436844,
+        "page": 0.35675048627954087
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "044",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9200261907634085,
+      "modal": 0.07860652173646494,
+      "inline": 0.00035108116907758754,
+      "other": 0.0010162063310490614
+    },
+    "selected": false,
+    "score": 0.69118,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 16.557,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.18729617760156264,
+        0.116746135590966,
+        0.6116194306213747,
+        0.4947485126913804
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.18729617760156264,
+        0.116746135590966,
+        0.6116194306213747,
+        0.4947485126913804
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1638786,
+      "change_ms": 7.21,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9749558221532821,
+        "modal": 0.024156875821654933,
+        "banner": 0.00044596715281187423,
+        "page": 0.0004413348722510646
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1638786,
+      "change_ms": 11.881,
+      "before_transition": "목록",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.004485,
+      "motion_stay": 0.2233935,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.7721216,
+      "motion_kind": "control",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9749558221532821,
+        "modal": 0.024156875821654933,
+        "banner": 0.00044596715281187423,
+        "page": 0.0004413348722510646
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0875,
+        1.0,
+        0.07375
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "045",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9996340832466781,
+      "modal": 0.0003302474433768843,
+      "inline": 1.6469625020506255e-05,
+      "other": 1.919968492453871e-05
+    },
+    "selected": false,
+    "score": 0.387145,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 16.045,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24126705138222349,
+        0.052732944141419436,
+        0.5300730554314281,
+        0.15056772128866114
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24126705138222349,
+        0.052732944141419436,
+        0.5300730554314281,
+        0.15056772128866114
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9256719,
+      "open_score": 0.9989837,
+      "change_ms": 6.972,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9994413278719767,
+        "modal": 0.0003905962683052332,
+        "banner": 0.00012338766776038432,
+        "page": 4.468819195768692e-05
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.9256719,
+      "open_score": 0.9989837,
+      "change_ms": 10.618,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.9998609,
+      "motion_stay": 2.91e-05,
+      "motion_close": 2.83e-05,
+      "motion_banner": 0.0,
+      "motion_control": 8.17e-05,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9994413278719767,
+        "modal": 0.0003905962683052332,
+        "banner": 0.00012338766776038432,
+        "page": 4.468819195768692e-05
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "046",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9523852839325826,
+      "modal": 0.00038945953762971905,
+      "inline": 0.045804785304430676,
+      "other": 0.0014204712253569718
+    },
+    "selected": false,
+    "score": 0.865357,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.045
+    ],
+    "ms": 20.125,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.02659259222222221,
+        1.0,
+        0.1697037040740741
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.02659259222222221,
+        1.0,
+        0.1697037040740741
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0111719,
+      "open_score": 0.5670145,
+      "change_ms": 8.559,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.7245734442499694,
+        "modal": 0.0005363460385288115,
+        "banner": 0.23303437880095174,
+        "page": 0.04185583091055012
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0111719,
+      "open_score": 0.5670145,
+      "change_ms": 13.664,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.5649168,
+      "motion_stay": 0.0661241,
+      "motion_close": 0.0759178,
+      "motion_banner": 0.2282044,
+      "motion_control": 0.0648369,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.7245734442499694,
+        "modal": 0.0005363460385288115,
+        "banner": 0.23303437880095174,
+        "page": 0.04185583091055012
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0425
+      ],
+      [
+        0.0,
+        0.19625,
+        1.0,
+        0.105
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "047",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9995408606166333,
+      "modal": 8.193196616484318e-05,
+      "inline": 0.0003223760809199013,
+      "other": 5.483133628198137e-05
+    },
+    "selected": false,
+    "score": 0.782488,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.03
+    ],
+    "ms": 20.945,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.01942844556773382,
+        0.036359115617996485,
+        0.9730099276145323,
+        0.10830608185213203
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.01942844556773382,
+        0.036359115617996485,
+        0.9730099276145323,
+        0.10830608185213203
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "stay",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1656253,
+      "change_ms": 7.123,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9568050096885309,
+        "modal": 0.0009823623115013808,
+        "banner": 0.04207769069047544,
+        "page": 0.0001349373094923223
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0,
+      "open_score": 0.1656253,
+      "change_ms": 13.319,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.0044643,
+      "motion_stay": 0.4770382,
+      "motion_close": 0.0,
+      "motion_banner": 0.0,
+      "motion_control": 0.5184975,
+      "motion_kind": "control",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9568050096885309,
+        "modal": 0.0009823623115013808,
+        "banner": 0.04207769069047544,
+        "page": 0.0001349373094923223
+      },
+      "image_identical": true,
+      "search_corroborated": true
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04375
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "048",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0525
+      ],
+      [
+        0.0,
+        0.84375,
+        1.0,
+        0.15625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.02772777930103204,
+      "modal": 0.0008259824531138784,
+      "inline": 0.7510570013830237,
+      "other": 0.22038923686283035
+    },
+    "selected": true,
+    "score": 0.905208,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 17.509,
+    "transition": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.8960000000000001,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.8960000000000001,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "banner",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0295781,
+      "open_score": 0.4346224,
+      "change_ms": 7.955,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.010219510794081909,
+        "modal": 0.0003174045795510214,
+        "banner": 0.9853084079332375,
+        "page": 0.004154676693129633
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.0295781,
+      "open_score": 0.4346224,
+      "change_ms": 12.346,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.2983142,
+      "motion_stay": 0.1849324,
+      "motion_close": 0.0323289,
+      "motion_banner": 0.0277903,
+      "motion_control": 0.4566342,
+      "motion_kind": "control",
+      "prior_state": "inline",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.010219510794081909,
+        "modal": 0.0003174045795510214,
+        "banner": 0.9853084079332375,
+        "page": 0.004154676693129633
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "049",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.045
+      ]
+    ],
+    "probabilities": {
+      "search": 0.060546118825288396,
+      "modal": 0.0020222758158459403,
+      "inline": 0.16642487744231277,
+      "other": 0.7710067279165529
+    },
+    "selected": true,
+    "score": 0.845755,
+    "proposal": [
+      0.0,
+      0.74,
+      1.0,
+      0.26
+    ],
+    "ms": 17.453,
+    "transition": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.74,
+        1.0,
+        0.26
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.74,
+        1.0,
+        0.26
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "close",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.7168594,
+      "open_score": 0.1342636,
+      "change_ms": 8.79,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.05621926666600799,
+        "modal": 0.007889012062089848,
+        "banner": 0.8706734930803297,
+        "page": 0.06521822819157241
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.7168594,
+      "open_score": 0.1342636,
+      "change_ms": 11.188,
+      "before_transition": "랜딩",
+      "gate_candidate": "banner",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "banner",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.1572714,
+      "motion_stay": 0.0008013,
+      "motion_close": 0.8331848,
+      "motion_banner": 0.0,
+      "motion_control": 0.0087426,
+      "motion_kind": "close",
+      "prior_state": "other",
+      "prior_banner": true,
+      "proposal_scores": {
+        "search": 0.05621926666600799,
+        "modal": 0.007889012062089848,
+        "banner": 0.8706734930803297,
+        "page": 0.06521822819157241
+      },
+      "image_identical": false,
+      "search_corroborated": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "050",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9926605411424303,
+      "modal": 0.0019819476405822517,
+      "inline": 0.005254618638744015,
+      "other": 0.00010289257824349579
+    },
+    "selected": false,
+    "score": 0.027023,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.35
+    ],
+    "ms": 19.148,
+    "transition": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777740740741,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "motion": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777740740741,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "condition": "open",
+    "baseline_revision": {
+      "change_status": "paired",
+      "change_ratio": 0.1367344,
+      "open_score": 0.8969509,
+      "change_ms": 6.714,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9942229462265677,
+        "modal": 0.0017162064203789353,
+        "banner": 0.0014144183071363142,
+        "page": 0.0026464290459170536
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "revision": {
+      "change_status": "paired",
+      "change_ratio": 0.1367344,
+      "open_score": 0.8969509,
+      "change_ms": 10.272,
+      "before_transition": "기타",
+      "gate_candidate": "search",
+      "gate_score": null,
+      "gate_override": false,
+      "opened_by_change": false,
+      "surface_after_gate": "search",
+      "transition_state_changed": false,
+      "transition_banner_changed": false,
+      "motion_open": 0.9918268,
+      "motion_stay": 0.0002507,
+      "motion_close": 0.0052366,
+      "motion_banner": 0.0,
+      "motion_control": 0.0026859,
+      "motion_kind": "open",
+      "prior_state": "search",
+      "prior_banner": false,
+      "proposal_scores": {
+        "search": 0.9942229462265677,
+        "modal": 0.0017162064203789353,
+        "banner": 0.0014144183071363142,
+        "page": 0.0026464290459170536
+      },
+      "image_identical": false,
+      "search_corroborated": true
+    },
+    "coexist": [],
+    "dialogs": []
+  }
+]

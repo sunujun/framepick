@@ -1,0 +1,46 @@
+[
+  {
+    "group": "i",
+    "id": "hdr-keyboard",
+    "version": "0c40742b1823a8111619088cc052fae54ef7c257",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "탐색 메뉴가 열린 상태 · 여는 버튼에 초점이 있음"
+  },
+  {
+    "group": "i",
+    "id": "hdr-keyboard",
+    "version": "5830cad58806a2c81fa665ab3e049191a6b8fb86",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 닫힘 · 여는 버튼에 초점이 있음"
+  },
+  {
+    "group": "i",
+    "id": "hdr-cost",
+    "version": "0c40742b1823a8111619088cc052fae54ef7c257",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "[\"link\",\"PRICING\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 닫힘 · 수리 비용 영역이 보임"
+  },
+  {
+    "group": "i",
+    "id": "hdr-cost",
+    "version": "5830cad58806a2c81fa665ab3e049191a6b8fb86",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "[\"link\",\"PRICING\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 닫힘 · 수리 비용 영역이 보임"
+  }
+]

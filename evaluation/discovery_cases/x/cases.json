@@ -1,0 +1,121 @@
+[
+  {
+    "id": "train-tab",
+    "project": "Alliance Train Schedule",
+    "title": "일정 공유 창 키보드 이동",
+    "goal": "The first Tab after the schedule sharing dialog opens should keep focus within that dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Vladkarok/train-conductor-lw/commit/42e31548d9d773d33bfbad9a462a281522368a83",
+    "versions": [
+      {
+        "version": "10904c616eea236d912ef9cb015db56dfca5f41e",
+        "url": "http://127.0.0.1:5030/"
+      },
+      {
+        "version": "42e31548d9d773d33bfbad9a462a281522368a83",
+        "url": "http://127.0.0.1:5032/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#shareBtn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "train-dismiss",
+    "project": "Alliance Train Schedule",
+    "title": "일정 공유 창 닫기",
+    "goal": "Escape should dismiss the schedule sharing dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Vladkarok/train-conductor-lw/commit/42e31548d9d773d33bfbad9a462a281522368a83",
+    "versions": [
+      {
+        "version": "10904c616eea236d912ef9cb015db56dfca5f41e",
+        "url": "http://127.0.0.1:5030/"
+      },
+      {
+        "version": "42e31548d9d773d33bfbad9a462a281522368a83",
+        "url": "http://127.0.0.1:5032/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#shareBtn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "party-escape",
+    "project": "Party Tales",
+    "title": "후기 작성 창 키보드 닫기",
+    "goal": "Escape should dismiss the customer review form.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/grigoat/party-tales/commit/d128a49169d8397ea36d0946e927d657ef300fab",
+    "versions": [
+      {
+        "version": "7f6e186947f393c67740a6db35d48e416bede743",
+        "url": "http://127.0.0.1:5034/#testimonials"
+      },
+      {
+        "version": "d128a49169d8397ea36d0946e927d657ef300fab",
+        "url": "http://127.0.0.1:5036/#testimonials"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#reviewBtn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "party-dismiss",
+    "project": "Party Tales",
+    "title": "후기 작성 창 닫기",
+    "goal": "The close control on the customer review form should dismiss it.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/grigoat/party-tales/commit/d128a49169d8397ea36d0946e927d657ef300fab",
+    "versions": [
+      {
+        "version": "7f6e186947f393c67740a6db35d48e416bede743",
+        "url": "http://127.0.0.1:5034/#testimonials"
+      },
+      {
+        "version": "d128a49169d8397ea36d0946e927d657ef300fab",
+        "url": "http://127.0.0.1:5036/#testimonials"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#reviewBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#reviewModalClose"
+      }
+    ]
+  }
+]

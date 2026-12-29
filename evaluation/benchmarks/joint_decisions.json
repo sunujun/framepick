@@ -1,0 +1,3395 @@
+[
+  {
+    "sample": "001",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.13497070124640295,
+      "modal": 0.0026664256909799565,
+      "inline": 0.8483489494272372,
+      "other": 0.014013923635379908
+    },
+    "selected": false,
+    "score": 0.440738,
+    "proposal": [
+      0.625,
+      0.345,
+      0.359375,
+      0.625
+    ],
+    "ms": 20.359,
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.10216328980226579,
+      "joint_modal": 0.003158037985125809,
+      "joint_banner": 0.2629231752371341,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "002",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9991699671311585,
+      "modal": 2.03676679846064e-06,
+      "inline": 0.00036972430020568744,
+      "other": 0.0004582718018373573
+    },
+    "selected": false,
+    "score": 0.442521,
+    "proposal": [
+      0.0,
+      0.305,
+      1.0,
+      0.135
+    ],
+    "ms": 19.122,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.040956380259575875,
+        0.011910263693720585,
+        0.9281011394808483,
+        0.14725923708155883
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.040956380259575875,
+        0.011910263693720585,
+        0.9281011394808483,
+        0.14725923708155883
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9981435331723342,
+      "joint_modal": 6.24969755409909e-05,
+      "joint_banner": 0.00045344245014737345,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "003",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9967619419258315,
+      "modal": 0.003137792123056945,
+      "inline": 9.047395507090451e-05,
+      "other": 9.791996040770951e-06
+    },
+    "selected": false,
+    "score": 0.792323,
+    "proposal": [
+      0.625,
+      0.79,
+      0.359375,
+      0.18
+    ],
+    "ms": 16.607,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.6232115638241353,
+        0.017297087296912372,
+        0.3668145691911042,
+        0.8322537513374252
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.6232115638241353,
+        0.017297087296912372,
+        0.3668145691911042,
+        0.8322537513374252
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9956629831379865,
+      "joint_modal": 0.0040999827475259,
+      "joint_banner": 0.0002033701654526514,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        0.6,
+        0.0675
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "004",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.036214228779288926,
+      "modal": 0.005938200641609787,
+      "inline": 0.46749613234056886,
+      "other": 0.4903514382385324
+    },
+    "selected": true,
+    "score": 0.798606,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.14
+    ],
+    "ms": 22.091,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.020824886973597505,
+      "joint_modal": 0.004878244032783249,
+      "joint_banner": 0.6649636151072892,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "005",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0017521113566027712,
+      "modal": 0.5881949195569277,
+      "inline": 0.08981652461708696,
+      "other": 0.32023644446938254
+    },
+    "selected": false,
+    "score": 0.673689,
+    "proposal": [
+      0.0,
+      0.285,
+      1.0,
+      0.295
+    ],
+    "ms": 39.728,
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "modal",
+      "initial_banner": false,
+      "joint_search": 0.0019311127044935835,
+      "joint_modal": 0.5720821997033442,
+      "joint_banner": 0.4239666985433573,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": "설정",
+      "vote_score": 0.957468,
+      "vote_changed": true
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.03125,
+        0.28375,
+        0.9375,
+        0.4325
+      ]
+    ]
+  },
+  {
+    "sample": "006",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9994785986392979,
+      "modal": 3.8090686875563564e-05,
+      "inline": 0.00035372333703742625,
+      "other": 0.00012958733678923205
+    },
+    "selected": false,
+    "score": 0.891602,
+    "proposal": [
+      0.0,
+      0.925,
+      1.0,
+      0.075
+    ],
+    "ms": 16.697,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.03834016634514342,
+        0.08691877519553079,
+        0.944633011059713,
+        0.1075265049839384
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.03834016634514342,
+        0.08691877519553079,
+        0.944633011059713,
+        0.1075265049839384
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9908454450550914,
+      "joint_modal": 0.00024679940784665404,
+      "joint_banner": 0.008821360570714965,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.045
+      ],
+      [
+        0.0,
+        0.925,
+        1.0,
+        0.075
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "007",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.01962804199094228,
+      "modal": 0.00690885527388164,
+      "inline": 0.2901477257513438,
+      "other": 0.6833153769838324
+    },
+    "selected": false,
+    "score": 0.142124,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.185
+    ],
+    "ms": 20.616,
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.03618231289870161,
+      "joint_modal": 0.00815582577428555,
+      "joint_banner": 0.20116274926583422,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "008",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0003808452084401383,
+      "modal": 0.9873949090107016,
+      "inline": 0.00028257688875778393,
+      "other": 0.011941668892100623
+    },
+    "selected": false,
+    "score": 0.817409,
+    "proposal": [
+      0.0,
+      0.025,
+      1.0,
+      0.035
+    ],
+    "ms": 19.327,
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.333333,
+        0.354167,
+        0.333333,
+        0.2875
+      ],
+      "raw_iou": 0.95312,
+      "dialog_box": [
+        0.333333,
+        0.354167,
+        0.333333,
+        0.2875
+      ],
+      "dialog_iou": 0.95312
+    },
+    "joint": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.333333,
+        0.354167,
+        0.333333,
+        0.2875
+      ],
+      "raw_iou": 0.95312,
+      "dialog_box": [
+        0.333333,
+        0.354167,
+        0.333333,
+        0.2875
+      ],
+      "dialog_iou": 0.95312
+    },
+    "transition": {
+      "before_joint": "설정",
+      "initial_state": "modal",
+      "initial_banner": false,
+      "joint_search": 0.0005034372207514953,
+      "joint_modal": 0.9580492145709051,
+      "joint_banner": 0.0412621028614009,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "설정",
+      "vote_candidate": "설정",
+      "vote_score": 0.984452,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.328125,
+        0.35375,
+        0.34375,
+        0.2925
+      ]
+    ]
+  },
+  {
+    "sample": "009",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.074205323540466,
+      "modal": 0.0023179739280811624,
+      "inline": 0.9034855769839519,
+      "other": 0.0199911255475008
+    },
+    "selected": false,
+    "score": 0.605365,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 23.154,
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.0624525904875379,
+      "joint_modal": 0.0021716429104452106,
+      "joint_banner": 0.8263272881108916,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "010",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.855,
+        1.0,
+        0.145
+      ]
+    ],
+    "probabilities": {
+      "search": 0.008344072129012179,
+      "modal": 0.0011828944738657896,
+      "inline": 0.44075011531179153,
+      "other": 0.5497229180853305
+    },
+    "selected": true,
+    "score": 0.937643,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 18.501,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.9655172413793103,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.9655172413793103,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.003139584580803474,
+      "joint_modal": 0.002353741144991931,
+      "joint_banner": 0.992857631346148,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": "목록",
+      "vote_score": 0.918022,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "011",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.05055923047572482,
+      "modal": 0.00339640378243996,
+      "inline": 0.8097298418711013,
+      "other": 0.13631452387073392
+    },
+    "selected": false,
+    "score": 0.68863,
+    "proposal": [
+      0.2,
+      0.645,
+      0.6,
+      0.335
+    ],
+    "ms": 19.086,
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.020509494413927302,
+      "joint_modal": 0.0015213716818202121,
+      "joint_banner": 0.39012094573713046,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "012",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0525
+      ]
+    ],
+    "probabilities": {
+      "search": 0.028095322815183316,
+      "modal": 0.0069356710342394975,
+      "inline": 0.2743745021995938,
+      "other": 0.6905945039509834
+    },
+    "selected": false,
+    "score": 0.743721,
+    "proposal": [
+      0.0,
+      0.965,
+      1.0,
+      0.035
+    ],
+    "ms": 18.783,
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.015463977428271656,
+      "joint_modal": 0.010209225825311606,
+      "joint_banner": 0.27982650153977207,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "013",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.03125
+      ]
+    ],
+    "probabilities": {
+      "search": 0.05424022870074693,
+      "modal": 0.0022172726887477066,
+      "inline": 0.9140406937497243,
+      "other": 0.029501804860781012
+    },
+    "selected": true,
+    "score": 0.904952,
+    "proposal": [
+      0.0,
+      0.93,
+      1.0,
+      0.07
+    ],
+    "ms": 19.227,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.93,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.93,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.02314553033426286,
+      "joint_modal": 0.0015304006184715807,
+      "joint_banner": 0.2563356923454482,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "014",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9940295632449155,
+      "modal": 3.963955867286556e-06,
+      "inline": 0.00474986649167644,
+      "other": 0.001216606307540767
+    },
+    "selected": false,
+    "score": 0.139146,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 17.496,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.04352129144796624,
+        0.03149061870919165,
+        0.9362741296040675,
+        0.1354637667824917
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.04352129144796624,
+        0.03149061870919165,
+        0.9362741296040675,
+        0.1354637667824917
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.986782576064521,
+      "joint_modal": 0.00018923805673149515,
+      "joint_banner": 0.006698123113478468,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "015",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9935949919944118,
+      "modal": 0.006000487792935396,
+      "inline": 0.0003577162347098572,
+      "other": 4.680397794292044e-05
+    },
+    "selected": false,
+    "score": 0.28544,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.09
+    ],
+    "ms": 18.375,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2866974127056408,
+        0.08082021900457437,
+        0.43387243183871854,
+        0.6468381221158512
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2866974127056408,
+        0.08082021900457437,
+        0.43387243183871854,
+        0.6468381221158512
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9982596414362547,
+      "joint_modal": 0.0015996140861885132,
+      "joint_banner": 8.354456895890988e-05,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "016",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.6885206445133258,
+      "modal": 0.028572077890187283,
+      "inline": 0.28196438218452213,
+      "other": 0.00094289541196478
+    },
+    "selected": false,
+    "score": 0.932842,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.19
+    ],
+    "ms": 27.156,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.007847176507932208,
+        0.13550830364390767,
+        0.9921528234920678,
+        0.19031634902868474
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.007847176507932208,
+        0.13550830364390767,
+        0.9921528234920678,
+        0.19031634902868474
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.5945628001747041,
+      "joint_modal": 0.013709224676504813,
+      "joint_banner": 0.3906520430780903,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.22625
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "017",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0013086795278660034,
+      "modal": 0.01092346714860442,
+      "inline": 0.002792309394865743,
+      "other": 0.9849755439286638
+    },
+    "selected": true,
+    "score": 0.881171,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.27
+    ],
+    "ms": 20.341,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.27
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.27
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.00349468582471931,
+      "joint_modal": 0.019844797629044456,
+      "joint_banner": 0.9763605907490752,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.629708,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.03125,
+        0.03125,
+        0.9375,
+        0.2775
+      ]
+    ]
+  },
+  {
+    "sample": "018",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9997964345796155,
+      "modal": 3.381665372399468e-05,
+      "inline": 0.0001215392327855044,
+      "other": 4.8209533874894785e-05
+    },
+    "selected": false,
+    "score": 0.142213,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.07
+    ],
+    "ms": 15.641,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23797990308879943,
+        0.06493973265417638,
+        0.48908062382240103,
+        0.0815870137978972
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23797990308879943,
+        0.06493973265417638,
+        0.48908062382240103,
+        0.0815870137978972
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9997098923940745,
+      "joint_modal": 6.0083600812684e-05,
+      "joint_banner": 8.600111547704933e-05,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "019",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.00021041214175861894,
+      "modal": 0.3192361002813953,
+      "inline": 0.012781351736788375,
+      "other": 0.6677721358400576
+    },
+    "selected": false,
+    "score": 0.92437,
+    "proposal": [
+      0.0,
+      0.85,
+      1.0,
+      0.15
+    ],
+    "ms": 24.541,
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "설정",
+      "initial_state": "modal",
+      "initial_banner": false,
+      "joint_search": 0.0009084179040854698,
+      "joint_modal": 0.615252803910549,
+      "joint_banner": 0.3800438358668019,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "설정",
+      "vote_candidate": "설정",
+      "vote_score": 0.961321,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.0,
+        0.84875,
+        1.0,
+        0.15125
+      ]
+    ]
+  },
+  {
+    "sample": "020",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.9075,
+        1.0,
+        0.0925
+      ]
+    ],
+    "probabilities": {
+      "search": 0.0006507156623788265,
+      "modal": 0.0025405583596989413,
+      "inline": 0.20342111251851527,
+      "other": 0.793387613459407
+    },
+    "selected": true,
+    "score": 0.940938,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 21.687,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.9,
+        1.0,
+        0.1
+      ],
+      "iou": 0.9250000000000005,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.9,
+        1.0,
+        0.1
+      ],
+      "iou": 0.9250000000000005,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.0006358673868202723,
+      "joint_modal": 0.003272034505665221,
+      "joint_banner": 0.9959917426697127,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "021",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9926676241323663,
+      "modal": 0.00031933892512415405,
+      "inline": 0.004679481890192817,
+      "other": 0.0023335550523167314
+    },
+    "selected": false,
+    "score": 0.977196,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 17.911,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.01079580185174503,
+        1.0,
+        0.27099945504651
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.01079580185174503,
+        1.0,
+        0.27099945504651
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.8821490226873587,
+      "joint_modal": 0.00103939687243388,
+      "joint_banner": 0.11610229421144501,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.835,
+        1.0,
+        0.165
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "022",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.043798444507683144,
+      "modal": 0.0024834152286475454,
+      "inline": 0.9459370080678839,
+      "other": 0.007781132195785289
+    },
+    "selected": true,
+    "score": 0.801432,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 20.384,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.03457409875986564,
+      "joint_modal": 0.0021864498852694368,
+      "joint_banner": 0.23478446435860806,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "023",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0042726554622641855,
+      "modal": 0.8856366433269709,
+      "inline": 0.004147772982368234,
+      "other": 0.1059429282283967
+    },
+    "selected": false,
+    "score": 0.217982,
+    "proposal": [
+      0.015625,
+      0.345,
+      0.678125,
+      0.625
+    ],
+    "ms": 14.311,
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "설정",
+      "initial_state": "modal",
+      "initial_banner": false,
+      "joint_search": 0.011975326474541135,
+      "joint_modal": 0.9080156850786157,
+      "joint_banner": 0.07454040821298868,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "설정",
+      "vote_candidate": "설정",
+      "vote_score": 0.949097,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.1484375,
+        0.21375,
+        0.703125,
+        0.5725
+      ]
+    ]
+  },
+  {
+    "sample": "024",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.045
+      ],
+      [
+        0.0,
+        0.85375,
+        1.0,
+        0.14625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.01200200806985402,
+      "modal": 0.0003499603547824725,
+      "inline": 0.9741049435377046,
+      "other": 0.013543088037658956
+    },
+    "selected": true,
+    "score": 0.961346,
+    "proposal": [
+      0.140625,
+      0.805,
+      0.71875,
+      0.175
+    ],
+    "ms": 18.799,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.140625,
+        0.805,
+        0.71875,
+        0.175
+      ],
+      "iou": 0.5005386770092652,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.140625,
+        0.805,
+        0.71875,
+        0.175
+      ],
+      "iou": 0.5005386770092652,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.0035015219131616405,
+      "joint_modal": 0.00021954909186002375,
+      "joint_banner": 0.9950688229621201,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "025",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.031147492465492938,
+      "modal": 0.013672903511136479,
+      "inline": 0.23201571059309134,
+      "other": 0.7231638934302792
+    },
+    "selected": false,
+    "score": 0.623249,
+    "proposal": [
+      0.0,
+      0.305,
+      1.0,
+      0.045
+    ],
+    "ms": 22.081,
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": false,
+      "joint_search": 0.02487732111160748,
+      "joint_modal": 0.010335219399231425,
+      "joint_banner": 0.31377927981223663,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "026",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.18033407387296296,
+      "modal": 0.0017788921628473853,
+      "inline": 0.7456451601197834,
+      "other": 0.07224187384440624
+    },
+    "selected": true,
+    "score": 0.866878,
+    "proposal": [
+      0.0,
+      0.19,
+      1.0,
+      0.07
+    ],
+    "ms": 17.211,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.19,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.19,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.10828017194157522,
+      "joint_modal": 0.0019488085983120514,
+      "joint_banner": 0.5035280173788053,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": "목록",
+      "vote_score": 0.813304,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "027",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.009944810860486411,
+      "modal": 0.0016128026742300262,
+      "inline": 0.914971772998456,
+      "other": 0.07347061346682772
+    },
+    "selected": true,
+    "score": 0.911622,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.07
+    ],
+    "ms": 21.172,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.002630137494215138,
+      "joint_modal": 0.00016888763445946156,
+      "joint_banner": 0.9967515547167636,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.578125,
+        0.8175,
+        0.421875,
+        0.1825
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "028",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.1375,
+        1.0,
+        0.045
+      ],
+      [
+        0.0,
+        0.84,
+        1.0,
+        0.16
+      ]
+    ],
+    "probabilities": {
+      "search": 0.021033112530303058,
+      "modal": 0.004085574131499889,
+      "inline": 0.9557558629660186,
+      "other": 0.019125450372178606
+    },
+    "selected": true,
+    "score": 0.907387,
+    "proposal": [
+      0.015625,
+      0.79,
+      0.359375,
+      0.18
+    ],
+    "ms": 20.029,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.015625,
+        0.79,
+        0.359375,
+        0.18
+      ],
+      "iou": 0.2625109745390694,
+      "raw_box": [
+        0.013021,
+        0.2,
+        0.596354,
+        0.329167
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.015625,
+        0.79,
+        0.359375,
+        0.18
+      ],
+      "iou": 0.2625109745390694,
+      "raw_box": [
+        0.013021,
+        0.2,
+        0.596354,
+        0.329167
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.008520746827619876,
+      "joint_modal": 0.06474816429219053,
+      "joint_banner": 0.9265925171981665,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.924844,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "029",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.023293673003523818,
+      "modal": 0.013697750082948788,
+      "inline": 0.23639033337578827,
+      "other": 0.7266182435377392
+    },
+    "selected": false,
+    "score": 0.675738,
+    "proposal": [
+      0.015625,
+      0.69,
+      0.359375,
+      0.28
+    ],
+    "ms": 15.67,
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": false,
+      "joint_search": 0.00768118928091662,
+      "joint_modal": 0.008066232781085026,
+      "joint_banner": 0.1908152324261631,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "030",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.6291802753895567,
+      "modal": 0.0002111619754473005,
+      "inline": 0.3542242194334599,
+      "other": 0.0163843432015361
+    },
+    "selected": false,
+    "score": 0.705122,
+    "proposal": [
+      0.0,
+      0.95,
+      1.0,
+      0.05
+    ],
+    "ms": 25.796,
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": false,
+      "joint_search": 0.3510078297404395,
+      "joint_modal": 0.0011156181255735384,
+      "joint_banner": 0.07368910643511074,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.377492,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "031",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.999313419321788,
+      "modal": 2.9450755937797687e-05,
+      "inline": 0.0004888841817715266,
+      "other": 0.0001682457405026329
+    },
+    "selected": false,
+    "score": 0.139146,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 15.906,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.7682091609435897
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.7682091609435897
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9994585709155779,
+      "joint_modal": 0.00011962345179849804,
+      "joint_banner": 0.00038779661880152167,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.84,
+        1.0,
+        0.16
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "032",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.8725,
+        1.0,
+        0.1275
+      ]
+    ],
+    "probabilities": {
+      "search": 0.012763786648839938,
+      "modal": 0.0010020846252784112,
+      "inline": 0.7031986142146497,
+      "other": 0.28303551451123193
+    },
+    "selected": true,
+    "score": 0.981759,
+    "proposal": [
+      0.0,
+      0.87,
+      1.0,
+      0.13
+    ],
+    "ms": 26.24,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.87,
+        1.0,
+        0.13
+      ],
+      "iou": 0.98076923076923,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.87,
+        1.0,
+        0.13
+      ],
+      "iou": 0.98076923076923,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.00394185897056549,
+      "joint_modal": 0.0007806555347996742,
+      "joint_banner": 0.991572369125963,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "033",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9619553794488012,
+      "modal": 1.916680659569078e-05,
+      "inline": 0.03653572557582197,
+      "other": 0.0014897281687812956
+    },
+    "selected": false,
+    "score": 0.926458,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 14.897,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24390625430921797,
+        0.05498851645251531,
+        0.520893903673439,
+        0.09453210966084435
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24390625430921797,
+        0.05498851645251531,
+        0.520893903673439,
+        0.09453210966084435
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.7641726968445063,
+      "joint_modal": 0.00033343552309560875,
+      "joint_banner": 0.13558819934853208,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "034",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.085
+      ],
+      [
+        0.0,
+        0.83625,
+        1.0,
+        0.16375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.008097314121781414,
+      "modal": 0.19957291176023864,
+      "inline": 0.2173172378373761,
+      "other": 0.5750125362806039
+    },
+    "selected": false,
+    "score": 0.979889,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 19.756,
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.829167,
+        1.0,
+        0.170833
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": [
+        0.0,
+        0.829167,
+        1.0,
+        0.170833
+      ],
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.829167,
+        1.0,
+        0.170833
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": [
+        0.0,
+        0.829167,
+        1.0,
+        0.170833
+      ],
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "설정",
+      "initial_state": "modal",
+      "initial_banner": false,
+      "joint_search": 0.00025533262662123595,
+      "joint_modal": 0.03575483318679177,
+      "joint_banner": 0.9632926499917767,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "설정",
+      "vote_candidate": "설정",
+      "vote_score": 0.935171,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "035",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.3818256249418497,
+      "modal": 0.37998715957489043,
+      "inline": 0.23054042516031198,
+      "other": 0.007646790322947887
+    },
+    "selected": false,
+    "score": 0.325871,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 19.433,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.1043703703306878,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.1043703703306878,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.7692487338604042,
+      "joint_modal": 0.0350323431261936,
+      "joint_banner": 0.18970234136528527,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0775
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "036",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0016296788164190975,
+      "modal": 0.9965052809909463,
+      "inline": 0.00035836558367484053,
+      "other": 0.0015066746089598365
+    },
+    "selected": false,
+    "score": 0.220859,
+    "proposal": [
+      0.015625,
+      0.345,
+      0.271875,
+      0.625
+    ],
+    "ms": 18.134,
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.411458,
+        0.366667,
+        0.330729,
+        0.2625
+      ],
+      "raw_iou": 0.6703995465453005,
+      "dialog_box": [
+        0.411458,
+        0.366667,
+        0.330729,
+        0.2625
+      ],
+      "dialog_iou": 0.6703995465453005
+    },
+    "joint": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.411458,
+        0.366667,
+        0.330729,
+        0.2625
+      ],
+      "raw_iou": 0.6703995465453005,
+      "dialog_box": [
+        0.411458,
+        0.366667,
+        0.330729,
+        0.2625
+      ],
+      "dialog_iou": 0.6703995465453005
+    },
+    "transition": {
+      "before_joint": "설정",
+      "initial_state": "modal",
+      "initial_banner": false,
+      "joint_search": 0.001211901161487775,
+      "joint_modal": 0.9979953179991957,
+      "joint_banner": 0.0006197791752370686,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "설정",
+      "vote_candidate": "설정",
+      "vote_score": 0.978586,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": [
+      [
+        0.2609375,
+        0.37125,
+        0.478125,
+        0.25875
+      ]
+    ]
+  },
+  {
+    "sample": "037",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0475
+      ],
+      [
+        0.0,
+        0.7825,
+        1.0,
+        0.2175
+      ]
+    ],
+    "probabilities": {
+      "search": 0.009222596414880666,
+      "modal": 0.017117228212708984,
+      "inline": 0.8465829580511466,
+      "other": 0.12707721732126384
+    },
+    "selected": true,
+    "score": 0.975761,
+    "proposal": [
+      0.0,
+      0.78,
+      1.0,
+      0.145
+    ],
+    "ms": 20.379,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.78,
+        1.0,
+        0.145
+      ],
+      "iou": 0.6477272727272733,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.78,
+        1.0,
+        0.145
+      ],
+      "iou": 0.6477272727272733,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.005297901815596468,
+      "joint_modal": 0.02140604733693846,
+      "joint_banner": 0.9724664945542912,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.949116,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "038",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.019242639004832893,
+      "modal": 0.0010358375668248895,
+      "inline": 0.9353444740160229,
+      "other": 0.044377049412319215
+    },
+    "selected": false,
+    "score": 0.765562,
+    "proposal": [
+      0.071875,
+      0.69,
+      0.9125,
+      0.28
+    ],
+    "ms": 25.228,
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.013426871481043077,
+      "joint_modal": 0.0018420510972312978,
+      "joint_banner": 0.857295522053484,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.756417,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "039",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.998449105244804,
+      "modal": 0.0008561651226545371,
+      "inline": 0.000672245503221297,
+      "other": 2.2484129320102665e-05
+    },
+    "selected": false,
+    "score": 0.021345,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.35
+    ],
+    "ms": 15.504,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777784268855,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777784268855,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9987590426721268,
+      "joint_modal": 0.0005382272928461106,
+      "joint_banner": 0.0003406412781033607,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "040",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9856110916567281,
+      "modal": 6.342524505894709e-05,
+      "inline": 0.014248161765228329,
+      "other": 7.732133298456158e-05
+    },
+    "selected": false,
+    "score": 0.86557,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 16.184,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.03786903572931277,
+        0.12683868975413887,
+        0.9336255171407495,
+        0.7700426840423473
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.03786903572931277,
+        0.12683868975413887,
+        0.9336255171407495,
+        0.7700426840423473
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.980156628608127,
+      "joint_modal": 0.00043139142253404767,
+      "joint_banner": 0.016812973140510494,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "041",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9977979538716014,
+      "modal": 5.997318222399497e-05,
+      "inline": 0.0017795224544176324,
+      "other": 0.0003625504917568671
+    },
+    "selected": false,
+    "score": 0.184894,
+    "proposal": [
+      0.34375,
+      0.805,
+      0.3125,
+      0.175
+    ],
+    "ms": 21.0,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.25020573496247356,
+        0.06464475245256665,
+        0.5073922048486779,
+        0.08873939006661671
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.25020573496247356,
+        0.06464475245256665,
+        0.5073922048486779,
+        0.08873939006661671
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9922874938994918,
+      "joint_modal": 0.00021606529946456899,
+      "joint_banner": 0.0003364268230486361,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "042",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.059542871099740886,
+      "modal": 0.0022785984932185326,
+      "inline": 0.12505107957203393,
+      "other": 0.8131274508350066
+    },
+    "selected": false,
+    "score": 0.740518,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.07
+    ],
+    "ms": 18.275,
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.017115268655802637,
+      "joint_modal": 0.001136095303995773,
+      "joint_banner": 0.9570419633582821,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.610744,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "043",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ],
+      [
+        0.0,
+        0.685,
+        1.0,
+        0.315
+      ]
+    ],
+    "probabilities": {
+      "search": 0.07772998788576864,
+      "modal": 0.0032355175609250237,
+      "inline": 0.8872279657564341,
+      "other": 0.03180652879687213
+    },
+    "selected": true,
+    "score": 0.974786,
+    "proposal": [
+      0.0,
+      0.89,
+      1.0,
+      0.11
+    ],
+    "ms": 24.069,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.89,
+        1.0,
+        0.11
+      ],
+      "iou": 0.3492063492063492,
+      "raw_box": [
+        0.27389660839729973,
+        0.062193778337760276,
+        0.46315874820540054,
+        0.08270734032447949
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.89,
+        1.0,
+        0.11
+      ],
+      "iou": 0.3492063492063492,
+      "raw_box": [
+        0.27389660839729973,
+        0.062193778337760276,
+        0.46315874820540054,
+        0.08270734032447949
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.02198692178844027,
+      "joint_modal": 0.0014063498952272349,
+      "joint_banner": 0.9751609654435923,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": "랜딩",
+      "vote_score": 0.942607,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "044",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.88375,
+        1.0,
+        0.11625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.01525142597254593,
+      "modal": 0.0005288455957945457,
+      "inline": 0.20356038372486437,
+      "other": 0.7806593447067952
+    },
+    "selected": true,
+    "score": 0.818727,
+    "proposal": [
+      0.0,
+      0.885,
+      1.0,
+      0.115
+    ],
+    "ms": 24.885,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.885,
+        1.0,
+        0.115
+      ],
+      "iou": 0.9892473118279568,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.885,
+        1.0,
+        0.115
+      ],
+      "iou": 0.9892473118279568,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.019883783781747134,
+      "joint_modal": 0.003332921027826859,
+      "joint_banner": 0.8300626717998865,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "045",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9652663530645257,
+      "modal": 0.026304223512645428,
+      "inline": 0.005912256682886848,
+      "other": 0.0025171667399420425
+    },
+    "selected": false,
+    "score": 0.842125,
+    "proposal": [
+      0.7125,
+      0.69,
+      0.271875,
+      0.28
+    ],
+    "ms": 18.161,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.1796273170336894,
+        0.19117250240416928,
+        0.6307514530876838,
+        0.08803280849216139
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.1796273170336894,
+        0.19117250240416928,
+        0.6307514530876838,
+        0.08803280849216139
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9116665144091924,
+      "joint_modal": 0.029292589715633352,
+      "joint_banner": 0.05900038674775987,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.671875,
+        0.735,
+        0.3125,
+        0.24
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "046",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9952174155257584,
+      "modal": 0.0034621720221026148,
+      "inline": 0.0012321057131495787,
+      "other": 8.830673898934287e-05
+    },
+    "selected": false,
+    "score": 0.022724,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.305
+    ],
+    "ms": 13.687,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23472302780962195,
+        0.11694322211934749,
+        0.5166995516307561,
+        0.7976349687613049
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23472302780962195,
+        0.11694322211934749,
+        0.5166995516307561,
+        0.7976349687613049
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "기타",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9789648347754212,
+      "joint_modal": 0.019448419240554224,
+      "joint_banner": 0.001275302598110284,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "기타",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "047",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.009221205801474265,
+      "modal": 0.0013994325471510859,
+      "inline": 0.7854923404460565,
+      "other": 0.20388702120531807
+    },
+    "selected": true,
+    "score": 0.946219,
+    "proposal": [
+      0.0,
+      0.84,
+      1.0,
+      0.16
+    ],
+    "ms": 18.585,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.84,
+        1.0,
+        0.16
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.84,
+        1.0,
+        0.16
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.0017972741147858117,
+      "joint_modal": 0.0006521672219476125,
+      "joint_banner": 0.9965120094434626,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.04375
+      ],
+      [
+        0.0,
+        0.7825,
+        1.0,
+        0.2175
+      ]
+    ],
+    "dialogs": []
+  },
+  {
+    "sample": "048",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.91125,
+        1.0,
+        0.08875
+      ]
+    ],
+    "probabilities": {
+      "search": 0.015464577486513396,
+      "modal": 0.0003147708116543472,
+      "inline": 0.9599232741758178,
+      "other": 0.024297377526014463
+    },
+    "selected": true,
+    "score": 0.944809,
+    "proposal": [
+      0.0,
+      0.88,
+      1.0,
+      0.12
+    ],
+    "ms": 17.907,
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.88,
+        1.0,
+        0.12
+      ],
+      "iou": 0.7395833333333334,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.88,
+        1.0,
+        0.12
+      ],
+      "iou": 0.7395833333333334,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "inline",
+      "initial_banner": true,
+      "joint_search": 0.004275908028548506,
+      "joint_modal": 0.0002338139915059206,
+      "joint_banner": 0.9803716411449547,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "049",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.2625,
+        1.0,
+        0.055
+      ]
+    ],
+    "probabilities": {
+      "search": 0.005110670049528564,
+      "modal": 0.0005775747863316713,
+      "inline": 0.4046701858193179,
+      "other": 0.5896415693448218
+    },
+    "selected": true,
+    "score": 0.946639,
+    "proposal": [
+      0.0,
+      0.26,
+      1.0,
+      0.06
+    ],
+    "ms": 22.382,
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.26,
+        1.0,
+        0.06
+      ],
+      "iou": 0.9166666666666666,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.26,
+        1.0,
+        0.06
+      ],
+      "iou": 0.9166666666666666,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "랜딩",
+      "initial_state": "other",
+      "initial_banner": true,
+      "joint_search": 0.002872186782335822,
+      "joint_modal": 0.000424785975999146,
+      "joint_banner": 0.9887659262301015,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "랜딩",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  },
+  {
+    "sample": "050",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9601290086902431,
+      "modal": 0.039570522754546596,
+      "inline": 0.00020766730518553253,
+      "other": 9.28012500247002e-05
+    },
+    "selected": false,
+    "score": 0.03515,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.1
+    ],
+    "ms": 18.268,
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24609460198564598,
+        0.10483621940043608,
+        0.515952964778708,
+        0.7314477215116278
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "joint": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24609460198564598,
+        0.10483621940043608,
+        0.515952964778708,
+        0.7314477215116278
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "transition": {
+      "before_joint": "목록",
+      "initial_state": "search",
+      "initial_banner": false,
+      "joint_search": 0.9891270031700996,
+      "joint_modal": 0.010730018418159688,
+      "joint_banner": 2.881198701945033e-05,
+      "joint_state_changed": false,
+      "relation_changed": false,
+      "before_vote": "목록",
+      "vote_candidate": null,
+      "vote_score": null,
+      "vote_changed": false
+    },
+    "coexist": [],
+    "dialogs": []
+  }
+]

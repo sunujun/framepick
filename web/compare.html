@@ -24,6 +24,8 @@
       <a class="ghost" href="/"
         ><span data-icon="LayoutGrid"></span>라이브러리</a
       >
+      <a class="ghost" href="/qa.html" aria-label="UI 자동 QA"
+        ><span data-icon="ShieldCheck"></span>UI QA</a>
       <button class="ghost" id="help">
         <span data-icon="CircleHelp"></span>실행 방법
       </button>
@@ -80,12 +82,22 @@
               <th scope="col">중앙값</th>
               <th scope="col">평균</th>
               <th scope="col">P90</th>
-              <th scope="col">최대 메모리</th>
+              <th id="memory-title" scope="col">최대 메모리</th>
+              <th id="rss-title" scope="col" hidden>최대 RSS</th>
               <th scope="col">실패</th>
             </tr>
           </thead>
           <tbody id="summary"></tbody>
         </table>
+        <p id="rss-note" hidden>
+          mmap으로 모델 파일을 읽으면 macOS에서는 이 파일이
+          물리 점유량에 모두 잡히지 않을 수 있습니다. 실제 상주 메모리(RSS)도
+          함께 비교하세요. 두 값은 더하지 않습니다.
+        </p>
+        <p id="wait-note" hidden>
+          표의 처리 시간에는 모델 교체가 포함됩니다. 다른 화면을 처리하느라
+          기다린 시간은 아래에 따로 표시합니다.
+        </p>
         <div id="routing" hidden></div>
         <div class="extra">
           <button id="classes" class="sub">
@@ -130,8 +142,149 @@
             <button data-filter="reviewed" aria-pressed="false" hidden>
               재검토 <span></span>
             </button>
+            <button data-filter="high" aria-pressed="false" hidden>
+              추가 재검토 <span></span>
+            </button>
+            <button data-filter="disputed" aria-pressed="false" hidden title="어느 한 방식에서라도 4B와 8B의 판정이 다른 화면">
+              4B·8B 불일치 <span></span>
+            </button>
+            <button data-filter="modal" aria-pressed="false" hidden title="어느 한 방식에서라도 활성 모달로 판단한 화면">
+              활성 모달 <span></span>
+            </button>
+            <button data-filter="banner" aria-pressed="false" hidden title="어느 한 방식에서라도 배너를 확인한 화면">
+              배너 <span></span>
+            </button>
             <button data-filter="failed" aria-pressed="false">
               실패 <span></span>
+            </button>
+            <button data-filter="openSearch" aria-pressed="false" hidden title="어느 한 방식에서라도 열린 검색창으로 본 화면">
+              열린 검색창 <span></span>
+            </button>
+            <button data-filter="inlineSearch" aria-pressed="false" hidden title="어느 한 방식에서라도 일반 입력란으로 본 화면">
+              일반 입력란 <span></span>
+            </button>
+            <button data-filter="unknownSearch" aria-pressed="false" hidden title="어느 한 방식에서라도 검색창이 열렸는지 확인하지 못한 화면">
+              검색 미확인 <span></span>
+            </button>
+            <button data-filter="searchQuery" aria-pressed="false" hidden title="어느 한 방식에서라도 열린 검색창에서 검색어를 입력하거나 선택하는 화면으로 판단">
+              검색어 입력 <span></span>
+            </button>
+            <button data-filter="searchResults" aria-pressed="false" hidden title="어느 한 방식에서라도 열린 검색창에서 결과를 탐색하는 화면으로 판단">
+              결과 탐색 <span></span>
+            </button>
+            <button data-filter="searchUnresolved" aria-pressed="false" hidden title="어느 한 방식에서라도 열린 검색창을 찾았지만 작업을 확인하지 못한 화면">
+              작업 미확인 <span></span>
+            </button>
+            <button data-filter="pixelPanel" aria-pressed="false" hidden title="글자를 제외한 이미지 단서만으로 열린 검색창을 확인한 화면">
+              이미지 탐지 <span></span>
+            </button>
+            <button data-filter="pixelIcon" aria-pressed="false" hidden title="열린 검색창 여부와 상관없이 돋보기 모양을 찾은 화면">
+              돋보기 <span></span>
+            </button>
+            <button data-filter="pixelField" aria-pressed="false" hidden title="열린 검색창 여부와 상관없이 입력란 윤곽을 찾은 화면">
+              입력란 윤곽 <span></span>
+            </button>
+            <button data-filter="regionSearch" aria-pressed="false" hidden title="학습형 모델이 검색창 위치를 예측한 화면">
+              검색창 후보 <span></span>
+            </button>
+            <button data-filter="regionBanner" aria-pressed="false" hidden title="학습형 모델이 배너 위치를 예측한 화면">
+              배너 후보 <span></span>
+            </button>
+            <button data-filter="regionUsed" aria-pressed="false" hidden title="학습형 모델이 제시한 영역을 판정에 사용한 화면">
+              후보 채택 <span></span>
+            </button>
+            <button data-filter="regionIgnored" aria-pressed="false" hidden title="예측한 영역이 있지만 판정에 사용하지 않은 화면">
+              후보 미채택 <span></span>
+            </button>
+            <button data-filter="fieldBox" aria-pressed="false" hidden title="열린 검색창에서 입력란의 위치를 찾은 화면">
+              입력란 위치 <span></span>
+            </button>
+            <button data-filter="resultBox" aria-pressed="false" hidden title="열린 검색창에서 결과 목록의 위치를 찾은 화면">
+              결과 위치 <span></span>
+            </button>
+            <button data-filter="detail" aria-pressed="false" hidden title="선택 확대를 사용하는 방식에서 원본과 확대 영역을 함께 보낸 화면">
+              확대 재검토 <span></span>
+            </button>
+            <button data-filter="context" aria-pressed="false" hidden title="선택 확대를 사용하는 방식에서 원본만 축소해 보낸 화면">
+              원본 축소 <span></span>
+            </button>
+            <button data-filter="skip" aria-pressed="false" hidden title="선택 확대를 사용하는 방식에서 8B 재검토 없이 4B 판정을 유지한 화면">
+              재검토 생략 <span></span>
+            </button>
+            <button data-filter="boxAdjusted" aria-pressed="false" hidden title="선택한 방식 중 하나 이상에서 경계를 보정한 화면">
+              경계 보정 <span></span>
+            </button>
+            <button data-filter="conflictChanged" aria-pressed="false" hidden title="판정 조정 모델이 조정 전 유형을 바꾼 화면. 추가 확인은 별도로 셉니다.">
+              유형 조정 <span></span>
+            </button>
+            <button data-filter="interior" aria-pressed="false" hidden>창 내부 분석 <span></span></button>
+            <button data-filter="guardChanged" aria-pressed="false" hidden>근거 확인 후 변경 <span></span></button>
+            <button data-filter="result_results" aria-pressed="false" hidden>실제 검색 결과 <span></span></button>
+            <button data-filter="result_popular" aria-pressed="false" hidden>인기·추천 검색어 <span></span></button>
+            <button data-filter="result_none" aria-pressed="false" hidden>검색 결과 없음 <span></span></button>
+            <button data-filter="result_empty" aria-pressed="false" hidden>빈 검색창·안내 <span></span></button>
+            <button data-filter="result_inactive" aria-pressed="false" hidden>검색 비활성 <span></span></button>
+            <button data-filter="listChanged" aria-pressed="false" hidden>목록 판정 교정 <span></span></button>
+            <button data-filter="listFixed" aria-pressed="false" hidden>교정으로 오답 수정 <span></span></button>
+            <button data-filter="listLost" aria-pressed="false" hidden>교정으로 정답 손실 <span></span></button>
+            <button data-filter="rivalry" aria-pressed="false" hidden>검색창·배너 경합 <span></span></button>
+            <button data-filter="rivalryApplied" aria-pressed="false" hidden>경합 판정 반영 <span></span></button>
+            <button data-filter="taskProtected" aria-pressed="false" hidden>기존 유형 보호 <span></span></button>
+            <button data-filter="ocrRetry" aria-pressed="false" hidden>OCR 재시도 <span></span></button>
+            <button data-filter="ocrRecovered" aria-pressed="false" hidden>재시도 성공 <span></span></button>
+            <button data-filter="ocrMissing" aria-pressed="false" hidden>OCR 판독 불가 <span></span></button>
+            <button data-filter="anyExcluded" aria-pressed="false" hidden>후보를 제외한 화면 <span></span></button>
+            <button data-filter="exclude_search" aria-pressed="false" hidden>검색창 제외 <span></span></button>
+            <button data-filter="exclude_modal" aria-pressed="false" hidden>다른 창 제외 <span></span></button>
+            <button data-filter="exclude_banner" aria-pressed="false" hidden>일반 배너 제외 <span></span></button>
+            <button data-filter="exclude_page" aria-pressed="false" hidden>본문 제외 <span></span></button>
+            <button data-filter="inputCompared" aria-pressed="false" hidden>입력란 전후 비교 <span></span></button>
+            <button data-filter="ranked" aria-pressed="false" hidden>상태 후보 비교 <span></span></button>
+            <button data-filter="closeGuard" aria-pressed="false" hidden>닫힘 감지로 검색창 제외 <span></span></button>
+            <button data-filter="vicinity" aria-pressed="false" hidden>검색 영역 확인 <span></span></button>
+            <button data-filter="sceneRevised" aria-pressed="false" hidden>결합 후 변화 유형 변경 <span></span></button>
+            <button data-filter="motionDeferred" aria-pressed="false" hidden>변경 보류 <span></span></button>
+            <button data-filter="motionOpen" aria-pressed="false" hidden>검색창 열림 <span></span></button>
+            <button data-filter="motionStay" aria-pressed="false" hidden>열린 상태 유지 <span></span></button>
+            <button data-filter="motionClose" aria-pressed="false" hidden>검색창 닫힘 <span></span></button>
+            <button data-filter="motionBanner" aria-pressed="false" hidden>배너 변화 <span></span></button>
+            <button data-filter="motionControl" aria-pressed="false" hidden>검색창 외 변화 <span></span></button>
+            <button data-filter="gateScored" aria-pressed="false" hidden>상태 유지 판단 <span></span></button>
+            <button data-filter="gateOverride" aria-pressed="false" hidden>다른 상태 채택 <span></span></button>
+            <button data-filter="pairedFrames" aria-pressed="false" hidden>조작 전후 비교 <span></span></button>
+            <button data-filter="openedByChange" aria-pressed="false" hidden>화면 변화로 검색창 확인 <span></span></button>
+            <button data-filter="transitionState" aria-pressed="false" hidden>비교 후 상태 변경 <span></span></button>
+            <button data-filter="transitionBanner" aria-pressed="false" hidden>비교 후 배너 변경 <span></span></button>
+            <button data-filter="jointStateChanged" aria-pressed="false" hidden>활성 상태 재판정으로 변경 <span></span></button>
+            <button data-filter="relationChanged" aria-pressed="false" hidden>검색창·배너 관계 조정 <span></span></button>
+            <button data-filter="voteScored" aria-pressed="false" hidden>근거 통합 후보 평가 <span></span></button>
+            <button data-filter="voteChanged" aria-pressed="false" hidden>근거 통합으로 유형 변경 <span></span></button>
+            <button data-filter="structurePromoted" aria-pressed="false" hidden>구조로 재검토 추가 <span></span></button>
+            <button data-filter="panelRecovered" aria-pressed="false" hidden title="창 내부를 따로 분석하지 않은 화면에서 경계 후보를 찾았습니다.">모달 경계 후보 <span></span></button>
+            <button data-filter="finalChanged" aria-pressed="false" hidden title="화면 구조를 반영해 직전 판정을 바꾼 화면입니다.">구조로 유형 변경 <span></span></button>
+            <button data-filter="statePromoted" aria-pressed="false" hidden>활성 점수로 추가 <span></span></button>
+            <button data-filter="actionScored" aria-pressed="false" hidden>모달 작업 확인 <span></span></button>
+            <button data-filter="actionChanged" aria-pressed="false" hidden>작업 조정 <span></span></button>
+            <button data-filter="stateChanged" aria-pressed="false" hidden>상태 조정 <span></span></button>
+            <button data-filter="stripSelected" aria-pressed="false" hidden>배너 영역 채택 <span></span></button>
+            <button data-filter="stripAdded" aria-pressed="false" hidden>새로 찾은 배너 <span></span></button>
+            <button data-filter="searchReleased" aria-pressed="false" hidden>검색창 판정 해제 <span></span></button>
+            <button data-filter="ownerScored" aria-pressed="false" hidden>소속 확인 <span></span></button>
+            <button data-filter="ownerChanged" aria-pressed="false" hidden>소속 확인 후 변경 <span></span></button>
+            <button data-filter="protectCandidate" aria-pressed="false" hidden>첫 답 변경 후보 <span></span></button>
+            <button data-filter="protectVeto" aria-pressed="false" hidden>첫 답 보호 <span></span></button>
+            <button data-filter="pricedSkip" aria-pressed="false" hidden>비용으로 질문 생략 <span></span></button>
+            <button data-filter="promote" aria-pressed="false" hidden title="기존 기준에서 4B로 끝날 화면을 새 기준이 8B에 넘긴 경우">
+              재검토 추가 <span></span>
+            </button>
+            <button data-filter="save" aria-pressed="false" hidden title="기존 기준에서 8B로 넘길 화면을 새 기준이 4B로 마친 경우">
+              재검토 제외 <span></span>
+            </button>
+            <button data-filter="retry" aria-pressed="false" hidden title="기존 후보가 충분하지 않아 8B에 다시 질문한 화면">
+              추가 확인 <span></span>
+            </button>
+            <button data-filter="retryChanged" aria-pressed="false" hidden title="추가 응답을 반영해 조정 후 유형을 바꾼 화면">
+              확인 후 변경 <span></span>
             </button>
           </div>
           <div id="headings" class="sample-grid" aria-hidden="true"></div>
@@ -193,6 +346,109 @@
           <p id="queued-hint" hidden>
             ‘모아서 재검토’는 4B로 전체 화면을 본 뒤 필요할 때만 8B를 한 번
             시작합니다. 다른 화면을 처리하는 동안의 대기는 따로 표시합니다.
+          </p>
+          <p id="windowed-hint" hidden>
+            ‘짧게 모아 재검토’는 4장이 모이거나 첫 화면이 12초를 기다리거나
+            입력이 끝나면 대기 순서대로 8B로 다시 봅니다. 진행 중인 판정은
+            끝까지 처리하므로 12초보다 오래 기다릴 수 있습니다.
+          </p>
+          <p id="mapped-hint" hidden>
+            ‘빠른 교체’도 4장·12초·입력 종료 중 먼저 충족한 조건에 따라 한
+            모델씩 실행합니다. 파일을 메모리에 매핑해 읽고(mmap), 물리 점유량과
+            RSS를 함께 측정합니다.
+          </p>
+          <p id="compact-hint" hidden>
+            ‘4B 입력 축소’는 4B의 이미지 토큰을 최대 320개로 제한해 작은 글씨를
+            놓칠 수 있습니다. 재검토 시 8B의 한도는 1,024개로 유지합니다.
+          </p>
+          <p id="calibrated-hint" hidden>
+            ‘유형별 재검토’는 4B 점수가 높아도 과거에 자주 틀린 유형과 점수
+            구간이면 8B로 다시 확인합니다. ‘빠른 교체’와 함께 선택하면 추가로
+            검토한 화면과 처리 시간을 비교할 수 있습니다.
+          </p>
+          <p id="evidence-hint" hidden>
+            ‘근거 비교’는 유형별 기준을 통과해도 모달로 보이는 창에서 4B가
+            작업 단서를 찾으면 8B에 재검토를 요청합니다. 두 모델이 본 단서와
+            최종 유형을 선택한 이유를 함께 보여 줍니다.
+          </p>
+          <p id="fused-hint" hidden>
+            ‘통합 판정’은 4B가 한 번에 유형과 단서를 읽고 본문·배너·모달을
+            구분합니다. 8B는 필요한 화면만 다시 봅니다. 배너가 뚜렷하면
+            해당 영역을 빼고 본문만 줄여서 보냅니다.
+          </p>
+          <p id="banner-hint" hidden>
+            ‘배너 판정’은 이 기기에서 글자와 화면 형태를 살펴 배너와 모달을
+            구분합니다. 재검토는 최대 3장씩 묶고, 다음 4B 판정을 기다리면
+            대기 목표인 8초를 넘길 것 같을 때 먼저 시작합니다.
+          </p>
+          <p id="search-hint" hidden>
+            ‘검색창 판정’은 배너 판정에 더해 추천 목록이나 닫기 버튼 등
+            화면에 보이는 단서로 열린 검색창과 일반 입력란을 구분합니다.
+            실제 입력 포커스는 확인할 수 없습니다.
+          </p>
+          <p id="surface-hint" hidden>
+            ‘검색창·작업 분리’는 열린 검색창의 형태와 안에 보이는 항목을 확인합니다.
+            검색어를 입력하거나 고르는 화면은 ‘기타’, 결과를 탐색하는 화면은 ‘목록’으로 분류합니다.
+          </p>
+          <p id="pixel-hint" hidden>
+            ‘아이콘·입력 영역 탐지’는 글자와 별개로 돋보기나 입력란 윤곽을 찾고,
+            닫기 표시나 배경 가림 등 열린 창의 단서를 함께 확인합니다.
+            ‘검색창·작업 분리’와 같이 실행하면 판정이 달라진 화면을 비교할 수 있습니다.
+          </p>
+          <p id="detector-hint" hidden>
+            ‘학습형 영역 탐지’는 검색창과 배너 위치를 예측합니다.
+            채택한 영역을 재검토할 때는 원본과 함께 해당 영역을 확대해 보여 줍니다.
+            ‘아이콘·입력 영역 탐지’와 함께 실행하면 어디에서 새 후보를 채택했는지 비교할 수 있습니다.
+          </p>
+          <p id="spatial-hint" hidden>
+            ‘영역 관계·선택 확대’는 열린 검색창의 입력란과 결과 목록 위치를 따로 확인합니다.
+            8B에 원본을 축소해 보내고, 필요할 때만 확대 영역을 추가합니다.
+          </p>
+          <p id="refined-hint" hidden>
+            ‘영역 보정·판정 조정’은 오탐 사례로 학습한 탐지기로 후보를 찾고 경계를 보정합니다.
+            후보들이 서로 다른 유형을 가리킬 때는 학습한 모델이 최종 유형을 고릅니다.
+          </p>
+          <p id="results-hint" hidden>실제 검색 결과와 추천 검색어를 구분하고 목록 판정을 교정합니다. 최대 3장씩 모으며 재검토 대기 목표는 5초입니다.</p>
+          <p id="stable-hint" hidden>검색창과 배너를 구분하는 점수, 기존 대표 유형을 유지할지 판단한 근거, 화면별 OCR 재시도 결과를 표시합니다.</p>
+          <p id="veto-hint" hidden>조작 전 화면을 함께 지정하면 검색 결과 목록 점수와 후보마다 계산한 제외 점수, 실제 제외 여부를 확인할 수 있습니다.</p>
+          <p id="contest-hint" hidden>조작 전 화면이 있으면 입력란 내부의 변화량과 네 가지 상태 후보의 점수를 함께 표시합니다.</p>
+          <p id="locality-hint" hidden>조작 전 화면을 함께 지정하면 검색 영역 안팎의 변화량과 검색창 유지 점수를 비교합니다.</p>
+          <p id="motion-hint" hidden>
+            ‘변화 기반 판정 유지’는 같은 크기의 조작 전후 화면에서 검색창 열림, 유지, 닫힘과 배너 변화를 따로 비교합니다.
+            이전 화면이 없으면 현재 화면 단서만으로 기존 상태를 유지할지 판단합니다.
+          </p>
+          <p id="transition-hint" hidden>
+            ‘판정 유지·화면 변화’는 상태 후보가 다를 때 변경할지 판단합니다.
+            같은 크기의 이전 화면이 있으면 검색창이 새로 열렸는지도 확인합니다. 이전 화면 없이도 사용할 수 있습니다.
+          </p>
+          <p id="joint-hint" hidden>
+            ‘상태 재판정·근거 통합’은 검색창과 배너의 관계를 확인한 뒤, 화면을 가리는 창과 본문을 구분해 4B·8B의 근거를 비교합니다.
+            후보 간 점수 차이가 작으면 직전 판정을 유지합니다.
+          </p>
+          <p id="structure-hint" hidden>
+            ‘모달 경계·반복 구조’는 창의 경계나 반복된 항목을 찾아 재검토 대상을 추가합니다.
+            8B가 확인한 단서와 화면 구조가 일치하면 최종 유형을 조정할 수 있습니다.
+          </p>
+          <p id="purpose-hint" hidden>
+            ‘활성 점수·모달 작업’은 첫 분석에서 검색창과 다른 창의 활성 점수를 계산해 재검토 대상을 추가하고 설정 작업을 확인합니다.
+          </p>
+          <p id="layers-hint" hidden>
+            ‘활성 상태·배너 탐지’는 일반 입력란과 열린 검색창을 구분하고 본문을 가리지 않는 안내 영역을 별도로 찾습니다. 직전 방식인 ‘요소 소속·첫 답 보호’와 비교할 수 있습니다.
+          </p>
+          <p id="origin-hint" hidden>
+            ‘요소 소속·첫 답 보호’는 화면의 목록이 열린 검색창에 속하는지 확인합니다.
+            4B 판정을 바꾸기 전에 예상되는 오답 위험을 살피고, 과거 사례로 추가 질문의 효과를 추정합니다.
+          </p>
+          <p id="focus-hint" hidden>
+            ‘창 내부·변경 근거’는 경계가 분명한 창 내부만 8B에 보내고, 첫 판정을 바꿀 근거와 추가 질문의 예상 효과를 확인합니다.
+          </p>
+          <p id="utility-hint" hidden>
+            ‘오류 예측·비용 고려’는 4B가 틀릴 가능성과 재검토에 걸릴 시간을 바탕으로 8B 호출 여부를 정합니다.
+            ‘UI 의미·추가 확인’과 함께 실행하면 어떤 화면의 재검토가 달라졌는지 확인할 수 있습니다.
+          </p>
+          <p id="semantic-hint" hidden>
+            ‘UI 의미·추가 확인’은 화면 요소의 역할을 구분하고, 후보가 부족하면 8B에 다시 질문합니다.
+            ‘영역 보정·판정 조정’과 함께 실행하면 후보가 달라진 화면을 확인할 수 있습니다.
           </p>
         </fieldset>
         <details id="install" hidden>
@@ -281,14 +537,96 @@
 ./framepick compare dataset.json --models qwen4 gemma4 intern2 qwen8</pre>
       <h3>4B와 8B를 함께 쓰는 경우</h3>
       <p>
-        4B가 유형을 고를 때 점수가 낮거나 점수를 읽지 못한 경우에만 8B가 다시
-        분류합니다. ‘동시 로드’는 두 모델을 함께 올립니다. ‘필요할 때 로드’는
+        기본 방식에서는 4B가 유형을 고를 때 점수가 낮거나 점수를 읽지 못하면
+        8B가 다시 분류합니다. ‘동시 로드’는 두 모델을 함께 올립니다. ‘필요할 때 로드’는
         재검토가 필요할 때마다 모델을 교체하고, ‘모아서 재검토’는 4B가 모든
         화면을 읽은 뒤 재검토 대상만 모아 8B를 한 번 실행합니다.
       </p>
+      <p>
+        ‘짧게 모아 재검토’는 4장이 모이거나 가장 오래 기다린 화면의 대기가
+        12초에 이르면 먼저 들어온 화면부터 8B로 다시 분류합니다. 입력이 끝나면
+        남은 화면도 처리합니다. 4B 판정은 중간에 끊지 않아 대기가 12초를 넘을 수
+        있습니다.
+      </p>
       <pre>
 ./framepick compare --prepare --models qwen4 qwen8
-./framepick compare dataset.json --models cascade lazy queued</pre>
+./framepick compare dataset.json --models cascade lazy queued windowed</pre>
+      <p>
+        ‘빠른 교체’는 ‘짧게 모아 재검토’와 같은 시점에 모델을 바꾸고, 파일을
+        메모리에 매핑해 읽습니다. 교체 시간과 실제 상주 메모리(RSS)를 비교할 때
+        두 방식을 함께 선택하세요.
+      </p>
+      <pre>./framepick compare dataset.json --models windowed mapped</pre>
+      <p>
+        ‘4B 입력 축소’는 ‘빠른 교체’에서 4B의 이미지 토큰 한도만 1,024개에서
+        320개로 낮춘 실험입니다. 8B는 기존 한도를 유지합니다. 작은 글씨가 많은
+        화면에서는 정답 수와 재검토 횟수도 함께 비교하세요.
+      </p>
+      <pre>./framepick compare dataset.json --models mapped compact</pre>
+      <p>
+        ‘유형별 재검토’는 기본 방식에서 통과한 화면 중 과거에 4B가 자주 틀린
+        유형과 점수 구간을 골라 다시 확인합니다. ‘추가 재검토’ 필터를 누르고
+        화면을 열면 4B의 선택 점수와 해당 유형의 기준, 8B의 답을 볼 수 있습니다.
+      </p>
+      <pre>./framepick compare dataset.json --models mapped calibrated</pre>
+      <p>
+        ‘근거 비교’의 ‘4B·8B 불일치’ 필터에서는 두 답이 달라도 4B의 판정을
+        유지한 화면까지 볼 수 있습니다. ‘활성 모달’에서 화면을 열면 모달과
+        배경의 유형을 따로 확인할 수 있습니다.
+      </p>
+      <pre>./framepick compare dataset.json --models calibrated evidence</pre>
+      <p>
+        ‘통합 판정’은 4B가 유형과 단서를 한 번에 확인합니다. ‘근거 비교’와
+        함께 실행하면 두 방식 중 한쪽에서만 불일치나 모달이 보인 화면도
+        필터에 포함됩니다. 같은 화면은 한 장으로 셉니다.
+      </p>
+      <pre>./framepick compare dataset.json --models evidence fused</pre>
+      <p>
+        ‘배너 판정’은 통합 판정에 기기 내 문자 인식(OCR)과 화면 형태 분석을
+        함께 사용합니다. ‘배너’ 필터는 어느 한 방식에서라도 배너로 판단한
+        화면을 보여 줍니다. 화면을 열면 OCR에서 찾은 단서와 4B 추론 중에
+        처리한 시간을 확인할 수 있습니다.
+      </p>
+      <pre>./framepick compare dataset.json --models fused banner</pre>
+      <p>‘검색창 판정’은 열린 검색창으로 보이는 영역과 원본을 함께 8B에 보냅니다.
+        ‘검색 미확인’은 화면에서 검색창 상태를 판단할 단서가 부족하거나 글자를 읽지 못한 경우입니다.</p>
+      <pre>./framepick compare dataset.json --models banner search</pre>
+      <p>‘검색창·작업 분리’를 함께 실행하면 같은 검색창에서 추천 검색어와 실제 결과를
+        어떻게 구분했는지 비교할 수 있습니다. 화면을 열어 검색창 후보와 각 모델이 본 단서를 확인하세요.</p>
+      <pre>./framepick compare dataset.json --models search surface</pre>
+      <p>‘이미지 탐지’ 필터는 문자 인식 없이도 열린 검색창으로 판단한 화면을 보여 줍니다.
+        ‘돋보기’와 ‘입력란 윤곽’에는 검색창이 열리지 않은 화면도 포함됩니다.</p>
+      <pre>./framepick compare dataset.json --models surface pixel</pre>
+      <p>‘학습형 영역 탐지’를 추가하면 화면 상세의 ‘탐지 영역’에서 검색창·배너 후보를 확인할 수 있습니다.
+        채택한 후보에는 실선, 채택하지 않은 후보에는 점선이 표시됩니다.
+        배너는 기존 기준에 따라 재검토합니다. 재검토할 때 8B는 원본과 채택한 영역의 확대 이미지를 함께 봅니다.</p>
+      <pre>./framepick compare dataset.json --models pixel detector</pre>
+      <p>‘영역 관계·선택 확대’의 ‘입력란’과 ‘결과’에서 각각의 위치를 확인하세요.
+        ‘영역 확대’는 8B가 실제로 확대한 부분입니다. 원본만 줄여서 보냈을 때는 이 버튼이 표시되지 않습니다.</p>
+      <pre>./framepick compare dataset.json --models detector spatial</pre>
+      <p>‘영역 보정·판정 조정’에서 ‘경계 보정’을 누르면 위치가 보정된 화면을 모아 볼 수 있습니다.
+        ‘유형 조정’에서는 조정 전 판정과 최종 유형이 달라진 화면을 확인하세요.</p>
+      <pre>./framepick compare dataset.json --models spatial refined</pre>
+      <p>‘UI 의미·추가 확인’은 후보가 부족할 때 8B에 다시 질문합니다. 비교는 캐시를 읽지 않고 실행합니다.</p>
+      <pre>./framepick compare dataset.json --models refined semantic</pre>
+      <p>재검토 대상을 고르는 방식과 8B가 한 번 더 답하는 방식을 함께 비교합니다.</p>
+      <pre>./framepick compare dataset.json --models layers purpose</pre>
+      <p>‘모달 경계 후보’는 창의 윤곽을 원본에 표시합니다. 8B가 창만 잘라 본 화면은 ‘창 내부 분석’으로 따로 확인하세요.
+        ‘구조로 유형 변경’에서는 8B의 작업 단서와 화면 구조를 근거로 직전 유형을 바꾼 사례를 보여 줍니다.</p>
+      <pre>./framepick compare dataset.json --models purpose structure</pre>
+      <p>‘상태 재판정·근거 통합’에서 검색창과 배너 판정을 조정한 화면과 그 뒤에 유형을 바꾼 화면을 따로 확인할 수 있습니다.</p>
+      <pre>./framepick compare dataset.json --models structure joint</pre>
+      <p>‘판정 유지·화면 변화’는 이전 화면을 선택 사항으로 받습니다. 데이터셋 각 항목에서 <code>image</code>에 조작 후 화면,
+        <code>before</code>에 같은 크기의 조작 전 이미지 경로를 지정하세요. 두 경로 모두 데이터셋 폴더 기준입니다.</p>
+      <pre>./framepick compare dataset.json --models joint transition</pre>
+      <p>‘변화 기반 판정 유지’도 같은 데이터셋을 사용합니다. 두 방식의 결과를 비교하려면 다음 명령을 실행하세요.</p>
+      <pre>./framepick compare dataset.json --models stable results</pre>
+      <pre>./framepick compare dataset.json --models veto stable</pre>
+      <pre>./framepick compare dataset.json --models contest veto</pre>
+      <pre>./framepick compare dataset.json --models locality contest</pre>
+      <pre>./framepick compare dataset.json --models motion locality</pre>
+      <pre>./framepick compare dataset.json --models transition motion</pre>
+      <pre>./framepick compare dataset.json --models origin layers</pre>
       <p>
         ‘불일치 반영’을 함께 선택하면 화면 분류기와 SigLIP의 판단에 따라 4B의
         선택 기준을 조정한 결과도 비교합니다. ‘재검토’ 필터를 누르면 어느 한

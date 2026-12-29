@@ -1,0 +1,336 @@
+[
+  {
+    "id": "concierge-chat",
+    "project": "305 Luxury Rentals",
+    "title": "상담 채팅창을 닫고 열기 버튼으로 복귀",
+    "goal": "After opening the concierge chat with Open chat, Escape should dismiss it and return focus to that button.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/johsian/305Luxury/commit/8170501a10ceaf7cf8c05f1b149fa49c13fd4a28",
+    "versions": [
+      {
+        "version": "36267cbd6f94161cedb93958b231b921637f839b",
+        "url": "http://127.0.0.1:5160/"
+      },
+      {
+        "version": "8170501a10ceaf7cf8c05f1b149fa49c13fd4a28",
+        "url": "http://127.0.0.1:5161/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#chatToggle"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "espresso-sync",
+    "project": "ESPRESSO",
+    "title": "동기화 설정 창 닫기",
+    "goal": "Escape should close the Sync settings dialog without applying changes.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/tom-gibbs/ESPRESSO/commit/ed528d50fa88bc65cb99ee5da0f4d1c1c3b980ae",
+    "versions": [
+      {
+        "version": "f827cc25f97303a937c0de3699421a7d7e960872",
+        "url": "http://127.0.0.1:5162/"
+      },
+      {
+        "version": "ed528d50fa88bc65cb99ee5da0f4d1c1c3b980ae",
+        "url": "http://127.0.0.1:5163/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#syncBtn"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "sapi-close",
+    "project": "Patricio Salazar-Lopez Portfolio",
+    "title": "SAPI 프로젝트 창의 닫기 버튼과 포커스 복귀",
+    "goal": "When I close the SAPI project details with the close button, focus should return to the button that opened them.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/PatricioSal/portfolio/commit/d7f843befee635597b44a02c35e4d6b9b8d7e6db",
+    "versions": [
+      {
+        "version": "5774580b4e53ac843d924aa6beb99a5266a3eaf7",
+        "url": "http://127.0.0.1:5164/"
+      },
+      {
+        "version": "d7f843befee635597b44a02c35e4d6b9b8d7e6db",
+        "url": "http://127.0.0.1:5165/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-project=\"sapi\"]"
+      },
+      {
+        "action": "click",
+        "selector": "#modalCloseBtn"
+      }
+    ]
+  },
+  {
+    "id": "lawnquote-map",
+    "project": "LawnQuote",
+    "title": "항공 지도 측정 창 닫기",
+    "goal": "Pressing Escape in Measure on Aerial Map should dismiss the map dialog.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/sb187960/LawnQuote/commit/4e29d65c544105abe0782dc3be2cc572b4ee6d99",
+    "versions": [
+      {
+        "version": "d11f7cbed759b45c7f2cc3ff7ccbfb328173712d",
+        "url": "http://127.0.0.1:5166/"
+      },
+      {
+        "version": "4e29d65c544105abe0782dc3be2cc572b4ee6d99",
+        "url": "http://127.0.0.1:5167/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#btn-open-map"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "xiangqi-settings",
+    "project": "LLM-Chess",
+    "title": "중국 장기 대국 설정에서 포커스 복귀",
+    "goal": "When I close the match settings (对局设置) with Escape, keyboard focus should return to the settings button.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/yydsdbc/LLM-Chess/commit/704fe606257bcba921a99879fa597870234edd42",
+    "versions": [
+      {
+        "version": "c7baad70f1bef77511ca586dd87900aa76bebcde",
+        "url": "http://127.0.0.1:5168/"
+      },
+      {
+        "version": "704fe606257bcba921a99879fa597870234edd42",
+        "url": "http://127.0.0.1:5169/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#gear-toggle"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "foundation-story",
+    "project": "心雲基金會",
+    "title": "급식 지원 이야기 상세 창으로 포커스 이동",
+    "goal": "Opening the story about 林阿嬤的溫暖午餐 should move keyboard focus inside its dialog.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/yunamail7-pixel/textwork/commit/15dd2285414f5d5ce1147ce72a4f6a9491b25fbe",
+    "versions": [
+      {
+        "version": "f68612f172f98cbd8272cd086dae25e15f55629d",
+        "url": "http://127.0.0.1:5170/"
+      },
+      {
+        "version": "15dd2285414f5d5ce1147ce72a4f6a9491b25fbe",
+        "url": "http://127.0.0.1:5171/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[onclick=\"showPublicDetail('story', 0)\"]"
+      }
+    ]
+  },
+  {
+    "id": "personae-settings",
+    "project": "Personae Workspace",
+    "title": "초기 설정 건너뛰기 후 환경설정 닫기",
+    "goal": "Skip the initial setup, then open Settings. Pressing Escape should close the settings window.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/multimccp00/personae-workspace/commit/11f60bdc8e8907e9eb75f4e06911b996e917dae3",
+    "versions": [
+      {
+        "version": "84c4b9fe3787fa33b0e9c3178a8bdb7ee5828a50",
+        "url": "http://127.0.0.1:5172/"
+      },
+      {
+        "version": "11f60bdc8e8907e9eb75f4e06911b996e917dae3",
+        "url": "http://127.0.0.1:5173/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[onclick=\"enterPersonae()\"]:not([id])"
+      },
+      {
+        "action": "click",
+        "selector": "button.nav-user-cog"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "wonga-intro",
+    "project": "The Wonga Cup",
+    "title": "첫 방문 동의 창에서 키보드로 닫기",
+    "goal": "On first visit, press Tab twice to reach a choice in the music prompt. Escape should dismiss that prompt.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/NotSuchABigMac/wonga-cup/commit/175d9985a0e88151f8dd896acd52ccba2d258b9e",
+    "versions": [
+      {
+        "version": "b0bffd25dd37b35b19cd4cc3023ff8e0e589eaad",
+        "url": "http://127.0.0.1:5174/"
+      },
+      {
+        "version": "175d9985a0e88151f8dd896acd52ccba2d258b9e",
+        "url": "http://127.0.0.1:5175/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "luna-drawer",
+    "project": "Luna Executive Chauffeurs",
+    "title": "모바일 메뉴에서 역방향 이동 시 포커스 유지",
+    "goal": "After opening the mobile menu, Shift+Tab should keep focus inside the open navigation drawer.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/LunaExecTrans/luna-website/commit/7f75caf60e9fa950ddc387ee521f8369b97886b2",
+    "versions": [
+      {
+        "version": "3589b13e4ff7bca0d9ac5a47da87ac781776ee8f",
+        "url": "http://127.0.0.1:5176/"
+      },
+      {
+        "version": "7f75caf60e9fa950ddc387ee521f8369b97886b2",
+        "url": "http://127.0.0.1:5177/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-burger]"
+      },
+      {
+        "action": "press",
+        "value": "Shift+Tab",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "jaisurya-mobile",
+    "project": "Badathala Jaisurya Portfolio",
+    "title": "모바일 메뉴를 키보드로 닫기",
+    "goal": "I should be able to dismiss the mobile navigation menu with Escape.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/jaisurya93945/portfolio/commit/78955c480ad0227adb00410136a028ecf57391b7",
+    "versions": [
+      {
+        "version": "32849965ae2b7516a1fef93b4e82a44be89ce17d",
+        "url": "http://127.0.0.1:5178/"
+      },
+      {
+        "version": "78955c480ad0227adb00410136a028ecf57391b7",
+        "url": "http://127.0.0.1:5179/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#burger"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "court-sidebar",
+    "project": "Court Procedure Algorithm Guide",
+    "title": "모바일 목차 사이드바 닫기",
+    "goal": "On a phone, pressing Escape should close the navigation sidebar after I open it.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/Ranzlappen/court-procedure-guide/commit/96a2503c8aef05ea11070f7fe295a41cc5f9c031",
+    "versions": [
+      {
+        "version": "e652f9c9bc85be10e8fde31b1ac5ffaa2f7ef218",
+        "url": "http://127.0.0.1:5180/"
+      },
+      {
+        "version": "96a2503c8aef05ea11070f7fe295a41cc5f9c031",
+        "url": "http://127.0.0.1:5181/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#sidebarToggle"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  }
+]

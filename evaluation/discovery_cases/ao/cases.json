@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ao-nametune",
+    "project": "NameTune",
+    "title": "메뉴 안의 Categories 링크 표시",
+    "goal": "On a narrow screen, opening the navigation menu should reveal its Categories link.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/ismayilsultanli/nametune.com/commit/39396698abf3582389fd2d5b9a4288a99bf19381",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5430/",
+        "version": "2984bd7d84b178b9132dc15c9d61751231bd3940"
+      },
+      {
+        "url": "http://127.0.0.1:5431/",
+        "version": "39396698abf3582389fd2d5b9a4288a99bf19381"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamburger"
+      }
+    ]
+  },
+  {
+    "id": "ao-scan",
+    "project": "RelationshipScan",
+    "title": "메뉴의 EN 링크에서 Escape로 닫기",
+    "goal": "Open the mobile menu and press Tab once to focus EN. Escape should then dismiss the menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/grzegorznowosielski-bot/relationshipscan/commit/fb63921317e3d9b334359609db35b4db10b650d9",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5432/",
+        "version": "2260ce38f19d7df608c64db085a4403b8c19503f"
+      },
+      {
+        "url": "http://127.0.0.1:5433/",
+        "version": "fb63921317e3d9b334359609db35b4db10b650d9"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-klintsy",
+    "project": "Союз",
+    "title": "러시아어 모바일 메뉴를 Escape로 닫기",
+    "goal": "When I open the mobile navigation menu, pressing Escape should dismiss it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/lopushokbot/arenda-klintsy/commit/9de459810a302f137e0a278238792a5203759772",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5434/",
+        "version": "6e17847c9ccb9f19b69a9f2c80cd1326e099fcd3"
+      },
+      {
+        "url": "http://127.0.0.1:5435/",
+        "version": "9de459810a302f137e0a278238792a5203759772"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#burger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-retinal",
+    "project": "Retinal",
+    "title": "메뉴를 열면 How it works 링크로 포커스 이동",
+    "goal": "Opening the mobile menu should move keyboard focus to its first link, 01 How it works.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/szethgdgt/szethgdgt.github.io/commit/18cfcb770e90defaea169817a1f6180f44cfe192",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5436/",
+        "version": "519860a265c72695767b317428074b53c6c10fc6"
+      },
+      {
+        "url": "http://127.0.0.1:5437/",
+        "version": "18cfcb770e90defaea169817a1f6180f44cfe192"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamburger"
+      }
+    ]
+  },
+  {
+    "id": "ao-customstrat",
+    "project": "CustomStrat Advisory",
+    "title": "About Us에서 닫고 메뉴 버튼으로 포커스 복귀",
+    "goal": "Open the mobile navigation and press Tab twice to focus About Us. Escape should close the menu and return focus to the menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/James-Liebel/customstrat-site/commit/0bb2ffce49f52a8685318ef256f406c0aee5fccc",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5438/",
+        "version": "3d6417262252beed64b7ff461bce05c3835833b7"
+      },
+      {
+        "url": "http://127.0.0.1:5439/",
+        "version": "0bb2ffce49f52a8685318ef256f406c0aee5fccc"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[aria-controls=\"mobile-nav\"]"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-mitten",
+    "project": "Mitten Technology",
+    "title": "Services에서 메뉴 닫기와 포커스 복귀",
+    "goal": "Open the mobile menu, press Tab once to reach Services, then press Escape. The menu should close and focus should return to the button that opened it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/rneuwi/MittenTechnology/commit/9077037db23ed239448cfbfbc58724c26e5f038d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5440/",
+        "version": "6006cafe32a9562781179c35297a202683483f7c"
+      },
+      {
+        "url": "http://127.0.0.1:5441/",
+        "version": "9077037db23ed239448cfbfbc58724c26e5f038d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-cafe",
+    "project": "CoffeeScript Café",
+    "title": "메뉴의 About 링크에서 Escape로 닫기",
+    "goal": "Open the mobile navigation and press Tab twice to reach About. Pressing Escape should close the menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/jjmginon/coffeescript-cafe-website/commit/3db1740ef3ffac5108a40ea3e222ce6f8ff7ae24",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5442/",
+        "version": "253ab2459389219571a75ec8a99969b610282cef"
+      },
+      {
+        "url": "http://127.0.0.1:5443/",
+        "version": "3db1740ef3ffac5108a40ea3e222ce6f8ff7ae24"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menu-btn"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-scrollless",
+    "project": "Scrollless",
+    "title": "모바일 메뉴에 Why Scrollless 링크 표시",
+    "goal": "The Why Scrollless link inside the navigation menu should be visible when I open the mobile menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/OurayGit/scrollless-website/commit/1f80a614bbb56d2648b4400011cccce9824edc8c",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5444/",
+        "version": "b94c30d7c5cb03fbba96e4241f9e877d7a7e4ac1"
+      },
+      {
+        "url": "http://127.0.0.1:5445/",
+        "version": "1f80a614bbb56d2648b4400011cccce9824edc8c"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".hamburger"
+      }
+    ]
+  },
+  {
+    "id": "ao-wrad",
+    "project": "Wrad Labs",
+    "title": "Home에서 메뉴 닫기와 포커스 복귀",
+    "goal": "Open the mobile menu and press Tab once. With the Home link focused, Escape should close the menu and restore focus to its button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Wrad-Labs/website/commit/ecd76de36f7d94414dc11a0215dafb149fe728f5",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5446/",
+        "version": "88dee3a0848728ad6bdd27da7ae0d332d93f6c7f"
+      },
+      {
+        "url": "http://127.0.0.1:5447/",
+        "version": "ecd76de36f7d94414dc11a0215dafb149fe728f5"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#navToggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-lunlalin",
+    "project": "Lunlalin",
+    "title": "첫 항목에서 메뉴를 닫고 열기 버튼으로 복귀",
+    "goal": "Open the mobile navigation menu and press Tab once. Escape should dismiss the menu and return focus to its toggle button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Octx29/Lunlalin/commit/bc041c0559cca742a647735d7cd9ecf94954deb2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5448/",
+        "version": "46f1a4cd3a5cb2d833741c281228d7bdb4a17f92"
+      },
+      {
+        "url": "http://127.0.0.1:5449/",
+        "version": "bc041c0559cca742a647735d7cd9ecf94954deb2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamburger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "ao-soni",
+    "project": "Ankur Soni",
+    "title": "모바일 메뉴 안의 Projects 링크 표시",
+    "goal": "When the mobile menu opens, I should see the Projects link inside that menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/soniAnkur/ankursoni-portfolio/commit/0ef81de0325c736bd68a02d6e4243205bfab9b77",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5450/",
+        "version": "72c6a828fe532ab2231a51d803a9491f9eeb0244"
+      },
+      {
+        "url": "http://127.0.0.1:5451/",
+        "version": "0ef81de0325c736bd68a02d6e4243205bfab9b77"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      }
+    ]
+  },
+  {
+    "id": "ao-chosen",
+    "project": "Chosen Cuts",
+    "title": "메뉴 버튼을 눌러 연 뒤 Escape로 닫기",
+    "goal": "After opening the mobile menu with the navigation button, pressing Escape should close it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/gcolegonzales/redesign-chosen-cuts/commit/11b3a0f4f45a3379c07e5f63d57d83733220ad2d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5452/",
+        "version": "12cd4f9a50d9c28eb89288118da9561928f3a6ca"
+      },
+      {
+        "url": "http://127.0.0.1:5453/",
+        "version": "11b3a0f4f45a3379c07e5f63d57d83733220ad2d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  }
+]

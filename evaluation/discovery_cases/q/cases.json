@@ -1,0 +1,61 @@
+[
+  {
+    "project": "Voces con Color",
+    "source": "https://github.com/sgutz96/USBInvestigacion_VocesConColor/commit/f9f712c1d159631915d8d48e776b1d67864a6eb5",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "603cf9de68adae00d7f4ce63be366d6d05fbe20f",
+        "url": "http://127.0.0.1:4980/clases.html"
+      },
+      {
+        "version": "f9f712c1d159631915d8d48e776b1d67864a6eb5",
+        "url": "http://127.0.0.1:4982/clases.html"
+      }
+    ],
+    "id": "voces-escape",
+    "title": "모바일 메뉴를 닫은 뒤 키보드 초점 복귀",
+    "goal": "Escape should dismiss the mobile navigation overlay and return focus to the menu opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Voces con Color",
+    "source": "https://github.com/sgutz96/USBInvestigacion_VocesConColor/commit/f9f712c1d159631915d8d48e776b1d67864a6eb5",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "603cf9de68adae00d7f4ce63be366d6d05fbe20f",
+        "url": "http://127.0.0.1:4980/clases.html"
+      },
+      {
+        "version": "f9f712c1d159631915d8d48e776b1d67864a6eb5",
+        "url": "http://127.0.0.1:4982/clases.html"
+      }
+    ],
+    "id": "voces-team",
+    "title": "참여자 페이지로 이동한 뒤 메뉴 닫힘",
+    "goal": "The project team page should be reachable from the mobile navigation with the overlay closed on arrival.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#menu-toggle"
+      },
+      {
+        "action": "click",
+        "selector": "#menu-popup a[href=\"./equipo.html\"]"
+      }
+    ]
+  }
+]

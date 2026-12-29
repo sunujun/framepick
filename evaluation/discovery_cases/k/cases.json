@@ -1,0 +1,66 @@
+[
+  {
+    "project": "Chris Son Portfolio",
+    "source": "https://github.com/chrissoncpa/chrissoncpa.github.io/commit/5c20a2b9944bfd32d22d3a5dcd75f3093445d3ae",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "54384ce597b1abdc0d686b8914b36c31ff29055b",
+        "url": "http://127.0.0.1:4930/"
+      },
+      {
+        "version": "5c20a2b9944bfd32d22d3a5dcd75f3093445d3ae",
+        "url": "http://127.0.0.1:4932/"
+      }
+    ],
+    "id": "csp-dismiss",
+    "title": "첫 링크에 초점이 있을 때 키보드로 탐색 창 닫기",
+    "goal": "With focus on the first link inside the mobile navigation, Escape should close the panel and return focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "details.mobnav > summary"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Chris Son Portfolio",
+    "source": "https://github.com/chrissoncpa/chrissoncpa.github.io/commit/5c20a2b9944bfd32d22d3a5dcd75f3093445d3ae",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "54384ce597b1abdc0d686b8914b36c31ff29055b",
+        "url": "http://127.0.0.1:4930/"
+      },
+      {
+        "version": "5c20a2b9944bfd32d22d3a5dcd75f3093445d3ae",
+        "url": "http://127.0.0.1:4932/"
+      }
+    ],
+    "id": "csp-studies",
+    "title": "작업 사례를 선택할 때 모바일 탐색 창 닫기",
+    "goal": "Visitors choosing the case studies from the mobile navigation should arrive at that section with the menu closed.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "details.mobnav > summary"
+      },
+      {
+        "action": "click",
+        "selector": ".mobnav-panel a[href=\"#work\"]"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "project": "Hailey Device Repair",
+    "source": "https://github.com/Mangomangoman1/HDR-Industrial/commit/5830cad58806a2c81fa665ab3e049191a6b8fb86",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "0c40742b1823a8111619088cc052fae54ef7c257",
+        "url": "http://127.0.0.1:4920/"
+      },
+      {
+        "version": "5830cad58806a2c81fa665ab3e049191a6b8fb86",
+        "url": "http://127.0.0.1:4922/"
+      }
+    ],
+    "id": "hdr-keyboard",
+    "title": "모바일 탐색 창에서 키보드로 닫기",
+    "goal": "Escape should dismiss the mobile navigation and return keyboard focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuToggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "Hailey Device Repair",
+    "source": "https://github.com/Mangomangoman1/HDR-Industrial/commit/5830cad58806a2c81fa665ab3e049191a6b8fb86",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "0c40742b1823a8111619088cc052fae54ef7c257",
+        "url": "http://127.0.0.1:4920/"
+      },
+      {
+        "version": "5830cad58806a2c81fa665ab3e049191a6b8fb86",
+        "url": "http://127.0.0.1:4922/"
+      }
+    ],
+    "id": "hdr-cost",
+    "title": "수리 비용 안내로 이동하며 탐색 메뉴 접기",
+    "goal": "A visitor choosing repair costs from the mobile navigation should see pricing information with the menu collapsed.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuToggle"
+      },
+      {
+        "action": "click",
+        "selector": "#mainNav a[href=\"#pricing\"]"
+      }
+    ]
+  }
+]

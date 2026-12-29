@@ -22,6 +22,10 @@ from pydantic import BaseModel, ConfigDict, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 import ai_review
+import qa_api
+import visual_api
+import journey_api
+import qa_jobs
 import classify_screen
 import site_multilabel as multi
 import site_review
@@ -110,6 +114,7 @@ def init():
         CREATE INDEX IF NOT EXISTS feedback_screen ON feedback(screen,id DESC);
         CREATE INDEX IF NOT EXISTS pins_board ON pins(board);
         """)
+        con.executescript(visual_api.SCHEMA)
         # Upgrade old libraries lazily, without re-running OCR or touching media.
         con.execute("BEGIN IMMEDIATE")
         if "revision" not in {
@@ -144,6 +149,8 @@ async def lifespan(app):
     try:
         yield
     finally:
+        qa_jobs.shutdown()
+        journey_api.shutdown()
         comparison_jobs.shutdown()
         site_review.shutdown()
         ai_review.shutdown()
@@ -151,6 +158,8 @@ async def lifespan(app):
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None, lifespan=lifespan)
 app.include_router(ai_review.router)
+app.include_router(qa_api.routes(lambda: DATA))
+app.include_router(journey_api.routes(lambda: DATA))
 app.include_router(site_review.router)
 app.include_router(comparison_routes(lambda: DATA))
 app.add_middleware(
@@ -168,6 +177,10 @@ async def guard(req: Request, next_call):
                 {"detail": "로컬 앱에서만 변경할 수 있습니다."}, status_code=403
             )
         length = req.headers.get("content-length", "")
+        # A bodyless local QA history deletion may omit Content-Length.
+        if (req.method == "DELETE" and req.url.path.startswith(("/api/qa/", "/api/journeys/"))
+                and "content-length" not in req.headers and "transfer-encoding" not in req.headers):
+            length = "0"
         if not length.isdigit() or int(length) > MAX + 8192:
             return JSONResponse(
                 {"detail": "20MB 이하의 이미지를 선택하세요."}, status_code=413
@@ -561,6 +574,33 @@ class Revision(Body):
 
 class Classification(Revision):
     consensus: bool = False
+    calibrated: bool = False
+    evidence: bool = False
+    fused: bool = False
+    banner: bool = False
+    search: bool = False
+    surface: bool = False
+    pixel: bool = False
+    detector: bool = False
+    spatial: bool = False
+    refined: bool = False
+    semantic: bool = False
+    utility: bool = False
+    focus: bool = False
+    origin: bool = False
+    layers: bool = False
+    purpose: bool = False
+    structure: bool = False
+    joint: bool = False
+    transition: bool = False
+    motion: bool = False
+    locality: bool = False
+    contest: bool = False
+    veto: bool = False
+    stable: bool = False
+    results: bool = False
+    before_id: str | None = None
+    refresh: bool = False
 
 
 class Edit(Revision):
@@ -634,14 +674,27 @@ def classify_primary(i: int, b: Classification):
         c.execute("BEGIN")
         revision = required(c, i, b.revision)["revision"]
         row = c.execute("SELECT image FROM media WHERE id=?", (i,)).fetchone()
+        previous=None
+        if b.before_id is not None:
+            if not (b.transition or b.motion or b.locality or b.contest or b.veto or b.stable or b.results) or b.before_id==str(i):
+                raise HTTPException(422,"다른 화면을 비교 대상으로 선택하세요.")
+            previous=c.execute("SELECT image FROM media WHERE id=?", (b.before_id,)).fetchone()
+            if not previous:
+                raise HTTPException(404,"비교할 이전 화면을 찾을 수 없습니다.")
     if not row:
         raise HTTPException(404, "원본 화면을 찾을 수 없습니다.")
+    if sum((b.calibrated, b.consensus, b.evidence, b.fused, b.banner, b.search, b.surface, b.pixel, b.detector, b.spatial, b.refined, b.semantic, b.utility, b.focus, b.origin, b.layers, b.purpose, b.structure, b.joint, b.transition, b.motion, b.locality, b.contest, b.veto, b.stable, b.results)) > 1:
+        raise HTTPException(422, "한 가지 재검토 기준만 선택하세요.")
+    if b.refresh and not (b.semantic or b.utility or b.focus or b.origin or b.layers or b.purpose or b.structure or b.joint or b.transition or b.motion or b.locality or b.contest or b.veto or b.stable or b.results):
+        raise HTTPException(422, "UI 의미·추가 확인, 오류 예측·비용 고려, 창 내부·변경 근거에서만 다시 분석할 수 있습니다.")
     if not classify_screen.ready():
         raise HTTPException(503, "4B와 8B 모델을 설치한 뒤 다시 시도하세요.")
     try:
         if b.consensus and not classify_screen.signals_ready():
             raise HTTPException(503, "화면 분류기와 SigLIP 학습 파일을 확인하세요.")
-        result = classify_screen.from_library(DATA, row[0], enhanced=b.consensus)
+        result = classify_screen.from_library(
+            DATA, row[0], **({"previous":previous[0]} if previous else {}), enhanced=b.consensus, calibrated=b.calibrated, evidence=b.evidence, fused=b.fused, banner=b.banner, search=b.search, surface=b.surface, pixel=b.pixel, detector=b.detector, spatial=b.spatial, refined=b.refined, semantic=b.semantic, utility=b.utility, focus=b.focus, origin=b.origin, layers=b.layers, purpose=b.purpose, structure=b.structure, joint=b.joint, transition=b.transition, motion=b.motion, locality=b.locality, contest=b.contest, veto=b.veto, stable=b.stable, results=b.results, refresh=b.refresh
+        )
     except (ValueError, RuntimeError, OSError):
         raise HTTPException(
             409,
@@ -761,4 +814,5 @@ def delete_board(i: int, b: Revision | None = None):
     return {"id": i}
 
 
+app.include_router(visual_api.routes(db, decode))
 app.mount("/", StaticFiles(directory=ROOT / "web", html=True), name="web")

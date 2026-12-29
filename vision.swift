@@ -26,6 +26,7 @@ struct Output: Encodable {
 
 let image = FileHandle.standardInput.readDataToEndOfFile()
 let handler = VNImageRequestHandler(data: image, options: [:])
+let edgesOnly = CommandLine.arguments.contains("--edges")
 let printRequest = VNGenerateImageFeaturePrintRequest()
 if #available(macOS 14.0, *) {
     printRequest.revision = VNGenerateImageFeaturePrintRequestRevision2
@@ -33,7 +34,7 @@ if #available(macOS 14.0, *) {
 printRequest.imageCropAndScaleOption = .scaleFill
 
 var vector = [Float]()
-if (try? handler.perform([printRequest])) != nil,
+if !edgesOnly, (try? handler.perform([printRequest])) != nil,
    let result = printRequest.results?.first, result.elementType == .float {
     let values = result.data.withUnsafeBytes { Array($0.bindMemory(to: Float.self)) }
     if values.count == result.elementCount && values.allSatisfy({ $0.isFinite }) {
@@ -45,7 +46,7 @@ var regions = [Region]()
 var recognized = false
 let ocr = VNRecognizeTextRequest()
 ocr.recognitionLevel = .accurate
-ocr.usesLanguageCorrection = true
+ocr.usesLanguageCorrection = !edgesOnly
 ocr.minimumTextHeight = 0.003
 if #available(macOS 13.0, *) {
     ocr.revision = VNRecognizeTextRequestRevision3

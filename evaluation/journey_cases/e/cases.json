@@ -1,0 +1,71 @@
+[
+  {
+    "project": "QR Snapper",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/PaulKinlan/qrcode/commit/f418e127452732d823a23c398eea94708c264e3e",
+    "versions": [
+      {
+        "version": "1a2e2f03dc4ffa29cf6584a0b27578e89ade4199",
+        "url": "http://127.0.0.1:4765/"
+      },
+      {
+        "version": "f418e127452732d823a23c398eea94708c264e3e",
+        "url": "http://127.0.0.1:4766/"
+      }
+    ],
+    "id": "qr-keyboard",
+    "title": "정보 창에서 탭 이동 후 Escape로 닫기",
+    "goal": "Open About QR Snapper, press Tab twice, then press Escape. The About dialog should close.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.about"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "QR Snapper",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/PaulKinlan/qrcode/commit/f418e127452732d823a23c398eea94708c264e3e",
+    "versions": [
+      {
+        "version": "1a2e2f03dc4ffa29cf6584a0b27578e89ade4199",
+        "url": "http://127.0.0.1:4765/"
+      },
+      {
+        "version": "f418e127452732d823a23c398eea94708c264e3e",
+        "url": "http://127.0.0.1:4766/"
+      }
+    ],
+    "id": "qr-close",
+    "title": "정보 창의 닫기 버튼과 포커스 복귀",
+    "goal": "Open About QR Snapper and click Close. Focus should return to the About QR Snapper button.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.about"
+      },
+      {
+        "action": "click",
+        "selector": "button.QRCodeAboutDialog-close"
+      }
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "dato-bypass",
+    "project": "2DATO",
+    "title": "첫 키보드 포커스에서 바로 본문으로 이동하는 링크 제공",
+    "goal": "Starting at the top of the page, the first Tab should reveal a shortcut past the navigation to the main content.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/2DATO/landing-page-2-dato/commit/d162cda13a8f8cc5dcba5bc97faef1b488e67d70",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4996/",
+        "version": "2ba904f4019f769a17461a4a7206924597b81f16"
+      },
+      {
+        "url": "http://127.0.0.1:4998/",
+        "version": "d162cda13a8f8cc5dcba5bc97faef1b488e67d70"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "dato-team",
+    "project": "2DATO",
+    "title": "역방향 키보드 탐색으로 하단 팀 링크에 도달",
+    "goal": "Tabbing backwards from the end of the page should reach the team link in the footer.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/2DATO/landing-page-2-dato/commit/d162cda13a8f8cc5dcba5bc97faef1b488e67d70",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4996/",
+        "version": "2ba904f4019f769a17461a4a7206924597b81f16"
+      },
+      {
+        "url": "http://127.0.0.1:4998/",
+        "version": "d162cda13a8f8cc5dcba5bc97faef1b488e67d70"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  }
+]

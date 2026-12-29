@@ -1,0 +1,90 @@
+[
+  {
+    "project": "UXID Lab",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/User-Experience-and-Interaction-Design/uxid.ca/commit/46dc139bfebdc7bb0f1a488c3dade462b37aac19",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4771/",
+        "version": "17aa254253e1bfedfed382f6d3f635ee8485aa6a"
+      },
+      {
+        "url": "http://127.0.0.1:4772/",
+        "version": "46dc139bfebdc7bb0f1a488c3dade462b37aac19"
+      }
+    ],
+    "id": "uxid-teaching",
+    "title": "강의 섹션으로 이동하면 탐색 메뉴가 닫히는지 확인",
+    "goal": "The mobile navigation should collapse when visiting the section about courses taught by the lab.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-btn"
+      },
+      {
+        "action": "click",
+        "selector": "#mobileMenu a[href=\"#teaching\"]"
+      }
+    ]
+  },
+  {
+    "project": "UXID Lab",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/User-Experience-and-Interaction-Design/uxid.ca/commit/46dc139bfebdc7bb0f1a488c3dade462b37aac19",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4771/",
+        "version": "17aa254253e1bfedfed382f6d3f635ee8485aa6a"
+      },
+      {
+        "url": "http://127.0.0.1:4772/",
+        "version": "46dc139bfebdc7bb0f1a488c3dade462b37aac19"
+      }
+    ],
+    "id": "uxid-key",
+    "title": "모바일 탐색 메뉴 키보드 닫기",
+    "goal": "The mobile navigation drawer should close on Escape.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-btn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "UXID Lab",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/User-Experience-and-Interaction-Design/uxid.ca/commit/46dc139bfebdc7bb0f1a488c3dade462b37aac19",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4771/",
+        "version": "17aa254253e1bfedfed382f6d3f635ee8485aa6a"
+      },
+      {
+        "url": "http://127.0.0.1:4772/",
+        "version": "46dc139bfebdc7bb0f1a488c3dade462b37aac19"
+      }
+    ],
+    "id": "uxid-toggle",
+    "title": "모바일 탐색 버튼으로 다시 접기",
+    "goal": "The mobile navigation drawer should be dismissible using its own toggle.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-btn"
+      },
+      {
+        "action": "click",
+        "selector": "button.menu-btn"
+      }
+    ]
+  }
+]

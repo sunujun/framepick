@@ -1,0 +1,224 @@
+[
+  {
+    "group": "ap",
+    "id": "sync-panel",
+    "version": "9a9d778089d3c4757bc60cba39a85530ec2f6751",
+    "trace": [
+      "[\"button\",\"⚙️ Cài đặt Sync\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 미복귀"
+  },
+  {
+    "group": "ap",
+    "id": "sync-panel",
+    "version": "427b9e693d630cde82f8376c2feeed9235692c66",
+    "trace": [
+      "[\"button\",\"⚙️ Cài đặt Sync\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 복귀"
+  },
+  {
+    "group": "ap",
+    "id": "staging-picker",
+    "version": "5e3d4c530743fa7188e4001f52701592ea4b6da9",
+    "trace": [
+      "[\"button\",\"⚙️ Settings\",1]",
+      "[\"button\",\"Browse\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "staging-picker",
+    "version": "0c67955bbeaa020183e96e8c998bcc599f10a44d",
+    "trace": [
+      "[\"button\",\"⚙️ Settings\",1]",
+      "[\"button\",\"Browse\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "ap",
+    "id": "eric-contact",
+    "version": "19592ac34a920663ac97be64836a4622aeb14796",
+    "trace": [
+      "[\"button\",\"Email Eric Zunkley\",1]"
+    ],
+    "defect": true,
+    "evidence": "패널 내부의 목표 요소에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "eric-contact",
+    "version": "c60ae14573193eba0e12d3cd4a109d3977a7d3d9",
+    "trace": [
+      "[\"button\",\"Email Eric Zunkley\",1]"
+    ],
+    "defect": false,
+    "evidence": "패널 내부의 목표 요소로 포커스 이동"
+  },
+  {
+    "group": "ap",
+    "id": "clarity-intro",
+    "version": "2795c8836455a1066fa6755f719d105c5f243741",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "패널 내부의 목표 요소에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "clarity-intro",
+    "version": "4ef077ee2b540d71dd2d97977f923b948ab06b70",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "패널 내부의 목표 요소로 포커스 이동"
+  },
+  {
+    "group": "ap",
+    "id": "diccio-actions",
+    "version": "44e79db6a65453f695adb879d9ecbaa7da38b19f",
+    "trace": [
+      "[\"button\",\"Menú de acciones\",1]"
+    ],
+    "defect": true,
+    "evidence": "패널 내부의 목표 요소에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "diccio-actions",
+    "version": "0f0c338e2f7b28ccf39949b5a721bf5cbfba76a5",
+    "trace": [
+      "[\"button\",\"Abrir menú de acciones\",1]"
+    ],
+    "defect": false,
+    "evidence": "패널 내부의 목표 요소로 포커스 이동"
+  },
+  {
+    "group": "ap",
+    "id": "renoverse-sheet",
+    "version": "0539c4884f61a67989dee8dce9b9c34b1fd1b8f4",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "패널 내부의 목표 요소에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "renoverse-sheet",
+    "version": "253878d11f405653eafff9a1386d6a5612cf4324",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "패널 내부의 목표 요소로 포커스 이동"
+  },
+  {
+    "group": "ap",
+    "id": "neumact-drawer",
+    "version": "80a5f0aa57beb26fe136410aaa0a2eee9a4baf47",
+    "trace": [
+      "[\"button\",\"Open navigation\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 미복귀"
+  },
+  {
+    "group": "ap",
+    "id": "neumact-drawer",
+    "version": "9badff3346537f169051f1d3a24a5ce757ab8f02",
+    "trace": [
+      "[\"button\",\"Open navigation\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 복귀"
+  },
+  {
+    "group": "ap",
+    "id": "nisa-panel",
+    "version": "23704ffd34532bd799fc7fb1f0a4561434c28f4d",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "nisa-panel",
+    "version": "40bbca6d8be00c4eaf95bd355a0356ecbe8468cb",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "ap",
+    "id": "garibay-work",
+    "version": "0544163fe435e7d54bec8991fd0e11b99c9bffea",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "garibay-work",
+    "version": "e040ef8dac7d5dd2e72dc517659ae51b8e117bd7",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 복귀"
+  },
+  {
+    "group": "ap",
+    "id": "kenneth-dropdown",
+    "version": "55f86807f2ee52df71e131d75d816fe8e93c41fc",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "ap",
+    "id": "kenneth-dropdown",
+    "version": "e718b0e829952f39365e90c29e430877b02ebc65",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  }
+]

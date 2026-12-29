@@ -8,12 +8,13 @@
   },
   "dependencies": {
     "ipaddr.js": "2.5.0",
+    "jpeg-js": "0.4.4",
     "lighthouse": "12.8.2",
     "playwright": "1.66.0",
     "puppeteer-core": "24.43.1"
   },
   "scripts": {
     "browser": "playwright install chromium",
-    "test": "node --test tests/site-*.mjs tests/test_proposal.cjs tests/test_ai_proposal.cjs"
+    "test": "node --test tests/site-*.mjs tests/visual-*.mjs tests/functional-checks.mjs tests/review-*.mjs tests/field-groups.mjs tests/test_proposal.cjs tests/test_ai_proposal.cjs"
   }
 }

@@ -1,0 +1,256 @@
+[
+  {
+    "group": "ae",
+    "id": "cabrera-content",
+    "version": "033bf18cac6ce835615af042eee958408bc8ec8c",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "본문 바로가기에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "cabrera-content",
+    "version": "10a8e5e966b87a3575a3e851826c74d00b022fa5",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "본문 바로가기에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "odo-mobile",
+    "version": "a537abc2b663b0d4a48ecec089d834c5b13c82dd",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "모바일 메뉴 열기에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "odo-mobile",
+    "version": "acf0733a00f632ae82cd757ae1cc9def32322af3",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "모바일 메뉴 열기에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "pd-design",
+    "version": "37bf9b27f5018c3b4b32af61fbc3bd71d6773ff2",
+    "trace": [
+      "[\"button\",\"Select design theme\",1]",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Elegant Frame 옵션에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "pd-design",
+    "version": "9fa57eb60e2625197bd66cbe8038c82f99b37b8a",
+    "trace": [
+      "[\"button\",\"Select design theme\",1]",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Elegant Frame 옵션에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "remodel-skip",
+    "version": "24a25724564f4a25fad559423e150986cd47e27a",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "본문 바로가기에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "remodel-skip",
+    "version": "75b046eb25ef8a9887dac6aafe04ed2513ad3d09",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "본문 바로가기에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "rowlins-toggle",
+    "version": "6244433c94b62bc9f02c8d0bed808af54394f371",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "모바일 메뉴 버튼에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "rowlins-toggle",
+    "version": "fbd09df0c81232e31a8bc49cb45cfaa618a4bc5d",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "모바일 메뉴 버튼에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "lee-entry",
+    "version": "bda49357fd20daf2d43e772a789798eef106a755",
+    "trace": [
+      "[\"button\",\"导航菜单\",1]"
+    ],
+    "defect": true,
+    "evidence": "메뉴 첫 항목 首页에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "lee-entry",
+    "version": "eef289a35a1ca1c7a71454c2f5a15e6db0ef8ca2",
+    "trace": [
+      "[\"button\",\"导航菜单\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴 첫 항목 首页에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "saung-book",
+    "version": "df8db5167f504f40279bc2bd06a7a34954c211e6",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "Sunan ad-Dārimī 도서 카드에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "saung-book",
+    "version": "9cc9bcafeca0468c8befc5f28439261f4db8ab3c",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "Sunan ad-Dārimī 도서 카드에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "ride-flip",
+    "version": "a5fe5ffa560321d54f61bcc30cc2752dd74bde78",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "명함 앞면에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "ride-flip",
+    "version": "dc3b6aeed8b0a3e657b404a01828b40a3fdecddf",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "명함 앞면에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "releases-card",
+    "version": "50ed71cd52542708b8d4dfe3ae20ee38fed07781",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "Is It Even Easier? 음반 카드에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "releases-card",
+    "version": "e558d24a8cf619aebae4bbf5f70377f3b09e6d42",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "Is It Even Easier? 음반 카드에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "pj-period",
+    "version": "575c14f9441c12528c4cbe1ebef6e163389e083b",
+    "trace": [
+      "key:Tab",
+      "key:ArrowRight"
+    ],
+    "defect": true,
+    "evidence": "결제 주기 6-Month 탭에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "pj-period",
+    "version": "10cd18cab9a3646c5fd17371b7dbc29f99ef92c7",
+    "trace": [
+      "key:Tab",
+      "key:ArrowRight"
+    ],
+    "defect": false,
+    "evidence": "결제 주기 6-Month 탭에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "redline-articles",
+    "version": "46586b2084e3ba63bd825af670df15ab982a6f35",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "두 번째 기사 제목에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "redline-articles",
+    "version": "46a140d8fccdc43a1df434788a0cf14ae26d275d",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "두 번째 기사 제목에 포커스가 도달함"
+  },
+  {
+    "group": "ae",
+    "id": "boyd-contact",
+    "version": "70f73a09e2ea62d8228d426691be97a10d50c010",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:End"
+    ],
+    "defect": true,
+    "evidence": "Contact 탭에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ae",
+    "id": "boyd-contact",
+    "version": "99b89e03e76befd4c409f652262ca966ea039db5",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:End"
+    ],
+    "defect": false,
+    "evidence": "Contact 탭에 포커스가 도달함"
+  }
+]

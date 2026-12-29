@@ -1,0 +1,79 @@
+[
+  {
+    "project": "Montucky Moonshine",
+    "source": "https://github.com/ksksrbiz-arch/montucky-moonshine-proposal/commit/c975cb8ff5c9a93a50e22af7f13d658d683ffe84",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4934/faq.html",
+        "version": "e4018c9a6f29d7473159b84482ba4f61a1b43b0c"
+      },
+      {
+        "url": "http://127.0.0.1:4936/faq.html",
+        "version": "c975cb8ff5c9a93a50e22af7f13d658d683ffe84"
+      }
+    ],
+    "id": "montucky-skip",
+    "title": "닫힌 모바일 메뉴의 숨겨진 링크 건너뛰기",
+    "goal": "On the mobile FAQ, keyboard navigation beyond the menu opener should reach the first question without entering the collapsed panel.",
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "project": "Montucky Moonshine",
+    "source": "https://github.com/ksksrbiz-arch/montucky-moonshine-proposal/commit/c975cb8ff5c9a93a50e22af7f13d658d683ffe84",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4934/faq.html",
+        "version": "e4018c9a6f29d7473159b84482ba4f61a1b43b0c"
+      },
+      {
+        "url": "http://127.0.0.1:4936/faq.html",
+        "version": "c975cb8ff5c9a93a50e22af7f13d658d683ffe84"
+      }
+    ],
+    "id": "montucky-header",
+    "title": "모바일 헤더의 메뉴 버튼에 키보드 포커스 이동",
+    "goal": "The mobile FAQ header’s navigation toggle should be reachable by tabbing forward from the start of the page.",
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  }
+]

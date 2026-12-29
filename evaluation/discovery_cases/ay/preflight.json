@@ -1,0 +1,302 @@
+[
+  {
+    "group": "ay",
+    "id": "kasalo-short-name",
+    "version": "483f952353c96b48199871d4c9f5050a9c51f743",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Li에 이름 길이 오류가 표시됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "kasalo-short-name",
+    "version": "1b463d719f2fdabf1305a26c62a20a7b09ab413d",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Li 입력 후 이름 오류가 없습니다."
+  },
+  {
+    "group": "ay",
+    "id": "manay-inline-email",
+    "version": "c1ffa13f24c1d3f9d555423e34bde4373963a99e",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "[\"ref-fill\",\"#email\",1]",
+      "[\"ref-click\",\"#waitlistForm button[type=submit]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "이메일 칸 옆에 오류 문구가 없습니다."
+  },
+  {
+    "group": "ay",
+    "id": "manay-inline-email",
+    "version": "dc1dc7ab90e32dd8f2f50c393fc6567a9dd54afb",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "[\"ref-fill\",\"#email\",1]",
+      "[\"ref-click\",\"#waitlistForm button[type=submit]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "이메일 칸 옆에 올바른 주소를 요청하는 문구가 표시됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "rpm-quote-contact",
+    "version": "3589727c44baf8a3e7194722cd8ee942f7ebf7f3",
+    "trace": [
+      "[\"ref-fill\",\"#full-name\",1]",
+      "[\"ref-fill\",\"#email\",1]",
+      "[\"ref-select\",\"#product\",1]",
+      "[\"ref-fill\",\"#quantity\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "회사명과 국가가 숨겨져 있고 입력 순서에서 누락됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "rpm-quote-contact",
+    "version": "b535fa9e8ce22e4ccf6951a07a6879de000c35b6",
+    "trace": [
+      "[\"ref-fill\",\"#full-name\",1]",
+      "[\"ref-fill\",\"#email\",1]",
+      "[\"ref-select\",\"#product\",1]",
+      "[\"ref-fill\",\"#quantity\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "회사명에 포커스가 있으며 두 항목 모두 필수로 표시됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "firnas-optional-org",
+    "version": "3aba132bf19d5a3d7a380888a7a2f9dfe5dd60f7",
+    "trace": [
+      "[\"ref-fill\",\"#contact-name\",1]",
+      "[\"ref-fill\",\"#contact-org\",1]",
+      "[\"ref-fill\",\"#contact-org\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "빈 소속을 필수 항목 누락으로 처리합니다."
+  },
+  {
+    "group": "ay",
+    "id": "firnas-optional-org",
+    "version": "710f30320d9582330b53552a6173da4fcded2d90",
+    "trace": [
+      "[\"ref-fill\",\"#contact-name\",1]",
+      "[\"ref-fill\",\"#contact-org\",1]",
+      "[\"ref-fill\",\"#contact-org\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "소속이 비어 있어도 해당 항목은 유효합니다."
+  },
+  {
+    "group": "ay",
+    "id": "josmian-consent",
+    "version": "b62480bacc826975875565b2ab546d6563dada79",
+    "trace": [
+      "[\"ref-fill\",\".contact-form-home input[placeholder=\\\"Name\\\"]\",1]",
+      "[\"ref-fill\",\".contact-form-home input[placeholder=\\\"Email Address\\\"]\",1]",
+      "[\"ref-fill\",\".contact-form-home input[placeholder=\\\"Subject\\\"]\",1]",
+      "[\"ref-fill\",\".contact-form-home textarea\",1]",
+      "[\"ref-click\",\".contact-form-home input[type=checkbox]\",1]",
+      "[\"ref-click\",\".contact-form-home input[type=checkbox]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "동의가 없어도 양식이 유효합니다."
+  },
+  {
+    "group": "ay",
+    "id": "josmian-consent",
+    "version": "121ef7f8b6ba65c30ac36abe63005dfe9b2ca314",
+    "trace": [
+      "[\"ref-fill\",\".contact-form-home input[placeholder=\\\"Name\\\"]\",1]",
+      "[\"ref-fill\",\".contact-form-home input[placeholder=\\\"Email Address\\\"]\",1]",
+      "[\"ref-fill\",\".contact-form-home input[placeholder=\\\"Subject\\\"]\",1]",
+      "[\"ref-fill\",\".contact-form-home textarea\",1]",
+      "[\"ref-click\",\".contact-form-home input[type=checkbox]\",1]",
+      "[\"ref-click\",\".contact-form-home input[type=checkbox]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "동의를 취소하자 체크박스와 양식 모두 유효하지 않습니다."
+  },
+  {
+    "group": "ay",
+    "id": "muntin-service-choice",
+    "version": "12701225dfc6924260ee02298e7717132ad6abd4",
+    "trace": [
+      "[\"ref-fill\",\"#f-name\",1]",
+      "[\"ref-fill\",\"#f-email\",1]",
+      "[\"ref-fill\",\"#f-goals\",1]",
+      "[\"ref-click\",\"#formSubmit\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "선택하지 않은 서비스 항목 옆에 오류 안내가 없습니다."
+  },
+  {
+    "group": "ay",
+    "id": "muntin-service-choice",
+    "version": "8da9ff62c9b24007535e64da3f5ce073b610e051",
+    "trace": [
+      "[\"ref-fill\",\"#f-name\",1]",
+      "[\"ref-fill\",\"#f-email\",1]",
+      "[\"ref-fill\",\"#f-goals\",1]",
+      "[\"ref-click\",\"#formSubmit\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "서비스 선택지 옆에 하나 이상 선택하라는 안내가 표시됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "levent-email-domain",
+    "version": "e3ccb9f50d48b6a4f7059727665607f125f5ce7e",
+    "trace": [
+      "[\"ref-fill\",\"#f-name\",1]",
+      "[\"ref-fill\",\"#f-email\",1]",
+      "[\"ref-fill\",\"#f-message\",1]",
+      "[\"ref-click\",\"#contactForm button[type=submit]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "도메인 확장자가 없는 주소에 대한 이메일 오류 문구가 없습니다."
+  },
+  {
+    "group": "ay",
+    "id": "levent-email-domain",
+    "version": "a2263498d24d3bc5572f41a51748dec96cf34268",
+    "trace": [
+      "[\"ref-fill\",\"#f-name\",1]",
+      "[\"ref-fill\",\"#f-email\",1]",
+      "[\"ref-fill\",\"#f-message\",1]",
+      "[\"ref-click\",\"#contactForm button[type=submit]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "이메일 오류 문구와 함께 포커스가 이메일 칸으로 이동합니다."
+  },
+  {
+    "group": "ay",
+    "id": "classic-negative-price",
+    "version": "65d3388382211c08c0ac5afd51fc9598a9ff9121",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "[\"ref-fill\",\"#price\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "음수 가격을 유효한 값으로 처리합니다."
+  },
+  {
+    "group": "ay",
+    "id": "classic-negative-price",
+    "version": "0a4f83e2167b84691746adce54e6cdac9e88cd24",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "[\"ref-fill\",\"#price\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "음수 가격을 허용 범위 밖으로 처리합니다."
+  },
+  {
+    "group": "ay",
+    "id": "shike-dark-mode",
+    "version": "2b5ae3d9c62aa0cc47f29c8de0f01aa05752a541",
+    "trace": [
+      "[\"button\",\"🌓\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "테마와 저장된 설정이 바뀌지 않습니다."
+  },
+  {
+    "group": "ay",
+    "id": "shike-dark-mode",
+    "version": "e16febfe8fe70100a6c8d3814e3d24ac7538897d",
+    "trace": [
+      "[\"button\",\"切换深色模式\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "어두운 테마가 적용되고 로컬에 저장됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "todo-space-only",
+    "version": "7044a1a589e5f65455e7ff02b9685b31c756147c",
+    "trace": [
+      "[\"ref-fill\",\"input\",1]",
+      "[\"ref-click\",\".plus\",1]",
+      "[\"ref-fill\",\"input\",1]",
+      "[\"ref-click\",\".plus\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "빈 할 일까지 등록되어 개수가 2가 됩니다."
+  },
+  {
+    "group": "ay",
+    "id": "todo-space-only",
+    "version": "1d1a2ba533bc3ace547f03bbb52a1c15fb3437b4",
+    "trace": [
+      "[\"ref-fill\",\"input\",1]",
+      "[\"ref-click\",\".plus\",1]",
+      "[\"ref-fill\",\"input\",1]",
+      "[\"ref-click\",\".plus\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Plan만 남고 할 일 개수가 1입니다."
+  },
+  {
+    "group": "ay",
+    "id": "rojas-blank-message",
+    "version": "19eeaa23b3cb5c464a42ffb0e67560c494221f1c",
+    "trace": [
+      "[\"ref-fill\",\"#cf-name\",1]",
+      "[\"ref-fill\",\"#cf-email\",1]",
+      "[\"ref-fill\",\"#cf-message\",1]",
+      "[\"ref-click\",\"#contactForm button[type=submit]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "내용이 공백뿐인 문의가 한 건 저장되었습니다."
+  },
+  {
+    "group": "ay",
+    "id": "rojas-blank-message",
+    "version": "79533274b6495ade69ffdcc3fd74d69693966bd1",
+    "trace": [
+      "[\"ref-fill\",\"#cf-name\",1]",
+      "[\"ref-fill\",\"#cf-email\",1]",
+      "[\"ref-fill\",\"#cf-message\",1]",
+      "[\"ref-click\",\"#contactForm button[type=submit]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "공백 메시지가 저장되지 않습니다."
+  }
+]

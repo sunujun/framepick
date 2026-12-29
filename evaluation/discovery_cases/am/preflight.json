@@ -1,0 +1,270 @@
+[
+  {
+    "group": "am",
+    "id": "bulk-panel",
+    "version": "2061dcd75403d8e754b750584ff62e66bc88e5eb",
+    "trace": [
+      "[\"button\",\"Bulk Generate\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "bulk-panel",
+    "version": "0946d78dcf38ccd3211868bbd95d00d46b8b70d9",
+    "trace": [
+      "[\"button\",\"Bulk Generate\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "am",
+    "id": "compliance-kit",
+    "version": "70bcd8dac0c85351b8680ecbefb17ab75eff5045",
+    "trace": [
+      "[\"button\",\"Add to Kit\",1]"
+    ],
+    "defect": true,
+    "evidence": "옵션 선택창이 보이지 않음"
+  },
+  {
+    "group": "am",
+    "id": "compliance-kit",
+    "version": "106fe505f74b2aa036fb714fef32aeacd389c48f",
+    "trace": [
+      "[\"button\",\"Add to Kit\",1]"
+    ],
+    "defect": false,
+    "evidence": "옵션 선택창 표시"
+  },
+  {
+    "group": "am",
+    "id": "legisly-wait",
+    "version": "5d54995d75b98ae67012c4a6626120eefd299796",
+    "trace": [
+      "[\"link\",\"JOIN WAITLIST\",1]"
+    ],
+    "defect": true,
+    "evidence": "명단 창 또는 입력란이 보이지 않음"
+  },
+  {
+    "group": "am",
+    "id": "legisly-wait",
+    "version": "e38d22bbc28adea3d74d10bd4bc63f273a3dbfa5",
+    "trace": [
+      "[\"link\",\"JOIN WAITLIST\",1]"
+    ],
+    "defect": false,
+    "evidence": "대기자 명단 창과 이메일 입력란 표시"
+  },
+  {
+    "group": "am",
+    "id": "moses-terminal",
+    "version": "042f62924b701e9abd4dc67dd72f6d8a1c45eb87",
+    "trace": [
+      "[\"button\",\">_ FIELD TERMINAL\",1]",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "패널 안의 목표 버튼에 도달하지 않음"
+  },
+  {
+    "group": "am",
+    "id": "moses-terminal",
+    "version": "33d312423b32dc4316e4e0d54e576eadca1b1f42",
+    "trace": [
+      "[\"button\",\">_ FIELD TERMINAL\",1]",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "패널 안의 목표 버튼으로 이동"
+  },
+  {
+    "group": "am",
+    "id": "tanari-player",
+    "version": "60c876393d2ad55f61eab5f8c77cc8e3dff41f41",
+    "trace": [
+      "[\"button\",\"NYOMOZÓJÁTÉK A korona nyomában Térképes nyomozás a középkori magyar álla\",1]"
+    ],
+    "defect": true,
+    "evidence": "패널 안의 목표 버튼에 도달하지 않음"
+  },
+  {
+    "group": "am",
+    "id": "tanari-player",
+    "version": "939ecc6c86d1ade8a6fc6f0828c8945074829e58",
+    "trace": [
+      "[\"button\",\"NYOMOZÓJÁTÉK A korona nyomában Térképes nyomozás a középkori magyar álla\",1]"
+    ],
+    "defect": false,
+    "evidence": "패널 안의 목표 버튼으로 이동"
+  },
+  {
+    "group": "am",
+    "id": "hippity-credit",
+    "version": "58d7455057bc51c78bc516587068ee39b0467b6c",
+    "trace": [
+      "[\"button\",\"Website by SovereignFlame LLC\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "제작자 안내창 밖으로 포커스 이탈"
+  },
+  {
+    "group": "am",
+    "id": "hippity-credit",
+    "version": "4d0e5b827cb64def89caf81df7f6ab4ec77e2d30",
+    "trace": [
+      "[\"button\",\"Website by SovereignFlame LLC\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "제작자 안내창 안에서 포커스 유지"
+  },
+  {
+    "group": "am",
+    "id": "whiterock-menu",
+    "version": "a0905093a2d1ffe70fa8e31b9d68a5f997091b79",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "whiterock-menu",
+    "version": "f64b7333a975991e4c07591f3b6b3e099c36c833",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 복귀"
+  },
+  {
+    "group": "am",
+    "id": "toprak-drawer",
+    "version": "d757d0ccca12e748ebb63ca4d847810a3142a7f5",
+    "trace": [
+      "[\"button\",\"Menüyü Aç/Kapa\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "toprak-drawer",
+    "version": "06e8c6cf86f2dc7ceeba1198e3a3c3d8abc2e803",
+    "trace": [
+      "[\"button\",\"Menüyü Aç/Kapa\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "am",
+    "id": "javed-drawer",
+    "version": "25d87339a6dd5b9b90cabb8de87a50e09d53f511",
+    "trace": [
+      "[\"button\",\"Toggle Navigation\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "javed-drawer",
+    "version": "195e018a65bd1d6350a653addfbde78905247522",
+    "trace": [
+      "[\"button\",\"Toggle Navigation\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 복귀"
+  },
+  {
+    "group": "am",
+    "id": "miles-menu",
+    "version": "ab832ec3c1adaff8281ddda00ab10c2c13af063d",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "miles-menu",
+    "version": "01a1ff3c56cf6433478a71d47bc4f08000c6e07a",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "am",
+    "id": "volio-panel",
+    "version": "19dfb0564cd18e453c46e282b53950d29bd9e0c1",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "volio-panel",
+    "version": "987212de7b0db038a97156c5556e92e5bd2472fd",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 버튼으로 포커스 복귀"
+  },
+  {
+    "group": "am",
+    "id": "ecogrow-panel",
+    "version": "acf81cb99e0402a9f54bd3fdbdd6f14cd3630d36",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 닫히지 않음"
+  },
+  {
+    "group": "am",
+    "id": "ecogrow-panel",
+    "version": "c1a0214a2364bf94448c8aef55c75b67129a5e8e",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  }
+]

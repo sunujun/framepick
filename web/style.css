@@ -712,6 +712,28 @@ body:has(dialog[open]) {
   background: #f9942c26;
   outline: 1px solid #ed8218;
 }
+.learned-controls {
+  display: flex;
+  gap: 4px 8px;
+  flex-wrap: wrap;
+}
+.learned-box {
+  position: absolute;
+  pointer-events: none;
+  border: 2px solid #5640cb;
+  box-shadow: inset 0 0 0 1px #fff, 0 0 0 1px #fff;
+  background: #6848e10e;
+}
+#learned-region.ignored {
+  border: 2px dashed #734510;
+  background: #f4ad3a12;
+}
+.learned-box.pre { border-color: #242539; background: transparent; }
+.learned-box.field { border-color: #00776d; }
+.learned-box.result { border-color: #bd3652; }
+.learned-box.focus { border: 2px dashed #242539; }
+.learned-controls [aria-controls="learned-field"] { color: #00776d; }
+.learned-controls [aria-controls="learned-result"] { color: #bd3652; }
 .related {
   flex-wrap: wrap;
   font-size: 13px;
@@ -881,9 +903,66 @@ footer .danger {
   font-size: 13px;
   cursor: pointer;
 }
+#before-frame {
+  margin: 8px 0 14px 20px;
+}
+#before-frame .choice-button {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  padding-right: 31px;
+}
+#before-frame img:not([hidden]) {
+  display: block;
+  max-width: 100%;
+  max-height: 120px;
+  margin-top: 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+#before-frame small {
+  display: block;
+  margin-top: 6px;
+}
+#before-screen-options [role="option"] {
+  overflow-wrap: anywhere;
+}
 .consensus-check input {
   margin: 0;
   accent-color: var(--ink);
+}
+.review-evidence {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px 10px;
+  margin: 12px 0;
+  line-height: 1.5;
+  color: var(--sub);
+  font-size: 13px;
+}
+.review-evidence dt {
+  font-weight: 600;
+}
+.review-evidence dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.review-evidence strong {
+  color: var(--ink);
+}
+.disputed {
+  margin-top: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.disputed + .review-evidence {
+  margin-top: 4px;
+}
+.review-input {
+  color: var(--sub);
+  font-size: 12px;
+  margin: 5px 0;
 }
 form label {
   display: block;
@@ -1572,4 +1651,21 @@ dialog #toast {
 }
 .caption .ai-shortcut + .icon {
   margin-left: 0;
+}
+
+/* Reference-to-implementation review */
+.tools .visual-link {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  flex:none; white-space:nowrap; font-size:13px; padding:7px 11px;
+  color:#fff; background:var(--accent); border-radius:8px;
+}
+.tools .visual-link:hover {background:#4836b2}
+.tools .visual-link .ic{width:16px}
+@media(max-width:1150px){
+  .tools{flex-wrap:wrap}
+  .tools .visual-link{font-size:12px; padding:6px 8px;}
+}
+@media(max-width:525px){
+  .tools button .ic,.tools .visual-link .ic{display:none}
+  .tools button,.tools .visual-link{font-size:12px; padding:6px 5px;}
 }

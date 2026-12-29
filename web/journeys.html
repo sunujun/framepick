@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 연속 탐색 · Framepick</title>
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="kr.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="qa.css" />
+    <link rel="stylesheet" href="journeys.css" />
+    <script type="module" src="journeys.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/" aria-label="Framepick 홈"
+        ><img width="29" src="logo.svg" alt="" />Framepick</a
+      >
+      <a class="ghost" href="/"
+        ><span data-icon="LayoutGrid"></span>라이브러리</a
+      >
+      <a class="ghost" href="/qa.html"
+        ><span data-icon="Columns2"></span>UI 자동 QA</a
+      >
+    </header>
+    <main>
+      <div class="bar title">
+        <h1>AI 연속 탐색</h1>
+        <span id="state" role="status"></span>
+        <div class="actions">
+          <button id="new-run" class="primary" disabled>
+            <span data-icon="Plus"></span>새 탐색
+          </button>
+        </div>
+      </div>
+      <div id="history" class="bar" hidden>
+        <select id="run" aria-label="탐색 기록"></select>
+        <span id="scope"></span>
+        <div class="actions">
+          <a id="active" class="sub" hidden
+            >진행 중인 탐색<span data-icon="ArrowRight"></span
+          ></a>
+          <a id="mlflow" class="ghost" target="_blank" rel="noreferrer" hidden
+            >MLflow<span data-icon="ArrowUpRight"></span
+          ></a>
+          <button
+            id="reload"
+            class="icon"
+            title="기록 새로고침"
+            aria-label="기록 새로고침"
+          >
+            <span data-icon="RefreshCw"></span>
+          </button>
+          <button
+            id="remove"
+            class="icon"
+            aria-label="이 기록 삭제"
+            title="이 기록 삭제"
+            hidden
+          >
+            <span data-icon="Trash2"></span>
+          </button>
+        </div>
+      </div>
+      <div id="warning" role="alert" hidden>
+        <span></span>
+        <button id="retry" class="sub" hidden>다시 시도</button>
+      </div>
+
+      <div id="availability" hidden></div>
+      <div id="notice" role="status">탐색 기록을 확인하고 있습니다.</div>
+      <section id="progress-panel" hidden aria-labelledby="progress-heading">
+        <div class="bar">
+          <h2 id="progress-heading"></h2>
+          <span id="counter"></span>
+        </div>
+        <progress id="progress-bar" aria-label="탐색 진행률"></progress>
+        <p>브라우저를 닫아도 로컬 서버에서 탐색이 계속됩니다.</p>
+      </section>
+      <div id="report" hidden>
+        <section id="scores" aria-label="검증 결과 비교" hidden></section>
+        <section aria-labelledby="cases-heading" class="cases">
+          <div class="bar">
+            <h2 id="cases-heading">탐색 기록 <span id="count"></span></h2>
+            <div id="filters" role="group" aria-label="탐색 기록 필터"></div>
+          </div>
+          <div id="review">
+            <div id="case-list" aria-label="탐색 기록" role="group"></div>
+            <article id="inspection" aria-labelledby="case-title"></article>
+          </div>
+        </section>
+      </div>
+    </main>
+    <dialog id="setup" aria-labelledby="form-title">
+      <form id="form">
+        <div class="bar">
+          <h2 id="form-title">새 탐색</h2>
+          <button type="button" class="icon close" aria-label="닫기">
+            <span data-icon="X"></span>
+          </button>
+        </div>
+        <fieldset>
+          <legend>탐색 방식</legend>
+          <div class="devices strategies">
+            <label><input name="strategy" type="radio" id="functional" />기능 검사</label>
+            <label><input name="strategy" type="radio" id="discover" checked />경로 자동 발견</label>
+            <label><input name="strategy" type="radio" id="planned" />순서 지정</label>
+          </div>
+        </fieldset>
+        <label id="plan-option" class="auto-action" hidden>
+          <input type="checkbox" checked id="check-plan" aria-describedby="strategy-help">
+          계획을 독립 검증하고 실패 원인에 따라 복구
+        </label>
+        <label id="review-option" class="auto-action">
+          <input type="checkbox" checked id="verify-goal" aria-describedby="strategy-help">
+          탐색 결과를 검사 목적과 따로 대조
+        </label>
+        <label id="recovery-option" class="auto-action">
+          <input type="checkbox" checked id="recovery" aria-describedby="strategy-help">
+          경로 재탐색과 화면 대조
+        </label>
+        <label id="separate-option" class="auto-action">
+          <input type="checkbox" checked id="separate" aria-describedby="strategy-help">
+          동작·의미 분리
+        </label>
+        <label id="resilient-option" class="auto-action">
+          <input type="checkbox" checked id="resilient" aria-describedby="strategy-help">
+          키보드 탐색 강화 및 미판정 자동 복구
+        </label>
+        <label id="memory-option" class="auto-action">
+          <input type="checkbox" checked id="memory" aria-describedby="strategy-help">
+          첫 화면과 조작 이력으로 복구 경로 선택
+        </label>
+        <label id="scoped-option" class="auto-action">
+          <input type="checkbox" checked id="scoped" aria-describedby="strategy-help">
+          소속 영역과 계층으로 탐색·회귀 테스트 대상 확인
+        </label>
+        <label id="compiled-option" class="auto-action">
+          <input type="checkbox" checked id="compiled" aria-describedby="strategy-help">
+          검사 목적에서 조작 순서와 검증 조건 추출
+        </label>
+        <p id="strategy-help">기대 결과만 적으면 AI가 경로를 찾습니다. 실제 조작이 목적에 맞는지 별도로 확인한 뒤 결함을 발견하면 Playwright 테스트를 생성합니다.</p>
+        <label>
+          <b>개발 서버 주소</b>
+          <input
+            id="url"
+            type="url"
+            required
+            maxlength="1024"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="http://localhost:3000/"
+          />
+        </label>
+        <fieldset>
+          <legend>화면 크기</legend>
+          <div class="devices">
+            <label
+              ><input name="viewport" value="mobile" type="radio" checked />
+              <span data-icon="Smartphone"></span>모바일
+              <small>390 × 844</small></label
+            >
+            <label
+              ><input name="viewport" value="desktop" type="radio" />
+              <span data-icon="Monitor"></span>데스크톱
+              <small>1280 × 800</small></label
+            >
+          </div>
+        </fieldset>
+        <label>
+          <b id="goal-label">기대 결과 · 선택</b>
+          <textarea
+            id="goal"
+            maxlength="400"
+            rows="2"
+            placeholder="예) 모바일 메뉴가 Escape 키로 닫혀야 합니다."
+          ></textarea>
+        </label>
+        <div id="preview-tools">
+          <button id="preview-condition" type="button" class="sub" aria-controls="preview-result">검증 조건 미리보기</button>
+          <div id="preview-result" role="status" aria-live="polite"></div>
+        </div>
+        <p id="default-probe">비워 두면 대화상자를 찾아 Escape로 닫히는지 확인합니다.</p>
+        <p class="privacy">개인정보가 없는 로컬 개발 서버에서만 테스트하세요. 화면과 검사 기록은 이 기기에 저장됩니다.</p>
+        <div class="form-error" role="alert"></div>
+        <div class="bar submit-bar">
+          <button type="button" class="ghost close">취소</button>
+          <button type="submit" class="primary">탐색 시작</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <form>
+        <h2 id="confirm-title">탐색 기록을 삭제할까요?</h2>
+        <p></p>
+        <div class="form-error" role="alert"></div>
+        <div class="bar submit-bar">
+          <button type="button" class="ghost close">취소</button>
+          <button type="submit" class="primary">삭제</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="photo" aria-labelledby="photo-title">
+      <div class="bar">
+        <strong id="photo-title"></strong>
+        <button type="button" class="ghost" id="swap" data-move="-1">
+          이전</button
+        ><button type="button" class="ghost" data-move="1">다음</button>
+        <button type="button" class="icon close" aria-label="닫기">
+          <span data-icon="X"></span>
+        </button>
+      </div>
+      <img alt="" />
+    </dialog>
+  </body>
+</html>

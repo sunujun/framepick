@@ -1,0 +1,68 @@
+[
+  {
+    "group": "a",
+    "id": "uxid-teaching",
+    "version": "17aa254253e1bfedfed382f6d3f635ee8485aa6a",
+    "trace": [
+      "[\"button\",\"Toggle mobile menu\",1]",
+      "[\"link\",\"Teaching\",1]"
+    ],
+    "defect": true,
+    "evidence": "탐색 메뉴가 계속 보임 · aria-expanded=true"
+  },
+  {
+    "group": "a",
+    "id": "uxid-teaching",
+    "version": "46dc139bfebdc7bb0f1a488c3dade462b37aac19",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Teaching\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 숨겨짐 · aria-expanded=false"
+  },
+  {
+    "group": "a",
+    "id": "uxid-key",
+    "version": "17aa254253e1bfedfed382f6d3f635ee8485aa6a",
+    "trace": [
+      "[\"button\",\"Toggle mobile menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "탐색 메뉴가 계속 보임 · aria-expanded=true"
+  },
+  {
+    "group": "a",
+    "id": "uxid-key",
+    "version": "46dc139bfebdc7bb0f1a488c3dade462b37aac19",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 숨겨짐 · aria-expanded=false"
+  },
+  {
+    "group": "a",
+    "id": "uxid-toggle",
+    "version": "17aa254253e1bfedfed382f6d3f635ee8485aa6a",
+    "trace": [
+      "[\"button\",\"Toggle mobile menu\",1]",
+      "[\"button\",\"Toggle mobile menu\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 숨겨짐 · aria-expanded=false"
+  },
+  {
+    "group": "a",
+    "id": "uxid-toggle",
+    "version": "46dc139bfebdc7bb0f1a488c3dade462b37aac19",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"button\",\"Menu\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 메뉴가 숨겨짐 · aria-expanded=false"
+  }
+]

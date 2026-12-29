@@ -1,0 +1,171 @@
+[
+  {
+    "id": "ascend-quote",
+    "project": "Ascend Roofing Group",
+    "title": "닫힌 메뉴를 건너뛰고 견적 문의 링크에 도달",
+    "goal": "On the mobile homepage, the fifth Tab should focus the free quote link in the main banner without entering the closed navigation menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/sblmetalroofing-oss/Ascend-Roofing-Group/commit/884b587e50a3cf79682dc0adee4ac7809c848068",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5020/",
+        "version": "762b12d155c1ea6dd432a5f53ace569b87c264b1"
+      },
+      {
+        "url": "http://127.0.0.1:5022/",
+        "version": "884b587e50a3cf79682dc0adee4ac7809c848068"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "ascend-area",
+    "project": "Ascend Roofing Group",
+    "title": "역방향 탐색으로 하단의 입스위치 서비스 지역에 도달",
+    "goal": "The third Shift+Tab from the end of the page should reach the Ipswich service area link in the footer.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/sblmetalroofing-oss/Ascend-Roofing-Group/commit/884b587e50a3cf79682dc0adee4ac7809c848068",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5020/",
+        "version": "762b12d155c1ea6dd432a5f53ace569b87c264b1"
+      },
+      {
+        "url": "http://127.0.0.1:5022/",
+        "version": "884b587e50a3cf79682dc0adee4ac7809c848068"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "notch-download",
+    "project": "Notch Apple",
+    "title": "숨은 맨 위로 버튼을 건너뛰고 본문의 다운로드 링크에 도달",
+    "goal": "At the top of the mobile page, the fifth Tab should reach the main download link directly below the navigation bar.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/VirajSinghChadha/notchapples-site/commit/ef4c865dcdcfeab0d64538a1b1835ce4a7a2d398",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5024/",
+        "version": "ecd1d09f2558b374b2149f36deccdc57bead23ee"
+      },
+      {
+        "url": "http://127.0.0.1:5026/",
+        "version": "ef4c865dcdcfeab0d64538a1b1835ce4a7a2d398"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "notch-menu",
+    "project": "Notch Apple",
+    "title": "모바일 메뉴를 열지 않고 메뉴 버튼에 포커스 이동",
+    "goal": "The mobile menu button should be the fourth Tab stop on the homepage.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/VirajSinghChadha/notchapples-site/commit/ef4c865dcdcfeab0d64538a1b1835ce4a7a2d398",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5024/",
+        "version": "ecd1d09f2558b374b2149f36deccdc57bead23ee"
+      },
+      {
+        "url": "http://127.0.0.1:5026/",
+        "version": "ef4c865dcdcfeab0d64538a1b1835ce4a7a2d398"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  }
+]

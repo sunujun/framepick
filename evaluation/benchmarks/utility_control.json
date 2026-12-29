@@ -1,0 +1,1592 @@
+[
+  {
+    "sample": 1,
+    "target": [
+      0.25,
+      0.06769230769230769,
+      0.5,
+      0.08
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.478125,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.24179,
+      0.05852,
+      0.51874,
+      0.09593
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.2660085294861607,
+      0.0750044615021922,
+      0.4720566260276786,
+      0.07863946299561558
+    ],
+    "utility_panel": [
+      0.2660085294861607,
+      0.0750044615021922,
+      0.4720566260276786,
+      0.07863946299561558
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 2,
+    "target": [
+      0.0,
+      0.8892307692307693,
+      1.0,
+      0.11076923076923077
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 3,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 4,
+    "target": [
+      0.25,
+      0.06769230769230769,
+      0.5,
+      0.08
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.478125,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.24179,
+      0.05852,
+      0.52106,
+      0.09593
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.25482068013541836,
+      0.07176127280256586,
+      0.4986091285994132,
+      0.07546129694724327
+    ],
+    "utility_panel": [
+      0.25482068013541836,
+      0.07176127280256586,
+      0.4986091285994132,
+      0.07546129694724327
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 5,
+    "target": [
+      0.0,
+      0.8338461538461538,
+      1.0,
+      0.16615384615384615
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 6,
+    "target": [
+      0.0,
+      0.8492307692307692,
+      1.0,
+      0.15076923076923077
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 7,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 8,
+    "target": [
+      0.0,
+      0.12615384615384614,
+      1.0,
+      0.6707692307692308
+    ],
+    "field": [
+      0.015625,
+      0.14875,
+      0.96875,
+      0.06375
+    ],
+    "result": [
+      0.015384615384615385,
+      0.23384615384615384,
+      0.7288461538461538,
+      0.5323076923076923
+    ],
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 9,
+    "target": [
+      0.14807692307692308,
+      0.024615384615384615,
+      0.7038461538461539,
+      0.26153846153846155
+    ],
+    "field": [
+      0.196875,
+      0.0625,
+      0.54765625,
+      0.0375
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.19282,
+      0.0523,
+      0.62335,
+      0.05652
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.1522852560702369,
+      0.021038546957686866,
+      0.6968439336607763,
+      0.29053414158262625
+    ],
+    "utility_panel": [
+      0.1522852560702369,
+      0.021038546957686866,
+      0.6968439336607763,
+      0.29053414158262625
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 10,
+    "target": [
+      0.0,
+      0.046153846153846156,
+      1.0,
+      0.1476923076923077
+    ],
+    "field": [
+      0.0609375,
+      0.085,
+      0.83828125,
+      0.05
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.0,
+      0.08519,
+      1.0,
+      0.05
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.0,
+      0.10540218889087866,
+      0.9960971071734461,
+      0.2180827733079927
+    ],
+    "utility_panel": [
+      0.0,
+      0.10540218889087866,
+      0.9960971071734461,
+      0.2180827733079927
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 11,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": true,
+    "off_utility": true,
+    "off_utility_items": true
+  },
+  {
+    "sample": 12,
+    "target": [
+      0.011538461538461539,
+      0.2923076923076923,
+      0.31346153846153846,
+      0.6892307692307692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 13,
+    "target": [
+      0.23653846153846153,
+      0.13538461538461538,
+      0.525,
+      0.47692307692307695
+    ],
+    "field": [
+      0.240625,
+      0.14,
+      0.43984375,
+      0.06
+    ],
+    "result": [
+      0.2519230769230769,
+      0.24923076923076923,
+      0.49615384615384617,
+      0.3292307692307692
+    ],
+    "read": true,
+    "pre_field": [
+      0.22674,
+      0.12333,
+      0.54652,
+      0.08481
+    ],
+    "pre_result": [
+      0.26,
+      0.21,
+      0.72,
+      0.44
+    ],
+    "semantic_panel": [
+      0.24652137416199593,
+      0.1525304875799644,
+      0.535647716363508,
+      0.3191299868400712
+    ],
+    "utility_panel": [
+      0.24652137416199593,
+      0.1525304875799644,
+      0.535647716363508,
+      0.3191299868400712
+    ],
+    "same_semantic": true,
+    "same_semantic_items": true,
+    "same_utility": true,
+    "same_utility_items": true,
+    "off_semantic": true,
+    "off_semantic_items": true,
+    "off_utility": true,
+    "off_utility_items": true
+  },
+  {
+    "sample": 14,
+    "target": [
+      0.013461538461538462,
+      0.6984615384615385,
+      0.525,
+      0.28307692307692306
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 15,
+    "target": [
+      0.25,
+      0.06769230769230769,
+      0.5,
+      0.08
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.478125,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.24179,
+      0.05852,
+      0.51874,
+      0.09593
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.2660085294861607,
+      0.0750044615021922,
+      0.4720566260276786,
+      0.07863946299561558
+    ],
+    "utility_panel": [
+      0.2660085294861607,
+      0.0750044615021922,
+      0.4720566260276786,
+      0.07863946299561558
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 16,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 17,
+    "target": [
+      0.25,
+      0.06769230769230769,
+      0.5,
+      0.08
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.359375,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.23716,
+      0.05852,
+      0.5199,
+      0.09593
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.25220414292403537,
+      0.06796120033797337,
+      0.5042560532888043,
+      0.07662726982655324
+    ],
+    "utility_panel": [
+      0.25220414292403537,
+      0.06796120033797337,
+      0.5042560532888043,
+      0.07662726982655324
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 18,
+    "target": [
+      0.0,
+      0.14153846153846153,
+      1.0,
+      0.6123076923076923
+    ],
+    "field": [
+      0.03203125,
+      0.1975,
+      0.8984375,
+      0.05875
+    ],
+    "result": [
+      0.38076923076923075,
+      0.30153846153846153,
+      0.5884615384615385,
+      0.36
+    ],
+    "read": true,
+    "pre_field": [
+      0.03114,
+      0.18444,
+      0.90069,
+      0.08111
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.0,
+      0.16177777772633745,
+      1.0,
+      0.8382222222736626
+    ],
+    "utility_panel": [
+      0.0,
+      0.16177777772633745,
+      1.0,
+      0.8382222222736626
+    ],
+    "same_semantic": true,
+    "same_semantic_items": true,
+    "same_utility": true,
+    "same_utility_items": true,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 19,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 20,
+    "target": [
+      0.0,
+      0.04923076923076923,
+      1.0,
+      0.12923076923076923
+    ],
+    "field": [
+      0.19296875,
+      0.08625,
+      0.5765625,
+      0.05625
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.19097,
+      0.08148,
+      0.57986,
+      0.05926
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.03873588950295864,
+      0.07892116027563911,
+      0.9291082459940829,
+      0.10293983267934675
+    ],
+    "utility_panel": [
+      0.03873588950295864,
+      0.07892116027563911,
+      0.9291082459940829,
+      0.10293983267934675
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 21,
+    "target": [
+      0.0,
+      0.8738461538461538,
+      1.0,
+      0.12615384615384614
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.80197,
+      0.08444,
+      0.19235,
+      0.07185
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.8155850158172958,
+      0.09327959859107846,
+      0.16717327303603335,
+      0.0609185741322181
+    ],
+    "utility_panel": [
+      0.8155850158172958,
+      0.09327959859107846,
+      0.16717327303603335,
+      0.0609185741322181
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 22,
+    "target": [
+      0.038461538461538464,
+      0.5723076923076923,
+      0.925,
+      0.36923076923076925
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 23,
+    "target": [
+      0.0,
+      0.055384615384615386,
+      1.0,
+      0.13846153846153847
+    ],
+    "field": [
+      0.24453125,
+      0.0875,
+      0.4640625,
+      0.07
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.23137,
+      0.07889,
+      0.48981,
+      0.09407
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.07296731273393059,
+      0.061043370495708626,
+      0.885113743282139,
+      0.1410552680080827
+    ],
+    "utility_panel": [
+      0.07296731273393059,
+      0.061043370495708626,
+      0.885113743282139,
+      0.1410552680080827
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 24,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 25,
+    "target": [
+      0.2653846153846154,
+      0.15076923076923077,
+      0.46923076923076923,
+      0.24
+    ],
+    "field": [
+      0.30390625,
+      0.16625,
+      0.4171875,
+      0.03
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.25452,
+      0.14,
+      0.49096,
+      0.08111
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.26725605230462834,
+      0.14377696258593362,
+      0.4732307567188685,
+      0.26678011737550766
+    ],
+    "utility_panel": [
+      0.26725605230462834,
+      0.14377696258593362,
+      0.4732307567188685,
+      0.26678011737550766
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 26,
+    "target": [
+      0.0,
+      0.7846153846153846,
+      1.0,
+      0.2153846153846154
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 27,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 28,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 29,
+    "target": [
+      0.6615384615384615,
+      0.7415384615384616,
+      0.325,
+      0.23692307692307693
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 30,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 31,
+    "target": [
+      0.0,
+      0.9076923076923077,
+      1.0,
+      0.09230769230769231
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 32,
+    "target": [
+      0.2519230769230769,
+      0.07076923076923076,
+      0.4980769230769231,
+      0.07692307692307693
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.36015625,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.28773,
+      0.08007,
+      0.43354,
+      0.04911
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.22581906592443107,
+      0.059293072934334945,
+      0.5619913971315129,
+      0.6592260733188301
+    ],
+    "utility_panel": [
+      0.22581906592443107,
+      0.059293072934334945,
+      0.5619913971315129,
+      0.6592260733188301
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 33,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 34,
+    "target": [
+      0.0,
+      0.05846153846153846,
+      1.0,
+      0.15692307692307692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 35,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 36,
+    "target": [
+      0.0,
+      0.6707692307692308,
+      1.0,
+      0.3292307692307692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 37,
+    "target": [
+      0.10961538461538461,
+      0.12307692307692308,
+      0.7807692307692308,
+      0.7507692307692307
+    ],
+    "field": [
+      0.125,
+      0.15,
+      0.75,
+      0.05
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.14,
+      0.225,
+      0.72,
+      0.05
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.10323405962982107,
+      0.16919469132637938,
+      0.8004489071075453,
+      0.7589733720034912
+    ],
+    "utility_panel": [
+      0.10323405962982107,
+      0.16919469132637938,
+      0.8004489071075453,
+      0.7589733720034912
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 38,
+    "target": [
+      0.0,
+      0.0,
+      1.0,
+      0.07076923076923076
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 39,
+    "target": [
+      0.019230769230769232,
+      0.7384615384615385,
+      0.9634615384615385,
+      0.23076923076923078
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 40,
+    "target": [
+      0.25,
+      0.12,
+      0.5,
+      0.49538461538461537
+    ],
+    "field": [
+      0.25078125,
+      0.12125,
+      0.4984375,
+      0.065
+    ],
+    "result": [
+      0.25961538461538464,
+      0.23076923076923078,
+      0.4846153846153846,
+      0.36923076923076925
+    ],
+    "read": true,
+    "pre_field": [
+      0.275,
+      0.11,
+      0.45,
+      0.08
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.23871677349957465,
+      0.10207147632850441,
+      0.5252207030008507,
+      0.2613720492179912
+    ],
+    "utility_panel": [
+      0.23871677349957465,
+      0.10207147632850441,
+      0.5252207030008507,
+      0.2613720492179912
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 41,
+    "target": [
+      0.23846153846153847,
+      0.13538461538461538,
+      0.525,
+      0.4307692307692308
+    ],
+    "field": [
+      0.240625,
+      0.14,
+      0.43984375,
+      0.06
+    ],
+    "result": [
+      0.2519230769230769,
+      0.24923076923076923,
+      0.49615384615384617,
+      0.28307692307692306
+    ],
+    "read": true,
+    "pre_field": [
+      0.25458,
+      0.14789,
+      0.49431,
+      0.064
+    ],
+    "pre_result": [
+      0.205,
+      0.23,
+      0.59,
+      0.32
+    ],
+    "semantic_panel": [
+      0.2076873802980264,
+      0.0551385968537112,
+      0.5995873628414472,
+      0.5728512660425775
+    ],
+    "utility_panel": [
+      0.2076873802980264,
+      0.0551385968537112,
+      0.5995873628414472,
+      0.5728512660425775
+    ],
+    "same_semantic": true,
+    "same_semantic_items": true,
+    "same_utility": true,
+    "same_utility_items": true,
+    "off_semantic": true,
+    "off_semantic_items": true,
+    "off_utility": true,
+    "off_utility_items": true
+  },
+  {
+    "sample": 42,
+    "target": [
+      0.2,
+      0.11076923076923077,
+      0.6,
+      0.5107692307692308
+    ],
+    "field": [
+      0.20078125,
+      0.11125,
+      0.5984375,
+      0.06625
+    ],
+    "result": [
+      0.2153846153846154,
+      0.31384615384615383,
+      0.5692307692307692,
+      0.15384615384615385
+    ],
+    "read": true,
+    "pre_field": [
+      0.14,
+      0.11,
+      0.72,
+      0.08
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.0,
+      0.07659259257369616,
+      1.0,
+      0.9234074074263039
+    ],
+    "utility_panel": [
+      0.0,
+      0.07659259257369616,
+      1.0,
+      0.9234074074263039
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 43,
+    "target": [
+      0.0,
+      0.7907692307692308,
+      1.0,
+      0.20923076923076922
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 44,
+    "target": [
+      0.25,
+      0.18769230769230769,
+      0.5,
+      0.07384615384615385
+    ],
+    "field": [
+      0.28203125,
+      0.205,
+      0.4203125,
+      0.035
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.25463,
+      0.18704,
+      0.49074,
+      0.06852
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.1947828147872615,
+      0.18348038207212974,
+      0.6257067529254772,
+      0.4917318198557406
+    ],
+    "utility_panel": [
+      0.1947828147872615,
+      0.18348038207212974,
+      0.6257067529254772,
+      0.4917318198557406
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 45,
+    "target": [
+      0.0,
+      0.8092307692307692,
+      1.0,
+      0.15384615384615385
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 46,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  },
+  {
+    "sample": 47,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.67431,
+      0.12081,
+      0.209,
+      0.04541
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.6475605645891582,
+      0.10733483262282442,
+      0.2808270150716834,
+      0.07357350974810117
+    ],
+    "utility_panel": [
+      0.6475605645891582,
+      0.10733483262282442,
+      0.2808270150716834,
+      0.07357350974810117
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 48,
+    "target": [
+      0.25,
+      0.09846153846153846,
+      0.5,
+      0.06461538461538462
+    ],
+    "field": [
+      0.27890625,
+      0.10125,
+      0.42734375,
+      0.06
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.205,
+      0.075,
+      0.59,
+      0.08
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.24982943448503736,
+      0.09404287280350643,
+      0.507039011485863,
+      0.07458385148754965
+    ],
+    "utility_panel": [
+      0.24982943448503736,
+      0.09404287280350643,
+      0.507039011485863,
+      0.07458385148754965
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 49,
+    "target": [
+      0.25,
+      0.06769230769230769,
+      0.5,
+      0.07692307692307693
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.36015625,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "pre_field": [
+      0.24179,
+      0.05852,
+      0.51874,
+      0.09593
+    ],
+    "pre_result": null,
+    "semantic_panel": [
+      0.2536518670080423,
+      0.06775929633443872,
+      0.5030247992659154,
+      0.07521245704831003
+    ],
+    "utility_panel": [
+      0.2536518670080423,
+      0.06775929633443872,
+      0.5030247992659154,
+      0.07521245704831003
+    ],
+    "same_semantic": true,
+    "same_semantic_items": false,
+    "same_utility": true,
+    "same_utility_items": false,
+    "off_semantic": true,
+    "off_semantic_items": false,
+    "off_utility": true,
+    "off_utility_items": false
+  },
+  {
+    "sample": 50,
+    "target": [
+      0.6365384615384615,
+      0.8338461538461538,
+      0.35192307692307695,
+      0.15076923076923077
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "pre_field": null,
+    "pre_result": null,
+    "semantic_panel": null,
+    "utility_panel": null,
+    "same_semantic": false,
+    "same_semantic_items": false,
+    "same_utility": false,
+    "same_utility_items": false,
+    "off_semantic": false,
+    "off_semantic_items": false,
+    "off_utility": false,
+    "off_utility_items": false
+  }
+]

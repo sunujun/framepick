@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tempo-history-escape",
+    "project": "Tempo",
+    "title": "세션 기록 창을 키보드로 닫기",
+    "goal": "Open Session history, then press Escape. The history panel should close.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ksdisch/stopwatch/commit/f4767e568dfdba3d76d1812e627ced524a94e566",
+    "versions": [
+      {
+        "version": "f23fb30aeff5f1aeb5d6fe092314781d0fba1bb2",
+        "url": "http://127.0.0.1:4761/"
+      },
+      {
+        "version": "f4767e568dfdba3d76d1812e627ced524a94e566",
+        "url": "http://127.0.0.1:4762/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Session history\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "tempo-presets-escape",
+    "project": "Tempo",
+    "title": "설정에서 프리셋으로 이동한 뒤 키보드로 닫기",
+    "goal": "Click Settings, then open Presets and press Escape. The presets panel should close.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ksdisch/stopwatch/commit/f4767e568dfdba3d76d1812e627ced524a94e566",
+    "versions": [
+      {
+        "version": "f23fb30aeff5f1aeb5d6fe092314781d0fba1bb2",
+        "url": "http://127.0.0.1:4761/"
+      },
+      {
+        "version": "f4767e568dfdba3d76d1812e627ced524a94e566",
+        "url": "http://127.0.0.1:4762/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Settings\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Presets\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "tempo-history-focus",
+    "project": "Tempo",
+    "title": "세션 기록 닫기 버튼 사용 후 포커스 복원",
+    "goal": "Open Session history and click Close history. Keyboard focus should return to the Session history button.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ksdisch/stopwatch/commit/f4767e568dfdba3d76d1812e627ced524a94e566",
+    "versions": [
+      {
+        "version": "f23fb30aeff5f1aeb5d6fe092314781d0fba1bb2",
+        "url": "http://127.0.0.1:4761/"
+      },
+      {
+        "version": "f4767e568dfdba3d76d1812e627ced524a94e566",
+        "url": "http://127.0.0.1:4762/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Session history\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Close history\"]"
+      }
+    ]
+  },
+  {
+    "id": "tempo-settings-escape",
+    "project": "Tempo",
+    "title": "설정 창 닫기",
+    "goal": "Open Settings and press Escape. The Settings panel should close.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ksdisch/stopwatch/commit/f4767e568dfdba3d76d1812e627ced524a94e566",
+    "versions": [
+      {
+        "version": "f23fb30aeff5f1aeb5d6fe092314781d0fba1bb2",
+        "url": "http://127.0.0.1:4761/"
+      },
+      {
+        "version": "f4767e568dfdba3d76d1812e627ced524a94e566",
+        "url": "http://127.0.0.1:4762/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Settings\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "tempo-presets-button",
+    "project": "Tempo",
+    "title": "설정에서 프리셋을 연 뒤 닫기 버튼으로 닫기",
+    "goal": "Click Settings, open Presets and click Close presets. The presets panel should close.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ksdisch/stopwatch/commit/f4767e568dfdba3d76d1812e627ced524a94e566",
+    "versions": [
+      {
+        "version": "f23fb30aeff5f1aeb5d6fe092314781d0fba1bb2",
+        "url": "http://127.0.0.1:4761/"
+      },
+      {
+        "version": "f4767e568dfdba3d76d1812e627ced524a94e566",
+        "url": "http://127.0.0.1:4762/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Settings\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Presets\"]"
+      },
+      {
+        "action": "click",
+        "selector": "button[aria-label=\"Close presets\"]"
+      }
+    ]
+  }
+]

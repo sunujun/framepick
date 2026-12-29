@@ -1,0 +1,228 @@
+[
+  {
+    "group": "as",
+    "id": "calc-sign",
+    "version": "c066a4de7e1e97df7e0f2065050d871bbbcd9ce3",
+    "trace": [
+      "[\"button\",\"7\",1]",
+      "[\"button\",\"+/-\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "#calcScreen 관찰값 \"7\" (기대값 \"-7\")"
+  },
+  {
+    "group": "as",
+    "id": "calc-sign",
+    "version": "c6f6e904d8573091c8e23b1037ca74fe1c267426",
+    "trace": [
+      "[\"button\",\"7\",1]",
+      "[\"button\",\"+/-\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "#calcScreen 관찰값 \"-7\" (기대값 \"-7\")"
+  },
+  {
+    "group": "as",
+    "id": "monthly-total",
+    "version": "31f1d2b5f9b93150aa714a79a4a2f16300cae050",
+    "trace": [
+      "[\"ref-fill\",\"#salary\",1]",
+      "[\"button\",\"Calcular Contribuição Ideal\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "#totalMensal 관찰값 표시되지 않음 (기대값 \"63,00 € /mês\") · #totalAnual 관찰값 표시되지 않음 (기대값 \"756,00 € /ano\")"
+  },
+  {
+    "group": "as",
+    "id": "monthly-total",
+    "version": "f9af6138450374f017ae5668d12311511dec14df",
+    "trace": [
+      "[\"ref-fill\",\"#salary\",1]",
+      "[\"button\",\"Calcular Contribuição Ideal\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "#totalMensal 관찰값 \"63,00 € /mês\" (기대값 \"63,00 € /mês\") · #totalAnual 관찰값 \"756,00 € /ano\" (기대값 \"756,00 € /ano\")"
+  },
+  {
+    "group": "as",
+    "id": "digit-input",
+    "version": "06c07e9d4cb56c0bd88a9920141e588917f5c0dd",
+    "trace": [
+      "[\"button\",\"2\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "#display 관찰값 \"1\" (기대값 \"2\")"
+  },
+  {
+    "group": "as",
+    "id": "digit-input",
+    "version": "b58b7d4949a9d87e864938b24425cddf90421ae1",
+    "trace": [
+      "[\"button\",\"2\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "#display 관찰값 \"2\" (기대값 \"2\")"
+  },
+  {
+    "group": "as",
+    "id": "split-bill",
+    "version": "e1862fccac8ebb480727e45c7bcb8a535a3f305f",
+    "trace": [
+      "[\"ref-fill\",\"#bill-amount\",1]",
+      "[\"ref-fill\",\"#num-people\",1]",
+      "[\"button\",\"20%\",1]",
+      "[\"button\",\"Calculate\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "#r-tip 관찰값 표시되지 않음 (기대값 \"$8.00\") · #r-total 관찰값 표시되지 않음 (기대값 \"$48.00\") · #r-per-person 관찰값 표시되지 않음 (기대값 \"$24.00\")"
+  },
+  {
+    "group": "as",
+    "id": "split-bill",
+    "version": "8aa4472eed177d91d24ede12c684818d59cbd1a0",
+    "trace": [
+      "[\"ref-fill\",\"#bill-amount\",1]",
+      "[\"ref-fill\",\"#num-people\",1]",
+      "[\"button\",\"20%\",1]",
+      "[\"button\",\"Calculate\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "#r-tip 관찰값 \"$8.00\" (기대값 \"$8.00\") · #r-total 관찰값 \"$48.00\" (기대값 \"$48.00\") · #r-per-person 관찰값 \"$24.00\" (기대값 \"$24.00\")"
+  },
+  {
+    "group": "as",
+    "id": "cart-count",
+    "version": "c5cfeb3832db0bb0fcaaead44c5555af31f6d460",
+    "trace": [
+      "[\"button\",\"+\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "#navbar a[href=\"cart.html\"] 관찰값 \"Cart\" (기대값 \"Cart 1\")"
+  },
+  {
+    "group": "as",
+    "id": "cart-count",
+    "version": "cffe102c2b4d3b2f8337527e0da0704704edc5fb",
+    "trace": [
+      "[\"button\",\"+\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "#navbar a[href=\"cart.html\"] 관찰값 \"Cart 1\" (기대값 \"Cart 1\")"
+  },
+  {
+    "group": "as",
+    "id": "fresh-digit",
+    "version": "0941a593de1418dd0949909b1ebd437088cd5b54",
+    "trace": [
+      "[\"button\",\"3\",1]",
+      "[\"button\",\"+\",1]",
+      "[\"button\",\"2\",1]",
+      "[\"button\",\"=\",1]",
+      "[\"button\",\"7\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "#inputWindow 관찰값 \"5\" (기대값 \"7\")"
+  },
+  {
+    "group": "as",
+    "id": "fresh-digit",
+    "version": "4cce23f957919e2489dce28eb3b6942dbf1a138d",
+    "trace": [
+      "[\"button\",\"3\",1]",
+      "[\"button\",\"+\",1]",
+      "[\"button\",\"2\",1]",
+      "[\"button\",\"=\",1]",
+      "[\"button\",\"7\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "#inputWindow 관찰값 \"7\" (기대값 \"7\")"
+  },
+  {
+    "group": "as",
+    "id": "erase-digit",
+    "version": "fdb0e1715f6e883127cecff4d9a39b1628fd70f7",
+    "trace": [
+      "[\"button\",\"5\",1]",
+      "[\"button\",\"DEL\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": ".screen 관찰값 \"\" (기대값 \"0\")"
+  },
+  {
+    "group": "as",
+    "id": "erase-digit",
+    "version": "cf4bcb3d7368d92bb91104776db65653161f3f0b",
+    "trace": [
+      "[\"button\",\"5\",1]",
+      "[\"button\",\"DEL\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": ".screen 관찰값 \"0\" (기대값 \"0\")"
+  },
+  {
+    "group": "as",
+    "id": "repeat-plus",
+    "version": "90528a6d53db88ada0b93092c73c2a87a3537ed4",
+    "trace": [
+      "[\"button\",\"5\",1]",
+      "[\"button\",\"+\",1]",
+      "[\"button\",\"+\",1]",
+      "[\"button\",\"=\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": ".display 관찰값 \"NaN\" (기대값 \"5\")"
+  },
+  {
+    "group": "as",
+    "id": "repeat-plus",
+    "version": "93f45392556e998304ea36f25278a2c1255560e3",
+    "trace": [
+      "[\"button\",\"5\",1]",
+      "[\"button\",\"+\",1]",
+      "[\"button\",\"+\",1]",
+      "[\"button\",\"=\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": ".display 관찰값 \"5\" (기대값 \"5\")"
+  },
+  {
+    "group": "as",
+    "id": "hold-operand",
+    "version": "2a3abac572a1f6d1fa13bacd47026893b62fe713",
+    "trace": [
+      "[\"button\",\"3\",1]",
+      "[\"button\",\"+\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": ".display 관찰값 \"0\" (기대값 \"3\")"
+  },
+  {
+    "group": "as",
+    "id": "hold-operand",
+    "version": "68af47046277cf9d2af1dcb82ffcd1e963497dda",
+    "trace": [
+      "[\"button\",\"3\",1]",
+      "[\"button\",\"+\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": ".display 관찰값 \"3\" (기대값 \"3\")"
+  }
+]

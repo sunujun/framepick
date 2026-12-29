@@ -1,0 +1,125 @@
+[
+  {
+    "project": "Singh Studio",
+    "source": "https://github.com/singh-studio/studio-website/commit/2a73fa56a6a23347ef6b0d4ee9d39d790db4a014",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "6618b5e8b8324c0ece99ab356e10d14a1ad6d22f",
+        "url": "http://127.0.0.1:4950/"
+      },
+      {
+        "version": "2a73fa56a6a23347ef6b0d4ee9d39d790db4a014",
+        "url": "http://127.0.0.1:4952/"
+      }
+    ],
+    "id": "studio-reverse",
+    "title": "모바일 메뉴 안에서 역방향 탭 순환",
+    "goal": "Shift+Tab from the first link in the mobile navigation should wrap focus to the last link within the overlay.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#navBurger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "project": "Singh Studio",
+    "source": "https://github.com/singh-studio/studio-website/commit/2a73fa56a6a23347ef6b0d4ee9d39d790db4a014",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "6618b5e8b8324c0ece99ab356e10d14a1ad6d22f",
+        "url": "http://127.0.0.1:4950/"
+      },
+      {
+        "version": "2a73fa56a6a23347ef6b0d4ee9d39d790db4a014",
+        "url": "http://127.0.0.1:4952/"
+      }
+    ],
+    "id": "studio-projects",
+    "title": "포트폴리오 영역으로 이동하고 탐색 메뉴 닫기",
+    "goal": "Visitors choosing the studio’s portfolio from the mobile menu should see the project showcase with the menu closed.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#navBurger"
+      },
+      {
+        "action": "click",
+        "selector": "#menu a[href=\"#work\"]"
+      }
+    ]
+  },
+  {
+    "project": "CS Equity AI",
+    "source": "https://github.com/MathCosine/csequityaiweb/commit/66b7ea2acf44432f4fd8ce54a4af9aaa7a382737",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "9d2cffe0fdc7a94ce929111da34de5388b7b92ab",
+        "url": "http://127.0.0.1:4954/"
+      },
+      {
+        "version": "66b7ea2acf44432f4fd8ce54a4af9aaa7a382737",
+        "url": "http://127.0.0.1:4956/"
+      }
+    ],
+    "id": "courses-escape",
+    "title": "Escape로 모바일 메뉴를 닫고 초점 복귀",
+    "goal": "Escape should dismiss the mobile navigation panel and leave keyboard focus on the control that opened it.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav-burger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "CS Equity AI",
+    "source": "https://github.com/MathCosine/csequityaiweb/commit/66b7ea2acf44432f4fd8ce54a4af9aaa7a382737",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "9d2cffe0fdc7a94ce929111da34de5388b7b92ab",
+        "url": "http://127.0.0.1:4954/"
+      },
+      {
+        "version": "66b7ea2acf44432f4fd8ce54a4af9aaa7a382737",
+        "url": "http://127.0.0.1:4956/"
+      }
+    ],
+    "id": "courses-calendar",
+    "title": "교육 과정 일정 페이지로 이동하고 탐색 메뉴 닫기",
+    "goal": "A student using the mobile menu to find the course calendar should reach the page for upcoming and past activities with the menu closed.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav-burger"
+      },
+      {
+        "action": "click",
+        "selector": "header nav a[href=\"events.html\"]"
+      }
+    ]
+  }
+]

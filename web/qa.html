@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UI 자동 QA · Framepick</title>
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="kr.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="qa.css" />
+    <script type="module" src="qa.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/" aria-label="Framepick 홈"
+        ><img width="29" src="logo.svg" alt="" />Framepick</a
+      >
+      <a class="ghost" href="/"
+        ><span data-icon="LayoutGrid"></span>라이브러리</a
+      >
+      <a class="ghost" href="/compare.html"
+        ><span data-icon="Columns2"></span>모델 비교</a
+      >
+      <a class="ghost" href="/journeys.html"
+        ><span data-icon="ArrowRight"></span>연속 탐색</a
+      >
+    </header>
+    <main>
+      <div class="bar title">
+        <h1>UI 자동 QA</h1>
+        <span id="state" role="status"></span>
+        <div class="actions">
+          <button id="fold" class="ghost" disabled>
+            <span data-icon="RefreshCw"></span>Fold 재검사
+          </button>
+          <button id="new-run" class="primary" disabled>
+            <span data-icon="Plus"></span>새 검사
+          </button>
+        </div>
+      </div>
+      <div id="history" class="bar" hidden>
+        <select id="run" aria-label="검사 기록"></select>
+        <span id="scope"></span>
+        <div class="actions">
+          <a id="active" class="sub" hidden
+            >진행 중인 검사<span data-icon="ArrowRight"></span
+          ></a>
+          <a id="mlflow" class="ghost" target="_blank" rel="noreferrer" hidden
+            >MLflow<span data-icon="ArrowUpRight"></span
+          ></a>
+          <button
+            id="reload"
+            class="icon"
+            title="기록 새로고침"
+            aria-label="기록 새로고침"
+          >
+            <span data-icon="RefreshCw"></span>
+          </button>
+          <button
+            id="remove"
+            class="icon"
+            aria-label="이 기록 삭제"
+            title="이 기록 삭제"
+            hidden
+          >
+            <span data-icon="Trash2"></span>
+          </button>
+        </div>
+      </div>
+      <div id="warning" role="alert" hidden>
+        <span></span>
+        <button id="retry" class="sub" hidden>다시 시도</button>
+      </div>
+      <div id="tracking" role="status" hidden>
+        <span></span>
+        <button id="track" class="sub">MLflow 기록 재시도</button>
+      </div>
+      <div id="availability" hidden></div>
+      <div id="notice" role="status">검사 기록을 확인하고 있습니다.</div>
+      <section id="progress-panel" hidden aria-labelledby="progress-heading">
+        <div class="bar">
+          <h2 id="progress-heading"></h2>
+          <span id="counter"></span>
+        </div>
+        <progress id="progress-bar" aria-label="검사 진행률"></progress>
+        <p>브라우저를 닫아도 로컬 서버에서 검사가 계속됩니다.</p>
+      </section>
+      <div id="report" hidden>
+        <section aria-label="방식별 검사 결과">
+          <div
+            id="scope-picker"
+            class="bar"
+            role="group"
+            aria-label="Playwright 검사 범위"
+            hidden
+          >
+            <button type="button" data-scope="full" aria-pressed="true">
+              시나리오 검사 포함
+            </button>
+            <button type="button" data-scope="common" aria-pressed="false">
+              공통 검사만
+            </button>
+          </div>
+          <div id="metrics" aria-live="polite"></div>
+          <p id="comparison-note" hidden></p>
+          <details id="criteria">
+            <summary>판정 기준과 공통 검사 비교</summary>
+            <div></div>
+          </details>
+        </section>
+        <section id="regression" aria-labelledby="regression-title" hidden>
+          <div class="bar">
+            <h3 id="regression-title">Playwright 회귀 테스트</h3>
+            <span id="replay-stats"></span>
+            <a id="download-tests" class="ghost" download="regression.mjs">
+              <span data-icon="Download"></span>테스트 다운로드
+            </a>
+          </div>
+          <details>
+            <summary>수정 전후 실행 결과와 사용법</summary>
+            <div></div>
+          </details>
+        </section>
+        <section aria-labelledby="cases-heading" class="cases">
+          <div class="bar">
+            <h2 id="cases-heading">검사 항목 <span id="count"></span></h2>
+            <div id="filters" role="group" aria-label="검사 항목 필터"></div>
+          </div>
+          <div id="review">
+            <div id="case-list" aria-label="검사 항목" role="group"></div>
+            <article id="inspection" aria-labelledby="case-title"></article>
+          </div>
+          <p id="no-results" hidden>조건에 맞는 항목이 없습니다.</p>
+        </section>
+      </div>
+    </main>
+    <dialog id="setup" aria-labelledby="form-title">
+      <form id="form">
+        <div class="bar">
+          <h2 id="form-title">로컬 웹 검사</h2>
+          <button type="button" class="icon close" aria-label="닫기">
+            <span data-icon="X"></span>
+          </button>
+        </div>
+        <p>
+          <span class="model"></span>이 목표에 맞는 검사 방법을 고릅니다.
+          Playwright가 조작 전후의 화면과 DOM 변화를 기록합니다.
+        </p>
+        <p class="privacy">
+          다른 서버로 보내는 요청과 POST 등 쓰기 요청은 차단합니다. 테스트
+          데이터만 사용하세요. 화면과 검사 기록은 이 Mac에 저장합니다.
+        </p>
+        <label>
+          <b>개발 서버 주소</b>
+          <input
+            id="url"
+            type="url"
+            required
+            maxlength="1024"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="http://localhost:3000/"
+          />
+        </label>
+        <fieldset>
+          <legend>화면 크기</legend>
+          <div class="devices">
+            <label
+              ><input name="viewport" value="mobile" type="radio" checked />
+              <span data-icon="Smartphone"></span>모바일
+              <small>390 × 844</small></label
+            >
+            <label
+              ><input name="viewport" value="desktop" type="radio" />
+              <span data-icon="Monitor"></span>데스크톱
+              <small>1280 × 800</small></label
+            >
+          </div>
+        </fieldset>
+        <label>
+          <b>기대하는 동작</b>
+          <textarea
+            id="goal"
+            required
+            maxlength="400"
+            rows="2"
+            placeholder="검색어를 입력하는 동안 검색창의 위치가 유지되어야 합니다."
+          ></textarea>
+        </label>
+        <label class="auto-action">
+          <input
+            id="auto"
+            type="checkbox"
+            autocomplete="off"
+            aria-describedby="auto-note"
+          />
+          AI가 동작 선택
+        </label>
+        <p id="auto-note">
+          첫 화면에서 검색, 메뉴, 필터처럼 화면을 여는 버튼 하나를 골라
+          클릭합니다. 이 옵션을 켜면 직접 추가한 동작은 이번 검사에서
+          제외합니다.
+        </p>
+        <fieldset id="manual-steps">
+          <div class="bar form-row">
+            <h3>조작 순서 <small>선택</small></h3>
+            <button class="sub" id="add-step" type="button">
+              <span data-icon="Plus"></span>동작 추가
+            </button>
+          </div>
+          <div id="steps"></div>
+        </fieldset>
+        <div class="bar form-row">
+          <h3>Playwright 확인 조건 <small>선택</small></h3>
+          <button class="sub" id="add-check" type="button">
+            <span data-icon="Plus"></span>조건 추가
+          </button>
+        </div>
+        <div id="checks"></div>
+        <details class="hint">
+          <summary>동작과 조건은 어떻게 입력하나요?</summary>
+          <p>
+            각 단계에 CSS 선택자를 씁니다. 예를 들어 검색창에 글자를 넣으려면
+            ‘텍스트 입력’을 추가하고 선택자에 <code>input[type="search"]</code>,
+            입력값에 ‘알림’을 적습니다. ‘위치 유지’ 조건에 같은 선택자를 쓰면
+            입력 전후를 비교할 수 있습니다.
+          </p>
+          <p>
+            동작과 조건은 각각 8개까지 추가할 수 있습니다. AI 동작 선택을 끄고
+            동작을 비워 두면 처음 열린 화면을 확인합니다. 직접 실행하는 검사에는
+            정답이 없어 탐지율과 오탐률을 계산하지 않습니다.
+          </p>
+        </details>
+        <div class="form-error" role="alert"></div>
+        <div class="bar submit-bar">
+          <button type="button" class="ghost close">취소</button>
+          <button type="submit" class="primary">검사 시작</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <form>
+        <h2 id="confirm-title"></h2>
+        <p></p>
+        <div class="form-error" role="alert"></div>
+        <div class="bar submit-bar">
+          <button type="button" class="ghost close">취소</button>
+          <button type="submit" class="primary"></button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="photo" aria-labelledby="photo-title">
+      <div class="bar">
+        <strong id="photo-title"></strong>
+        <button type="button" class="ghost" id="swap"></button>
+        <button type="button" class="icon close" aria-label="닫기">
+          <span data-icon="X"></span>
+        </button>
+      </div>
+      <img alt="" />
+    </dialog>
+  </body>
+</html>

@@ -15,6 +15,7 @@ import threading
 import time
 from collections import Counter
 from contextlib import contextmanager
+from contextvars import ContextVar
 from pathlib import Path
 from typing import Literal, get_args
 
@@ -540,7 +541,40 @@ class _Connection(http.client.HTTPConnection):
         self.sock.connect(self.address)
 
 
+class DeferredAddress:
+    """Resolve a local inference endpoint on first use, within the caller's session scope."""
+    def __init__(self, start):
+        self._start = start
+        self._address = None
+
+    def get(self):
+        if self._address is None:
+            self._address = self._start()
+        return self._address
+
+
+_requests = ContextVar("local_request_count", default=None)
+
+
+@contextmanager
+def count_requests():
+    """Count actual inference requests in this context only. Never retain prompts or responses."""
+    counts = Counter()
+    parent = _requests.get()
+    token = _requests.set(counts)
+    try:
+        yield counts
+    finally:
+        _requests.reset(token)
+        if parent is not None:
+            parent.update(counts)
+
+
 def _post(address, body, timeout=155):
+    if isinstance(address, DeferredAddress):
+        address = address.get()
+    if (counts := _requests.get()) is not None:
+        counts["calls"] += 1
     conn = _Connection(address, timeout)
     try:
         conn.request(
@@ -897,3 +931,24 @@ def analyze(
             shutdown()
             raise
         return first
+
+
+def review_batches(bodies):
+    """Run comparison sheets on the existing private VL slot, without sharing prompt state."""
+    global _previous_image
+    if not _serial.acquire(timeout=0.5):
+        raise TimeoutError("다른 화면을 분석하고 있습니다.")
+    cancel = threading.Event()
+    try:
+        _previous_image = None
+        address = _launch(cancel)
+        replies = [
+            _request(address, {**body, "cache_prompt": False}, cancel) for body in bodies
+        ]
+        _release()
+        return replies
+    except Exception:
+        shutdown()
+        raise
+    finally:
+        _serial.release()

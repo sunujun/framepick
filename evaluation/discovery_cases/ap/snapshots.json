@@ -1,0 +1,299 @@
+[
+  {
+    "port": 5460,
+    "repo": "ziafu000/taiwan-chinese-book1",
+    "commit": "9a9d778089d3c4757bc60cba39a85530ec2f6751",
+    "paths": [
+      "data/vocab.js",
+      "index.html",
+      "js/app.js",
+      "js/sync.js",
+      "styles.css"
+    ],
+    "sha256": "a4dca1d7116320865fb15441cada46befc5a6204ca1a7c302768fd42585b5a2e",
+    "root": "samples/890/before"
+  },
+  {
+    "port": 5461,
+    "repo": "ziafu000/taiwan-chinese-book1",
+    "commit": "427b9e693d630cde82f8376c2feeed9235692c66",
+    "paths": [
+      "data/vocab.js",
+      "index.html",
+      "js/app.js",
+      "js/sync.js",
+      "styles.css"
+    ],
+    "sha256": "0e9001850cf3c7d06231bfef7cb2bac2f8832ca0a4e0848b1bbd63fcc7a3b602",
+    "root": "samples/890/after"
+  },
+  {
+    "port": 5462,
+    "repo": "Teichoui/staging-manager",
+    "commit": "5e3d4c530743fa7188e4001f52701592ea4b6da9",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "4cfc3535dc6d3503a0a7c0e5ddd28f96d38beb5aa7e10afebb035c0b7db91a1c",
+    "root": "samples/1199/before"
+  },
+  {
+    "port": 5463,
+    "repo": "Teichoui/staging-manager",
+    "commit": "0c67955bbeaa020183e96e8c998bcc599f10a44d",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "a179828d557be727223fec0421c4f145ebe27ea088f535872d60b540ebd5af47",
+    "root": "samples/1199/after"
+  },
+  {
+    "port": 5464,
+    "repo": "ericdoesit/website",
+    "commit": "19592ac34a920663ac97be64836a4622aeb14796",
+    "paths": [
+      "animations.js",
+      "contact.js",
+      "images/email_icon.svg",
+      "images/email_icon_hover.svg",
+      "index.html",
+      "index.js",
+      "projects.js",
+      "styles.css"
+    ],
+    "sha256": "6f70b4cbd8cbaa4f8a714033305a6858f64c97b7f82a1d0beb715cdd167a1493",
+    "root": "samples/476/before"
+  },
+  {
+    "port": 5465,
+    "repo": "ericdoesit/website",
+    "commit": "c60ae14573193eba0e12d3cd4a109d3977a7d3d9",
+    "paths": [
+      "animations.js",
+      "contact.js",
+      "images/email_icon.svg",
+      "images/email_icon_hover.svg",
+      "index.html",
+      "index.js",
+      "projects.js",
+      "styles.css"
+    ],
+    "sha256": "4f3f7e69b9d3b50f716eed467cb3da06677e84cc1cd6d270e4789515baca4e76",
+    "root": "samples/476/after"
+  },
+  {
+    "port": 5466,
+    "repo": "SanghpalBhakte/Clarity-Desk",
+    "commit": "2795c8836455a1066fa6755f719d105c5f243741",
+    "paths": [
+      "app.js",
+      "data.js",
+      "firebase-config.js",
+      "index.html",
+      "style.css"
+    ],
+    "sha256": "4416754d1955d3ff8ddf158222cf0c31e0fd43781e19572ee7ad05295225d568",
+    "root": "samples/441/before"
+  },
+  {
+    "port": 5467,
+    "repo": "SanghpalBhakte/Clarity-Desk",
+    "commit": "4ef077ee2b540d71dd2d97977f923b948ab06b70",
+    "paths": [
+      "app.js",
+      "data.js",
+      "firebase-config.js",
+      "index.html",
+      "style.css"
+    ],
+    "sha256": "722057f5ae8db7b9796c1ab66e40774de6e368eac6b7e007caa3cb233859ca61",
+    "root": "samples/441/after"
+  },
+  {
+    "port": 5468,
+    "repo": "NSorribas/Dicciopeques",
+    "commit": "44e79db6a65453f695adb879d9ecbaa7da38b19f",
+    "paths": [
+      "assets/app.js",
+      "assets/data/diccionario.json",
+      "assets/style.css",
+      "index.html"
+    ],
+    "sha256": "6897c4c74a17a4739b02c0e9092b79313341e6c8bf9a53fb4832967866601763",
+    "root": "samples/276/before"
+  },
+  {
+    "port": 5469,
+    "repo": "NSorribas/Dicciopeques",
+    "commit": "0f0c338e2f7b28ccf39949b5a721bf5cbfba76a5",
+    "paths": [
+      "assets/app.js",
+      "assets/data/diccionario.json",
+      "assets/style.css",
+      "index.html"
+    ],
+    "sha256": "903c4673903f6465cf222e125d537605c082900782afe546f8513d0f683bf301",
+    "root": "samples/276/after"
+  },
+  {
+    "port": 5470,
+    "repo": "renoverseai/renoverse-marketing-site",
+    "commit": "0539c4884f61a67989dee8dce9b9c34b1fd1b8f4",
+    "paths": [
+      "index.html",
+      "shared/button.css",
+      "shared/components/halftone-video/index.css",
+      "shared/components/halftone-video/index.js",
+      "shared/components/product-features-cards-2x2/index.css",
+      "shared/components/product-features-cards-2x2/index.js",
+      "shared/components/site-footer/index.css",
+      "shared/components/site-footer/index.js",
+      "shared/components/site-nav/index.css",
+      "shared/components/site-nav/index.js",
+      "shared/components/stack-animation/index.css",
+      "shared/components/stack-animation/index.js",
+      "shared/components/team-section/index.css",
+      "shared/components/team-section/index.js",
+      "shared/components/testimonial-card/index.css",
+      "shared/components/testimonial-card/index.js",
+      "shared/effects.css",
+      "shared/tokens.css"
+    ],
+    "sha256": "2d11866f00f1fda7f05074d25f1a179811a45e97aa8f7078265f4a2dcedb4fb3",
+    "root": "samples/390/before"
+  },
+  {
+    "port": 5471,
+    "repo": "renoverseai/renoverse-marketing-site",
+    "commit": "253878d11f405653eafff9a1386d6a5612cf4324",
+    "paths": [
+      "index.html",
+      "shared/button.css",
+      "shared/components/halftone-video/index.css",
+      "shared/components/halftone-video/index.js",
+      "shared/components/product-features-cards-2x2/index.css",
+      "shared/components/product-features-cards-2x2/index.js",
+      "shared/components/site-footer/index.css",
+      "shared/components/site-footer/index.js",
+      "shared/components/site-nav/index.css",
+      "shared/components/site-nav/index.js",
+      "shared/components/stack-animation/index.css",
+      "shared/components/stack-animation/index.js",
+      "shared/components/team-section/index.css",
+      "shared/components/team-section/index.js",
+      "shared/components/testimonial-card/index.css",
+      "shared/components/testimonial-card/index.js",
+      "shared/effects.css",
+      "shared/tokens.css"
+    ],
+    "sha256": "a82b637dd0b5040262f0227e4d29706aa1648371bb8992dd123cad2a3050d716",
+    "root": "samples/390/after"
+  },
+  {
+    "port": 5472,
+    "repo": "Baraka124/neumaC-research-innovation",
+    "commit": "80a5f0aa57beb26fe136410aaa0a2eee9a4baf47",
+    "paths": [
+      "api.js",
+      "core.css",
+      "header-enhance.js",
+      "index.html",
+      "polish.css"
+    ],
+    "sha256": "dd1c6cd2c4e9341bd8eb2c99fdc390cce81bb6f3bfc980b2ade907a7bb0ad090",
+    "root": "samples/1185/before"
+  },
+  {
+    "port": 5473,
+    "repo": "Baraka124/neumaC-research-innovation",
+    "commit": "9badff3346537f169051f1d3a24a5ce757ab8f02",
+    "paths": [
+      "api.js",
+      "core.css",
+      "header-enhance.js",
+      "index.html",
+      "polish.css"
+    ],
+    "sha256": "6c37c7ad29051a7a72ef747b91882b6107dec4a8c0952d44de2b85b14f3d26f7",
+    "root": "samples/1185/after"
+  },
+  {
+    "port": 5474,
+    "repo": "doreblau-blip/nisa-portfolio",
+    "commit": "23704ffd34532bd799fc7fb1f0a4561434c28f4d",
+    "paths": [
+      "css/style.css",
+      "cursor.js",
+      "favicon.svg",
+      "index.html",
+      "loader.js"
+    ],
+    "sha256": "2631cee4aeec09482983fd760a16efbe660fdc199c34d2aaee3231334b2d4e30",
+    "root": "samples/1297/before"
+  },
+  {
+    "port": 5475,
+    "repo": "doreblau-blip/nisa-portfolio",
+    "commit": "40bbca6d8be00c4eaf95bd355a0356ecbe8468cb",
+    "paths": [
+      "css/style.css",
+      "cursor.js",
+      "favicon.svg",
+      "index.html",
+      "js/nav-mobile.js",
+      "loader.js"
+    ],
+    "sha256": "71150bc0620a61000a2f29d81d0f20616eb05643dea82dd04c4856db5e506aa9",
+    "root": "samples/1297/after"
+  },
+  {
+    "port": 5476,
+    "repo": "Artestry/salvadorgaribaymedia-site-pages",
+    "commit": "0544163fe435e7d54bec8991fd0e11b99c9bffea",
+    "paths": [
+      "assets/SGM-Ribbon-Mark.svg",
+      "assets/sgm-official-logo.png",
+      "index.html",
+      "style.css"
+    ],
+    "sha256": "9d09c855a263d757acf8aa17a6f5abdac22e8a4f846400cf7e572b8d8da83ed0",
+    "root": "samples/1298/before"
+  },
+  {
+    "port": 5477,
+    "repo": "Artestry/salvadorgaribaymedia-site-pages",
+    "commit": "e040ef8dac7d5dd2e72dc517659ae51b8e117bd7",
+    "paths": [
+      "assets/SGM-Ribbon-Mark.svg",
+      "assets/sgm-official-logo.png",
+      "index.html",
+      "style.css"
+    ],
+    "sha256": "6f546b42b7ff687fc6c5ce9b68759b1204dc3396ad7fbf21b95053edd2a37f16",
+    "root": "samples/1298/after"
+  },
+  {
+    "port": 5478,
+    "repo": "daikendy/Engineering-Portfolio",
+    "commit": "55f86807f2ee52df71e131d75d816fe8e93c41fc",
+    "paths": [
+      "assets/site.js",
+      "assets/styles.css",
+      "index.html"
+    ],
+    "sha256": "70270be8a8f244907fce458382eda98e5f83182488f79fe377a44e8157df1b59",
+    "root": "samples/84/before"
+  },
+  {
+    "port": 5479,
+    "repo": "daikendy/Engineering-Portfolio",
+    "commit": "e718b0e829952f39365e90c29e430877b02ebc65",
+    "paths": [
+      "assets/site.js",
+      "assets/styles.css",
+      "index.html"
+    ],
+    "sha256": "d18abba91e8729c1f1dcbf468acdbc6060a22bbcf680372ff5208dbf65e0e4eb",
+    "root": "samples/84/after"
+  }
+]

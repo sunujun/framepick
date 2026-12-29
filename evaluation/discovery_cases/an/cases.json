@@ -1,0 +1,326 @@
+[
+  {
+    "id": "destinara-quiz",
+    "project": "Destinara Travel",
+    "title": "여행 성향 퀴즈의 첫 번째 선택지 접근",
+    "goal": "In the travel quiz, press Tab once. Keyboard focus should move to Relaxing on a beautiful beach, the first answer to Your ideal vacation starts with...",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/jaynichols-sudo/destinaratravel/commit/5c7cd0815d1c85ef43e1f5ea86001551e866d154",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5400/#quiz",
+        "version": "142a32159b7682cf9b6dc2c15f70fb7186212284"
+      },
+      {
+        "url": "http://127.0.0.1:5401/#quiz",
+        "version": "5c7cd0815d1c85ef43e1f5ea86001551e866d154"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "cas-tool",
+    "project": "Web CAS",
+    "title": "앱 모드에서 계산기 카드 접근",
+    "goal": "Click App Mode and press Tab once. Focus should reach the Calculator card in the tool grid.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/hendr15k/bookish-waffle/commit/7d2f796e10041af723a6b19719633117d4439d55",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5402/",
+        "version": "e74c135f75f357dc4790122b3ea113ca193bfe4c"
+      },
+      {
+        "url": "http://127.0.0.1:5403/",
+        "version": "7d2f796e10041af723a6b19719633117d4439d55"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#mode-toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "klaveri-game",
+    "project": "Klaveri",
+    "title": "모바일 게임 목록의 첫 카드 접근",
+    "goal": "Press Tab once from the top of the games page. Focus should reach the Klaviatuuri Kangelane game card itself, before its Mängi link.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Kaneelirull/Klaveri/commit/ad5c4cca46b5289d291cb07e4bbc341d683e7cbb",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5404/",
+        "version": "6986901c690c35fd4cdc50856bcff9c6d4263750"
+      },
+      {
+        "url": "http://127.0.0.1:5405/",
+        "version": "ad5c4cca46b5289d291cb07e4bbc341d683e7cbb"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "obelisk-changelog",
+    "project": "Obelisk Miner Event Sim",
+    "title": "변경 기록 창에 역방향 포커스 유지",
+    "goal": "Open Changelog and press Shift+Tab. Keyboard focus should be on the Close changelog button inside the open dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/krynczak/obelisk-miner-event-sim/commit/a721fc7a302981ef235ca38d9234a985c4bdd4c1",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5406/",
+        "version": "29a3ff0f3ec0c84c7c37d90a12b6ed6379654b92"
+      },
+      {
+        "url": "http://127.0.0.1:5407/",
+        "version": "a721fc7a302981ef235ca38d9234a985c4bdd4c1"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".brand button[aria-label=\"Changelog\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "percentage-display",
+    "project": "Percentage & Math Calculator",
+    "title": "키패드에서 계산 결과로 역방향 이동",
+    "goal": "From the calculator keypad, press Shift+Tab once. Focus should move to the current calculation display showing 0.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/danhmujar/Calculator/commit/f0ffab2cdd74492e97e3f56426d25746de7e7dec",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5408/#calc-keypad",
+        "version": "3ade1d24103869e194bdb75c0cbd03b37af91760"
+      },
+      {
+        "url": "http://127.0.0.1:5409/#calc-keypad",
+        "version": "f0ffab2cdd74492e97e3f56426d25746de7e7dec"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "tungston-rating",
+    "project": "Tungston",
+    "title": "별점 그룹 안에서 다음 점수로 이동",
+    "goal": "Click 1 star in the rating group. Press ArrowRight once. Focus should be on 2 stars in that same group.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/MrSS-jpg/tungston/commit/0e7c9dd5027b91d509ea394288e5a663ae21d99d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5410/",
+        "version": "4b590e76584f1a90c3eb832ad06183c793f9abcc"
+      },
+      {
+        "url": "http://127.0.0.1:5411/",
+        "version": "0e7c9dd5027b91d509ea394288e5a663ae21d99d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#feedback-stars [data-rating=\"1\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "ArrowRight"
+      }
+    ]
+  },
+  {
+    "id": "koda-visibility",
+    "project": "Koda Studio",
+    "title": "고정 헤더 앞에서 바로가기 링크 노출",
+    "goal": "On mobile, press Tab once. The focused Saltar al contenido principal link should be visible and unobstructed by the header.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/HendrickGH/koda-temp/commit/912fc15f3cafac502c8ab75fea311a06bb8c956d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5412/",
+        "version": "b89e1883acacfef21991d6d25d226b67217add88"
+      },
+      {
+        "url": "http://127.0.0.1:5413/",
+        "version": "912fc15f3cafac502c8ab75fea311a06bb8c956d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "curieux-main",
+    "project": "Le Monde des Curieux",
+    "title": "학습 자료 메뉴 앞에서 본문 바로가기 접근",
+    "goal": "Press Tab once on the learning site. Focus should land on the Aller au contenu principal link before Accueil.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/sirensnake/curieux-v2/commit/3cace42693e0b92408c3b98075bc1e87b154fec3",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5414/",
+        "version": "128aec560d4f5456b96b33775e4339c373c24c81"
+      },
+      {
+        "url": "http://127.0.0.1:5415/",
+        "version": "3cace42693e0b92408c3b98075bc1e87b154fec3"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "shop-main",
+    "project": "ShopTodo",
+    "title": "언어 선택 버튼보다 먼저 본문 건너뛰기",
+    "goal": "On mobile, press Tab once. The メインコンテンツへスキップ link should receive focus before the English language button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/toasagi/shoptodo-app/commit/133197a6159c184aee502231578dcda0df2e0843",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5416/",
+        "version": "81694d00c6ef21d0b7059e0cce30faea64291932"
+      },
+      {
+        "url": "http://127.0.0.1:5417/",
+        "version": "133197a6159c184aee502231578dcda0df2e0843"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "moonlight-main",
+    "project": "Moonlight",
+    "title": "앱 소개 페이지의 건너뛰기 링크 접근",
+    "goal": "Before scrolling, press Tab once. The Skip to content link should have visible keyboard focus.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/cjkoepke/moonlight-website/commit/738ca8177172c002a3ca690439790ce7c52915e8",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5418/",
+        "version": "ae368cd340e2ddfeabf963a7d65e6a00e25628f3"
+      },
+      {
+        "url": "http://127.0.0.1:5419/",
+        "version": "738ca8177172c002a3ca690439790ce7c52915e8"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "invest-main",
+    "project": "Simulador de Inversiones Colombia",
+    "title": "투자 도구 내려받기 전에 본문 접근",
+    "goal": "Use the first Tab on the investment simulator page. The Saltar al contenido link should be focused before the download link.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/wilson-romero/simulador-inversiones/commit/a5e78f2a8d202fe4283bcf81b9b97ad39bfc1ac6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5420/",
+        "version": "7ee999c95a491d4c72768b818499fc1d96bebd01"
+      },
+      {
+        "url": "http://127.0.0.1:5421/",
+        "version": "a5e78f2a8d202fe4283bcf81b9b97ad39bfc1ac6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "bohdan-main",
+    "project": "Bohdan Krasokha",
+    "title": "독일어 이력 페이지의 헤더 건너뛰기",
+    "goal": "Press Tab once on the German CV page. Focus should move to the visible Zum Inhalt springen link.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/skv1ce/cv-website/commit/95cce5d303e51e08e1080bba5c403006922169ff",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5422/",
+        "version": "bf72112299de44bf1faad940ae25cc8619a6cec7"
+      },
+      {
+        "url": "http://127.0.0.1:5423/",
+        "version": "95cce5d303e51e08e1080bba5c403006922169ff"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  }
+]

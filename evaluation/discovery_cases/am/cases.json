@@ -1,0 +1,372 @@
+[
+  {
+    "id": "bulk-panel",
+    "project": "Free Password Generator",
+    "title": "일괄 생성 창 키보드로 닫기",
+    "goal": "Open Bulk Generate. Pressing Escape should close the dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/LorenzoLombardi111/password-generator/commit/0946d78dcf38ccd3211868bbd95d00d46b8b70d9",
+    "versions": [
+      {
+        "version": "2061dcd75403d8e754b750584ff62e66bc88e5eb",
+        "url": "http://127.0.0.1:5360/"
+      },
+      {
+        "version": "0946d78dcf38ccd3211868bbd95d00d46b8b70d9",
+        "url": "http://127.0.0.1:5361/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#bulkBtn"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "compliance-kit",
+    "project": "Compliance Ghost",
+    "title": "구성 옵션 선택창 열기",
+    "goal": "The Add to Kit button in the pricing section should open a dialog with the kit options.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/artwisdom/complianceghost.github.io/commit/106fe505f74b2aa036fb714fef32aeacd389c48f",
+    "versions": [
+      {
+        "version": "70bcd8dac0c85351b8680ecbefb17ab75eff5045",
+        "url": "http://127.0.0.1:5362/"
+      },
+      {
+        "version": "106fe505f74b2aa036fb714fef32aeacd389c48f",
+        "url": "http://127.0.0.1:5363/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".pricing-card button.btn-secondary[onclick=\"openCheckout()\"]"
+      }
+    ]
+  },
+  {
+    "id": "legisly-wait",
+    "project": "Legisly",
+    "title": "상단 대기자 명단 링크에서 이메일 입력란 열기",
+    "goal": "Click Join Waitlist in the header. A waitlist dialog with an email input should appear.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/codebyluckyman/legi-web/commit/e38d22bbc28adea3d74d10bd4bc63f273a3dbfa5",
+    "versions": [
+      {
+        "version": "5d54995d75b98ae67012c4a6626120eefd299796",
+        "url": "http://127.0.0.1:5364/"
+      },
+      {
+        "version": "e38d22bbc28adea3d74d10bd4bc63f273a3dbfa5",
+        "url": "http://127.0.0.1:5365/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "nav a.nav-cta"
+      }
+    ]
+  },
+  {
+    "id": "moses-terminal",
+    "project": "Moses Kolleh Sesay",
+    "title": "터미널 입력란에서 Tab으로 닫기 버튼까지 이동",
+    "goal": "Open Field Terminal. Press Tab once. Focus should move to the Close terminal button inside that dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/moseskolleh/moseskolleh.github.io/commit/33d312423b32dc4316e4e0d54e576eadca1b1f42",
+    "versions": [
+      {
+        "version": "042f62924b701e9abd4dc67dd72f6d8a1c45eb87",
+        "url": "http://127.0.0.1:5366/"
+      },
+      {
+        "version": "33d312423b32dc4316e4e0d54e576eadca1b1f42",
+        "url": "http://127.0.0.1:5367/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#terminalToggle"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "tanari-player",
+    "project": "Tanári játéktár",
+    "title": "선택한 활동의 플레이어 안으로 포커스 이동",
+    "goal": "Open A korona nyomában. Keyboard focus should move to the Főoldal button inside the player.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Tikitaka1984/tanari-jatektar/commit/939ecc6c86d1ade8a6fc6f0828c8945074829e58",
+    "versions": [
+      {
+        "version": "60c876393d2ad55f61eab5f8c77cc8e3dff41f41",
+        "url": "http://127.0.0.1:5368/"
+      },
+      {
+        "version": "939ecc6c86d1ade8a6fc6f0828c8945074829e58",
+        "url": "http://127.0.0.1:5369/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.card[onclick*=\"korona\"]"
+      }
+    ]
+  },
+  {
+    "id": "hippity-credit",
+    "project": "Hippity Hoppity Cleaning",
+    "title": "제작자 안내창에서 역방향 포커스 유지",
+    "goal": "Click Website by SovereignFlame LLC in the footer, then press Shift+Tab once. Focus should remain inside the credit dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/sovereignflam3-source/HippityHoppityClean/commit/4d0e5b827cb64def89caf81df7f6ab4ec77e2d30",
+    "versions": [
+      {
+        "version": "58d7455057bc51c78bc516587068ee39b0467b6c",
+        "url": "http://127.0.0.1:5370/"
+      },
+      {
+        "version": "4d0e5b827cb64def89caf81df7f6ab4ec77e2d30",
+        "url": "http://127.0.0.1:5371/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".footer-credit-trigger"
+      },
+      {
+        "action": "press",
+        "value": "Shift+Tab",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "whiterock-menu",
+    "project": "White Rock Consulting",
+    "title": "탐색 패널에서 Tab 이동 후 닫고 버튼으로 복귀",
+    "goal": "On mobile, open the menu, press Tab once, then Escape. The panel should close and focus should return to its menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/JRex107/whiterockconsulting/commit/f64b7333a975991e4c07591f3b6b3e099c36c833",
+    "versions": [
+      {
+        "version": "a0905093a2d1ffe70fa8e31b9d68a5f997091b79",
+        "url": "http://127.0.0.1:5372/"
+      },
+      {
+        "version": "f64b7333a975991e4c07591f3b6b3e099c36c833",
+        "url": "http://127.0.0.1:5373/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuBtn"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "toprak-drawer",
+    "project": "Mehmet Dilovan Toprak",
+    "title": "터키어 포트폴리오의 모바일 메뉴 닫기",
+    "goal": "Open the navigation panel using Menüyü Aç/Kapa on mobile. Press Escape to close it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/dilovantprk/dilovantprk.github.io/commit/06e8c6cf86f2dc7ceeba1198e3a3c3d8abc2e803",
+    "versions": [
+      {
+        "version": "d757d0ccca12e748ebb63ca4d847810a3142a7f5",
+        "url": "http://127.0.0.1:5374/"
+      },
+      {
+        "version": "06e8c6cf86f2dc7ceeba1198e3a3c3d8abc2e803",
+        "url": "http://127.0.0.1:5375/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#mobile-menu-toggle"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "javed-drawer",
+    "project": "Hammad Javed",
+    "title": "역방향으로 한 칸 이동하고 메뉴 닫기",
+    "goal": "Open the mobile navigation, press Shift+Tab once, then Escape. The menu should close and focus should return to Toggle Navigation.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/hammad6774/Portfolio/commit/195e018a65bd1d6350a653addfbde78905247522",
+    "versions": [
+      {
+        "version": "25d87339a6dd5b9b90cabb8de87a50e09d53f511",
+        "url": "http://127.0.0.1:5376/"
+      },
+      {
+        "version": "195e018a65bd1d6350a653addfbde78905247522",
+        "url": "http://127.0.0.1:5377/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.menu-toggle"
+      },
+      {
+        "action": "press",
+        "value": "Shift+Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "miles-menu",
+    "project": "Miles Condon",
+    "title": "첫 링크로 이동한 뒤 메뉴 닫기",
+    "goal": "Open the menu, press Tab once to move to About, then press Escape. The mobile menu should close.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/milescondon/personal-website/commit/01a1ff3c56cf6433478a71d47bc4f08000c6e07a",
+    "versions": [
+      {
+        "version": "ab832ec3c1adaff8281ddda00ab10c2c13af063d",
+        "url": "http://127.0.0.1:5378/"
+      },
+      {
+        "version": "01a1ff3c56cf6433478a71d47bc4f08000c6e07a",
+        "url": "http://127.0.0.1:5379/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav__toggle"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "volio-panel",
+    "project": "Volio Tech",
+    "title": "첫 항목에서 닫고 메뉴 버튼으로 돌아오기",
+    "goal": "Open the mobile menu. Press Tab once to reach What we do, then Escape. The menu should close and focus should return to the Open menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Volio-Tech/voliotech-site/commit/987212de7b0db038a97156c5556e92e5bd2472fd",
+    "versions": [
+      {
+        "version": "19dfb0564cd18e453c46e282b53950d29bd9e0c1",
+        "url": "http://127.0.0.1:5380/"
+      },
+      {
+        "version": "987212de7b0db038a97156c5556e92e5bd2472fd",
+        "url": "http://127.0.0.1:5381/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.navtoggle"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "ecogrow-panel",
+    "project": "EcoGrow Farms",
+    "title": "닫기 버튼으로 이동 후 키보드로 탐색 패널 닫기",
+    "goal": "Open the navigation drawer on a phone. Press Tab once and then Escape. The drawer should close.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/lanrexlan/ecogrowfarms/commit/c1a0214a2364bf94448c8aef55c75b67129a5e8e",
+    "versions": [
+      {
+        "version": "acf81cb99e0402a9f54bd3fdbdd6f14cd3630d36",
+        "url": "http://127.0.0.1:5382/"
+      },
+      {
+        "version": "c1a0214a2364bf94448c8aef55c75b67129a5e8e",
+        "url": "http://127.0.0.1:5383/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamburger"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "project": "55 Malin Road",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/WeeTonyCooke/55malinroad/commit/017500488fc1e6dc1735be0db9eae0bd192d8ba0",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4791/",
+        "version": "9fa5dbbdf3c949bd28df2723d5f0081d3a7bca85"
+      },
+      {
+        "url": "http://127.0.0.1:4792/",
+        "version": "017500488fc1e6dc1735be0db9eae0bd192d8ba0"
+      }
+    ],
+    "id": "malin-dismiss",
+    "title": "모바일 탐색 창에서 키보드 닫기와 초점 복귀",
+    "goal": "Escape should close the mobile navigation drawer and return focus to its opener.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "project": "55 Malin Road",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/WeeTonyCooke/55malinroad/commit/017500488fc1e6dc1735be0db9eae0bd192d8ba0",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4791/",
+        "version": "9fa5dbbdf3c949bd28df2723d5f0081d3a7bca85"
+      },
+      {
+        "url": "http://127.0.0.1:4792/",
+        "version": "017500488fc1e6dc1735be0db9eae0bd192d8ba0"
+      }
+    ],
+    "id": "malin-grounds",
+    "title": "숙소 야외 시설로 이동할 때 탐색 창 닫기",
+    "goal": "The navigation drawer should close when a visitor chooses the section about the property’s outdoor spaces.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#nav-toggle"
+      },
+      {
+        "action": "click",
+        "selector": "#nav-drawer a[href=\"#outside\"]"
+      }
+    ]
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "al-destiny",
+    "project": "Executive Destiny Productions",
+    "title": "메뉴 첫 항목에서 Escape로 닫고 버튼으로 복귀",
+    "goal": "Open the mobile navigation menu and press Tab once. Escape should dismiss the menu and return focus to its button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/pastorcurtis/executive-destiny-productions/commit/24e798666f320a7c9295004c6431dd3d1320fb4f",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5330/",
+        "version": "e80e79d9fb7d1d8b2a648222369c3126670775b5"
+      },
+      {
+        "url": "http://127.0.0.1:5331/",
+        "version": "24e798666f320a7c9295004c6431dd3d1320fb4f"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-cabling",
+    "project": "GCC LLC",
+    "title": "모바일 메뉴 안에 견적 링크가 나타나는지 확인",
+    "goal": "Opening the mobile menu should reveal the Estimator link inside the navigation.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/greenccllc/gcc-web/commit/46743e5e13ab9998be106207c716f2e0cb7d86b2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5332/",
+        "version": "1f24af20bd917ed19450538943aa8a2c1c5bb507"
+      },
+      {
+        "url": "http://127.0.0.1:5333/",
+        "version": "46743e5e13ab9998be106207c716f2e0cb7d86b2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".menu-toggle"
+      }
+    ]
+  },
+  {
+    "id": "al-repairs",
+    "project": "Universal Appliances Repair",
+    "title": "메뉴 버튼에서 역방향으로 이동하면 메뉴 안의 수리 예약 링크에 도달",
+    "goal": "Open the mobile navigation menu, then press Shift+Tab once. The Book a Repair link inside the open menu should have focus.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/TesterBaku/appliance-repair-website/commit/b367b457caa6e539c6533b130aaee18250b40401",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5334/",
+        "version": "b1ad82b3e0be6a000f8fc250df30ac1ab07390ab"
+      },
+      {
+        "url": "http://127.0.0.1:5335/",
+        "version": "b367b457caa6e539c6533b130aaee18250b40401"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-hamburger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "al-codigit",
+    "project": "Co Digit",
+    "title": "전체 화면을 덮은 모바일 메뉴를 Escape로 닫기",
+    "goal": "After opening the mobile menu, pressing Escape should close it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/marino143/codigit-web/commit/e8e038c1fec3ccb0d68cae0001cfda80773ad26b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5336/",
+        "version": "a6abde66ebd0e56ef7ff8529806785920949a20a"
+      },
+      {
+        "url": "http://127.0.0.1:5337/",
+        "version": "e8e038c1fec3ccb0d68cae0001cfda80773ad26b"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuBtn"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-buffalo",
+    "project": "Buffalo Collective",
+    "title": "내비게이션 메뉴가 열리면 About 링크로 포커스 이동",
+    "goal": "When the mobile navigation menu opens, keyboard focus should move to its first link, About.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/BuffaloCollective/bc-website/commit/b077cf95b710589e21656ff53d3bce04ef358981",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5338/",
+        "version": "1d436e378913feb2031f702f8adfe41f08e171e7"
+      },
+      {
+        "url": "http://127.0.0.1:5339/",
+        "version": "b077cf95b710589e21656ff53d3bce04ef358981"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      }
+    ]
+  },
+  {
+    "id": "al-mamoor",
+    "project": "Mamoor Ahmad",
+    "title": "모바일 메뉴 두 번째 링크에서 Escape로 닫고 포커스 복귀",
+    "goal": "Open the mobile menu and press Tab twice. Pressing Escape should close the menu and restore focus to the button that opened it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/mamoor123/mamoor123.github.io/commit/f3bd979ef6502ddba02c0b3a2f1dba1f7f3fc20f",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5340/",
+        "version": "ab5ab48b23bab4166d5ac1ea517014947b56a89c"
+      },
+      {
+        "url": "http://127.0.0.1:5341/",
+        "version": "f3bd979ef6502ddba02c0b3a2f1dba1f7f3fc20f"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav__hamburger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-aissatou",
+    "project": "Aïssatou BA",
+    "title": "프랑스어 메뉴 첫 링크에서 Escape로 닫기",
+    "goal": "Open the mobile navigation menu and press Tab once. Escape should close the menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Asta2412/Portfolio-AISSATOU-BA/commit/0feda9d23803c2f988ba449b28e96af452ac52fc",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5342/",
+        "version": "9b07167732c1dfee0f1a9c64557a9bb4aab360b4"
+      },
+      {
+        "url": "http://127.0.0.1:5343/",
+        "version": "0feda9d23803c2f988ba449b28e96af452ac52fc"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-kyeong",
+    "project": "Kyeong Hun Yang",
+    "title": "메뉴의 연락처 링크에서 닫고 메뉴 버튼으로 복귀",
+    "goal": "Open the mobile menu, press Shift+Tab once to reach Contact, and then press Escape. The menu should close and focus should go back to its button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/kyeong6250/kyeong6250.github.io/commit/07a3e6be675d9e28273a0da69fed66150d4a1192",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5344/",
+        "version": "298f3665efcc51a771e50894e16eb836807fc306"
+      },
+      {
+        "url": "http://127.0.0.1:5345/",
+        "version": "07a3e6be675d9e28273a0da69fed66150d4a1192"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#navToggleBtn"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-ameerah",
+    "project": "Mohammad Ameerah",
+    "title": "모바일 내비게이션을 Escape로 닫기",
+    "goal": "On a narrow screen I should be able to close the open mobile navigation menu by pressing Escape.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/moh05-a/moh05-a.github.io/commit/9188f96ebfcfaeb3f4b9f6a17931c3ea928d6b1e",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5346/",
+        "version": "9f7e91b8f080a3b62d4dd42e0e7682055f08154e"
+      },
+      {
+        "url": "http://127.0.0.1:5347/",
+        "version": "9188f96ebfcfaeb3f4b9f6a17931c3ea928d6b1e"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menu-btn"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-travis",
+    "project": "Travis Bradberry",
+    "title": "메뉴의 두 번째 링크에서 Escape로 닫고 버튼으로 복귀",
+    "goal": "After opening the mobile navigation and pressing Tab twice, pressing Escape should close the menu and restore focus to the navigation button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/youfun88/travisbradberry/commit/7e4e4852b2ba928b06361eec6d847fd5d8c27db1",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5348/",
+        "version": "8ec9ca04eb3d732b57de7855e94c25739514ca75"
+      },
+      {
+        "url": "http://127.0.0.1:5349/",
+        "version": "7e4e4852b2ba928b06361eec6d847fd5d8c27db1"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-lisync",
+    "project": "LiSync",
+    "title": "스페인어 메뉴의 첫 번째 링크에서 Escape로 닫기",
+    "goal": "Open the mobile menu, press Tab once to reach Servicios and then press Escape. The menu should close.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Ivancl72/lisync/commit/5e166f4a6233c85da08590cbb10b285c45ed6111",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5350/",
+        "version": "8cbea87ec055c86c0a7236f84640691968252657"
+      },
+      {
+        "url": "http://127.0.0.1:5351/",
+        "version": "5e166f4a6233c85da08590cbb10b285c45ed6111"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuToggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "al-result",
+    "project": "Result Language School",
+    "title": "러시아어 메뉴가 열리면 첫 링크 Школа로 포커스 이동",
+    "goal": "Opening the mobile menu should move keyboard focus to its first link, Школа.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Egorka09-ai/Site-School-/commit/7a389774ada6b0b9024af28b9f6c8b9a60ce4987",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5352/",
+        "version": "53af86ff061994786bc947b10688386693140f4b"
+      },
+      {
+        "url": "http://127.0.0.1:5353/",
+        "version": "7a389774ada6b0b9024af28b9f6c8b9a60ce4987"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#burger"
+      }
+    ]
+  }
+]

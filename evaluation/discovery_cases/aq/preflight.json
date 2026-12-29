@@ -1,0 +1,272 @@
+[
+  {
+    "group": "aq",
+    "id": "pelvic-email",
+    "version": "9e2156faadeeeea731c6faac1baa1b7e81a0c86d",
+    "trace": [
+      "[\"ref-fill\",\"#f-name\",1]",
+      "[\"ref-fill\",\"#f-org\",1]",
+      "[\"ref-fill\",\"#f-email\",1]",
+      "[\"ref-click\",\"#contact-form button[type=submit]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "잘못된 이메일로 문의 성공 안내가 표시됨"
+  },
+  {
+    "group": "aq",
+    "id": "pelvic-email",
+    "version": "1c3e04af5bdb2926a44c4a21512094213fb69476",
+    "trace": [
+      "[\"ref-fill\",\"#f-name\",1]",
+      "[\"ref-fill\",\"#f-org\",1]",
+      "[\"ref-fill\",\"#f-email\",1]",
+      "[\"ref-click\",\"#contact-form button[type=submit]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "이메일 입력란으로 포커스가 돌아왔고 성공 안내가 보이지 않음"
+  },
+  {
+    "group": "aq",
+    "id": "kipu-message",
+    "version": "27f1504671de414ea7c27f2a921b48ec287db00c",
+    "trace": [
+      "[\"ref-fill\",\"#contact-name\",1]",
+      "[\"ref-fill\",\"#contact-lastname\",1]",
+      "[\"ref-fill\",\"#contact-email\",1]",
+      "[\"ref-fill\",\"#contact-message\",1]",
+      "[\"ref-fill\",\"#contact-message\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "내용을 지워도 필수값 누락으로 인식하지 않음"
+  },
+  {
+    "group": "aq",
+    "id": "kipu-message",
+    "version": "a306ca03d96803d42341502b924f95c8af389e67",
+    "trace": [
+      "[\"ref-fill\",\"#contact-name\",1]",
+      "[\"ref-fill\",\"#contact-lastname\",1]",
+      "[\"ref-fill\",\"#contact-email\",1]",
+      "[\"ref-fill\",\"#contact-message\",1]",
+      "[\"ref-fill\",\"#contact-message\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "지운 문의 내용을 필수값 누락으로 인식함"
+  },
+  {
+    "group": "aq",
+    "id": "grist-feedback",
+    "version": "100e91b128d47c5e04f94000753eb97719810115",
+    "trace": [
+      "[\"ref-fill\",\"#bottom-feedback-name\",1]",
+      "[\"ref-click\",\"#bottom-feedback-form .feedback-submit-btn\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메시지 입력 안내가 폼에 보이지 않음"
+  },
+  {
+    "group": "aq",
+    "id": "grist-feedback",
+    "version": "c6d8b68c8ef39e11cf8d40a1c298e4aa1c546960",
+    "trace": [
+      "[\"ref-fill\",\"#bottom-feedback-name\",1]",
+      "[\"ref-click\",\"#bottom-feedback-form .feedback-submit-btn\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메시지 입력 안내가 폼에 보임"
+  },
+  {
+    "group": "aq",
+    "id": "mondays-service",
+    "version": "bcdb6985d8504769825975ac41d6fd0e8a2c36a5",
+    "trace": [
+      "[\"ref-select\",\"#contact-service\",1]",
+      "[\"ref-select\",\"#contact-service\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "서비스를 다시 비워도 필수값 누락으로 인식하지 않음"
+  },
+  {
+    "group": "aq",
+    "id": "mondays-service",
+    "version": "fabee6eb634e30c0d3d7ab7327250176591fcff2",
+    "trace": [
+      "[\"ref-select\",\"#contact-service\",1]",
+      "[\"ref-select\",\"#contact-service\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "서비스를 다시 비우자 필수값 누락으로 인식함"
+  },
+  {
+    "group": "aq",
+    "id": "cheko-title",
+    "version": "a000e2855e2c834e12ab3e0f5a35f68006eb1453",
+    "trace": [
+      "[\"ref-fill\",\"#new-title\",1]",
+      "[\"ref-fill\",\"#new-title\",1]",
+      "[\"ref-click\",\"#add-list\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "빈 제목이 저장되어 목록 편집 화면으로 이동함"
+  },
+  {
+    "group": "aq",
+    "id": "cheko-title",
+    "version": "80bc9091e34150a03b9e2c6268503518bfc14b06",
+    "trace": [
+      "[\"ref-fill\",\"#new-title\",1]",
+      "[\"ref-fill\",\"#new-title\",1]",
+      "[\"ref-click\",\"#add-list\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "홈 화면의 빈 제목 입력란에 포커스를 두고 생성을 차단함"
+  },
+  {
+    "group": "aq",
+    "id": "lotngo-phone",
+    "version": "3d05a5c8f532d119f42b5ed798f2a687d22e0bd1",
+    "trace": [
+      "[\"ref-fill\",\"#waitlist-phone\",1]",
+      "[\"button\",\"Join the waitlist\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "잘못된 전화번호에 빨간 오류 테두리가 없음"
+  },
+  {
+    "group": "aq",
+    "id": "lotngo-phone",
+    "version": "45e241823d24eac64bc799c49a084b015bdc1059",
+    "trace": [
+      "[\"ref-fill\",\"#waitlist-phone\",1]",
+      "[\"button\",\"Join the waitlist\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "전화번호에 빨간 오류 테두리가 표시됨"
+  },
+  {
+    "group": "aq",
+    "id": "mysen-category",
+    "version": "cfb7bc4fd6cdb78ae98f03b9824c8b6e6a4039d0",
+    "trace": [
+      "[\"button\",\"Nova Transação\",1]",
+      "[\"ref-fill\",\"#input-description\",1]",
+      "[\"ref-fill\",\"#input-amount\",1]",
+      "[\"ref-select\",\"#select-type-transaction\",1]",
+      "[\"ref-click\",\"#save\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "수입 분류가 비어 있는데 입력값이 초기화됨"
+  },
+  {
+    "group": "aq",
+    "id": "mysen-category",
+    "version": "0bc221f02d5b5fc2d3b2c8f680061c8cc3921304",
+    "trace": [
+      "[\"button\",\"Nova Transação\",1]",
+      "[\"ref-fill\",\"#input-description\",1]",
+      "[\"ref-fill\",\"#input-amount\",1]",
+      "[\"ref-select\",\"#select-type-transaction\",1]",
+      "[\"button\",\"Salvar Transação\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "입력한 값을 유지한 채 누락된 수입 분류로 포커스가 옮겨짐"
+  },
+  {
+    "group": "aq",
+    "id": "dory-consent",
+    "version": "ba7e696e2378fa134f43df33f2692b01782b291a",
+    "trace": [
+      "[\"ref-select\",\"#role\",1]",
+      "[\"ref-fill\",\"#first-name\",1]",
+      "[\"ref-fill\",\"#last-name\",1]",
+      "[\"ref-fill\",\"#email\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "수신 미동의 시 브라우저에서 입력을 유효하지 않은 것으로 판단함"
+  },
+  {
+    "group": "aq",
+    "id": "dory-consent",
+    "version": "450432aff7b88d44a5f9e26aa2ed4dc130660233",
+    "trace": [
+      "[\"ref-select\",\"#role\",1]",
+      "[\"ref-fill\",\"#first-name\",1]",
+      "[\"ref-fill\",\"#last-name\",1]",
+      "[\"ref-fill\",\"#email\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "전화와 문자 수신에 동의하지 않아도 폼 유효성 검사를 통과함"
+  },
+  {
+    "group": "aq",
+    "id": "tohfet-description",
+    "version": "2a9ec86b281eb52d7c2ca015dc331d00ff7b4a73",
+    "trace": [
+      "[\"ref-fill\",\"#c-msg\",1]",
+      "key:Tab"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "짧은 공사 설명 아래에 안내가 보이지 않음"
+  },
+  {
+    "group": "aq",
+    "id": "tohfet-description",
+    "version": "24342b6daa9e589dc87975e1e4e36517a24f54c8",
+    "trace": [
+      "[\"ref-fill\",\"#c-msg\",1]",
+      "key:Tab"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "짧은 공사 설명 아래에 구체적인 내용 추가를 요청함"
+  },
+  {
+    "group": "aq",
+    "id": "words-topic",
+    "version": "9f7be1ed2c87dde477dcb4becd7914e352f4ce02",
+    "trace": [
+      "[\"ref-fill\",\"#title-input\",1]",
+      "[\"ref-fill\",\"#words-input\",1]",
+      "[\"ref-click\",\"#generate-button\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "공백만 입력한 주제로 낱말 찾기 활동을 생성함"
+  },
+  {
+    "group": "aq",
+    "id": "words-topic",
+    "version": "290a7d699b1a706be66a997ef66aa442876206e2",
+    "trace": [
+      "[\"ref-fill\",\"#title-input\",1]",
+      "[\"ref-fill\",\"#words-input\",1]",
+      "[\"ref-click\",\"#generate-button\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "주제 입력을 요청하고 해당 칸에 포커스를 돌려 생성을 막음"
+  }
+]

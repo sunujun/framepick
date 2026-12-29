@@ -1,0 +1,120 @@
+[
+  {
+    "id": "sandhu-escape",
+    "project": "GS Sandhu Portfolio",
+    "title": "기업 분석 사례 창 닫은 뒤 포커스 복귀",
+    "goal": "When I dismiss the enterprise analytics case study with Escape, keyboard focus should return to the card that opened it.",
+    "width": 1280,
+    "height": 980,
+    "source": "https://github.com/gssdesign/Portfolio/commit/d2dcbe50b229ec5c1a642d2f3f53bf5d756020fd",
+    "versions": [
+      {
+        "version": "74caa10036a6228f5f4209a611fe94d48a317470",
+        "url": "http://127.0.0.1:5090/#work"
+      },
+      {
+        "version": "d2dcbe50b229ec5c1a642d2f3f53bf5d756020fd",
+        "url": "http://127.0.0.1:5092/#work"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a.card[aria-label*=\"Enterprise Analytics Dashboard\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "sandhu-close",
+    "project": "GS Sandhu Portfolio",
+    "title": "기업 분석 사례 창 닫기 버튼",
+    "goal": "The close button should dismiss the enterprise analytics case study.",
+    "width": 1280,
+    "height": 980,
+    "source": "https://github.com/gssdesign/Portfolio/commit/d2dcbe50b229ec5c1a642d2f3f53bf5d756020fd",
+    "versions": [
+      {
+        "version": "74caa10036a6228f5f4209a611fe94d48a317470",
+        "url": "http://127.0.0.1:5090/#work"
+      },
+      {
+        "version": "d2dcbe50b229ec5c1a642d2f3f53bf5d756020fd",
+        "url": "http://127.0.0.1:5092/#work"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "a.card[aria-label*=\"Enterprise Analytics Dashboard\"]"
+      },
+      {
+        "action": "click",
+        "selector": "#modal-close"
+      }
+    ]
+  },
+  {
+    "id": "kash-escape",
+    "project": "KASH Training Platform",
+    "title": "운동 기록 창 키보드 닫기",
+    "goal": "Escape should dismiss the workout logging dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/kashish101997/kash-training-2026/commit/55d3aa035ed64a8d8d41a8e902e4ea4515089b74",
+    "versions": [
+      {
+        "version": "c2430b21169dafaa7dbdb7e45350b37ac4f330c8",
+        "url": "http://127.0.0.1:5094/"
+      },
+      {
+        "version": "55d3aa035ed64a8d8d41a8e902e4ea4515089b74",
+        "url": "http://127.0.0.1:5096/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.action-btn[onclick=\"openModal('workout')\"]"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "kash-cancel",
+    "project": "KASH Training Platform",
+    "title": "운동 기록 취소",
+    "goal": "The cancel button should close the workout logging dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/kashish101997/kash-training-2026/commit/55d3aa035ed64a8d8d41a8e902e4ea4515089b74",
+    "versions": [
+      {
+        "version": "c2430b21169dafaa7dbdb7e45350b37ac4f330c8",
+        "url": "http://127.0.0.1:5094/"
+      },
+      {
+        "version": "55d3aa035ed64a8d8d41a8e902e4ea4515089b74",
+        "url": "http://127.0.0.1:5096/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.action-btn[onclick=\"openModal('workout')\"]"
+      },
+      {
+        "action": "click",
+        "selector": "#modal-overlay button[onclick=\"closeModal()\"]"
+      }
+    ]
+  }
+]

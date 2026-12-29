@@ -1,0 +1,44 @@
+[
+  {
+    "group": "u",
+    "id": "dato-bypass",
+    "version": "2ba904f4019f769a17461a4a7206924597b81f16",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 포커스가 본문 바로가기 없이 상단 회사 링크로 이동"
+  },
+  {
+    "group": "u",
+    "id": "dato-bypass",
+    "version": "d162cda13a8f8cc5dcba5bc97faef1b488e67d70",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 포커스에 본문으로 연결된 바로가기 링크가 보임"
+  },
+  {
+    "group": "u",
+    "id": "dato-team",
+    "version": "2ba904f4019f769a17461a4a7206924597b81f16",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "화면에 보이는 하단 팀 링크로 포커스 이동"
+  },
+  {
+    "group": "u",
+    "id": "dato-team",
+    "version": "d162cda13a8f8cc5dcba5bc97faef1b488e67d70",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "화면에 보이는 하단 팀 링크로 포커스 이동"
+  }
+]

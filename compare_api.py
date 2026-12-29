@@ -29,28 +29,32 @@ def comparison_routes(get_data):
         except (OSError, ValueError, TypeError, KeyError):
             raise HTTPException(404, "비교 기록을 찾을 수 없습니다.") from None
 
-    @router.get("")
-    def runs():
+    def recent():
         folder = get_data() / "comparisons"
-        results = []
         for path in sorted(folder.glob("*/report.json"), reverse=True):
             try:
-                results.append(
-                    store.brief(store.load_report(get_data(), path.parent.name))
-                )
+                yield store.brief(store.load_report(get_data(), path.parent.name))
             except (OSError, KeyError, ValueError, TypeError):
                 # A damaged experiment must not hide other valid ones.
                 continue
-        return {"runs": results}
+
+    @router.get("")
+    def runs():
+        return {"runs": list(recent())}
 
     def active_id():
         if jobs.current:
             return jobs.current
         if store.runner_active(get_data()):
             return next(
-                (r["id"] for r in runs()["runs"] if r["status"] == "running"), None
+                (r["id"] for r in recent() if r["status"] == "running"), None
             )
         return None
+
+    @router.get("/active")
+    def activity():
+        # A completed view only needs to know when controls can be re-enabled.
+        return {"active_id": active_id()}
 
     @router.get("/{run_id}")
     def report(run_id: str):

@@ -1,0 +1,120 @@
+[
+  {
+    "group": "au",
+    "id": "shopify-progress",
+    "version": "426be98f9d977935b9795a925109f2fdad673fc0",
+    "trace": [
+      "[\"ref-click\",\"label[for=\\\"home1\\\"]\",1]",
+      "[\"ref-click\",\"label[for=\\\"home2\\\"]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "두 항목 완료 상태 저장 후 전체 진척도가 표시되지 않음"
+  },
+  {
+    "group": "au",
+    "id": "shopify-progress",
+    "version": "eb1261e098d7434ceda7b4f295584da24f4490f2",
+    "trace": [
+      "[\"ref-click\",\"label[for=\\\"home1\\\"]\",1]",
+      "[\"ref-click\",\"label[for=\\\"home2\\\"]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "두 항목 완료 상태 저장 후 진척도 2 of 35 done (6%)"
+  },
+  {
+    "group": "au",
+    "id": "noir-quantity",
+    "version": "8da4d10870499de88c4c1c30d73a95ac6a1e7fa0",
+    "trace": [
+      "[\"ref-click\",\".product-card:first-child .add-to-cart\",1]",
+      "[\"ref-click\",\".product-card:first-child .add-to-cart\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "향수 두 개 저장 후 장바구니 수량은 5개로 표시됨"
+  },
+  {
+    "group": "au",
+    "id": "noir-quantity",
+    "version": "8daf375eebe67849f01083455adbc18f32718b12",
+    "trace": [
+      "[\"ref-click\",\".product-card:first-child .add-to-cart\",1]",
+      "[\"ref-click\",\".product-card:first-child .add-to-cart\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "향수 두 개 저장 후 장바구니 수량은 2개로 표시됨"
+  },
+  {
+    "group": "au",
+    "id": "zarek-sunglasses",
+    "version": "023fec22fa77686b20ac1a7f14278c009dc1c354",
+    "trace": [
+      "[\"button\",\"ADD TO CART\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "추천 상품 담기 후 홈에 머물렀으며 저장된 상품은 0개"
+  },
+  {
+    "group": "au",
+    "id": "zarek-sunglasses",
+    "version": "2e12a102f9a95dc985d805c20f31c10cb9bc6300",
+    "trace": [
+      "[\"button\",\"ADD TO CART\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "장바구니로 이동하고 선글라스 한 개와 수량 1이 표시됨"
+  },
+  {
+    "group": "au",
+    "id": "streetstore-heart",
+    "version": "a3bbc6eba0a790642f7cdb464bcf5329dc20eb63",
+    "trace": [
+      "[\"ref-click\",\".product-card:first-child .wishlist-btn\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "하트를 누르자 관심 표시 대신 청바지 상세 화면으로 이동함"
+  },
+  {
+    "group": "au",
+    "id": "streetstore-heart",
+    "version": "7b5e6ba563ee44d2bb1964dd0ba4eef61e9453b5",
+    "trace": [
+      "[\"ref-click\",\".product-card:first-child .wishlist-btn\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "홈 화면에 머물며 해당 상품의 하트가 채워짐"
+  },
+  {
+    "group": "au",
+    "id": "solar-quantity",
+    "version": "8482ac7a4485cc772e46231715343cfcf1cd462d",
+    "trace": [
+      "[\"ref-fill\",\"#featuredProducts .product-card:first-child .qty-input\",1]",
+      "[\"button\",\"Add To Cart 🛒\",1]",
+      "[\"button\",\"🛒 100\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "100개 입력 후 저장된 수량 100개, 장바구니 상품 100개, 배지 100개"
+  },
+  {
+    "group": "au",
+    "id": "solar-quantity",
+    "version": "8f8e9ba140bca8ab1754c9fc2e049c7f04448d3e",
+    "trace": [
+      "[\"ref-fill\",\"#featuredProducts .product-card:first-child .qty-input\",1]",
+      "[\"button\",\"Add To Cart 🛒\",1]",
+      "[\"button\",\"🛒 99\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "100개 입력 후 저장된 수량 99개, 장바구니 상품 99개, 배지 99개"
+  }
+]

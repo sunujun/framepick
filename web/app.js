@@ -2,7 +2,8 @@ import { mountSites } from "./sites.js";
 import { attachEvidence, aiReport } from "./ai-inspector.js";
 import { mountAI } from "./ai.js";
 import { makeAIProposal } from "./ai-proposal.js";
-import { enhanceChoices, closeChoice } from "./choices.js";
+import { enhanceChoices, closeChoice, syncChoice } from "./choices.js";
+import { checksTransition, checksStructure, checksFocus, checksRefined, checksSemantic, checksRegion, checksSpatial, integratedReview, regionLabel, reviewEvidence, scansText, validBox } from "./review-evidence.js";
 const $ = (s, el = document) => el.querySelector(s);
 const h = (s = "") =>
   String(s ?? "").replace(
@@ -783,7 +784,8 @@ async function open(id, tab = "analysis", loaded) {
  <div class="split"><div class="stage"><div class="tools">${
    btn("ScanText", "boxes", "문자 영역") +
    btn("Expand", "zoom", "원본 크기") +
-   btn("LayoutTemplate", "proposal", "시안 보기", "propose")
+   btn("LayoutTemplate", "proposal", "시안 보기", "propose") +
+   `<a class="visual-link" href="/visual.html?screen=${id}">${icon("Columns2")}내 구현과 비교</a>`
  }</div>
  <div id="canvas"><div class="canvasinner"><div id="art"><img alt="${h(
    v.title,
@@ -833,6 +835,7 @@ function panel() {
   const el = $("#panel");
   el.scrollTop = 0;
   $(".vl-pin", viewer)?.remove();
+  clearRegions();
   $("[data-do=proposal]", viewer).lastChild.textContent =
     showing === "ai" ? "기본 시안" : "시안 보기";
   if (showing === "ai") {
@@ -876,7 +879,36 @@ function panel() {
          "classify",
          "Qwen으로 확인",
          "sub",
-       )}</div>${lib.consensusReady ? `<label class="consensus-check"><input id="use-consensus" type="checkbox" ${useConsensus ? "checked" : ""}> 화면 분류기와 SigLIP의 판단도 반영</label>` : ""}<div id="routing-result" role="status"></div>`
+       )}</div>
+       ${reviewOption("calibrated", "유형별 오답 기록으로 높은 점수도 재검토")}
+       ${reviewOption("evidence", "근거 비교 · 4B와 8B의 판단 근거 확인")}
+       ${reviewOption("fused", "통합 판정 · 4B가 유형과 단서를 한 번에 확인")}
+       ${reviewOption("banner", "배너 판정 · 화면 형태와 기기 내 OCR 활용")}
+       ${reviewOption("search", "검색창 판정 · 열린 검색창과 일반 입력란 구분")}
+       ${reviewOption("surface", "검색창·작업 분리 · 검색어 입력과 결과 탐색 구분")}
+       ${reviewOption("pixel", "아이콘·입력 영역 탐지 · 돋보기와 입력란 윤곽 확인")}
+       ${reviewOption("detector", "학습형 영역 탐지 · 검색창과 배너의 위치 확인")}
+       ${reviewOption("spatial", "영역 관계·선택 확대 · 입력란과 결과 위치 비교")}
+       ${reviewOption("refined", "영역 보정·판정 조정 · 경계와 최종 유형 확인")}
+       ${reviewOption("semantic", "UI 의미·추가 확인 · 요소의 역할과 재추론 결과 확인")}
+       ${reviewOption("utility", "오류 예측·비용 고려 · 4B 오답 가능성과 재검토 시간 반영")}
+       ${reviewOption("focus", "창 내부·변경 근거 · 창 안의 작업과 추가 질문 비용 확인")}
+       ${reviewOption("results", "검색 결과 구분·목록 교정 · 추천 검색어와 실제 결과 구분")}
+       ${reviewOption("stable", "검색·배너 경합과 유형 보호 · OCR 재시도 결과 확인")}
+       ${reviewOption("veto", "후보별 제외·검색 결과 구분 · 제외 점수와 실제 제외 여부 확인")}
+       ${reviewOption("contest", "다중 후보·입력란 변화 · 네 가지 상태 후보와 입력란 내부 변화 비교")}
+       ${reviewOption("locality", "검색 영역·화면 변화 · 영역 안팎의 변화를 따로 확인")}
+       ${reviewOption("motion", "변화 기반 판정 유지 · 조작 전후 상태를 비교해 변경 여부 확인")}
+       ${reviewOption("transition", "판정 유지·화면 변화 · 상태 후보 비교와 검색창 열림 확인")}
+       <div id="before-frame" hidden></div>
+       ${reviewOption("joint", "상태 재판정·근거 통합 · 검색창과 배너를 구분하고 화면 유형 후보 비교")}
+       ${reviewOption("structure", "모달 경계·반복 구조 · 창 윤곽과 반복 항목으로 재검토하고 최종 유형 확인")}
+       ${reviewOption("purpose", "활성 점수·모달 작업 · 놓친 창 재검토와 설정 작업 확인")}
+       ${reviewOption("layers", "활성 상태·배너 탐지 · 열린 검색창과 일반 입력란 구분")}
+       ${reviewOption("origin", "요소 소속·첫 답 보호 · 검색 결과의 위치와 4B 답을 바꿀 위험 확인")}
+       <div id="cache-option" hidden><label class="consensus-check"><input id="refresh-semantic" type="checkbox"> 저장한 결과를 건너뛰고 새로 분석</label></div>
+       ${lib.consensusReady ? reviewOption("consensus", "화면 분류기와 SigLIP의 판단도 반영") : ""}
+       <div id="routing-result" role="status"></div>`
      : ""
  }
  ${
@@ -989,25 +1021,131 @@ function panel() {
 }
 // Keep one read-only suggestion across tab changes. Do not attach a late
 // response to another screen, a changed revision or the user's saved label.
-let classification,
-  useConsensus = false;
+let classification, reviewMode = "";
+function reviewOption(mode, label) {
+  return `<label class="consensus-check"><input id="use-${mode}" data-review="${mode}" type="checkbox" ${reviewMode === mode ? "checked" : ""}> ${h(label)}</label>`;
+}
+function selectedMode() {
+  return $("input[data-review]:checked", viewer)?.dataset.review || "";
+}
+// The prior screen belongs to one exact current screen. Never silently compare
+// an unrelated item after the user navigates to another screen in the viewer.
+let comparisonPair;
+function previousScreen(mode) {
+  return checksTransition(mode) && active?.id === comparisonPair?.id
+    && active?.revision === comparisonPair?.revision ? comparisonPair.before : "";
+}
+function previousChooser(mode, busy) {
+  const box = $("#before-frame", viewer);
+  box.hidden = !checksTransition(mode);
+  if (box.hidden) return;
+  let select = $("#before-screen", box);
+  if (!select) {
+    const options = lib.items.filter((v) =>
+      v.id !== active.id && v.width === active.width && v.height === active.height);
+    const caption = options.length
+      ? "같은 장면에서 조작하기 직전의 화면을 선택하세요."
+      : "같은 크기로 찍은 다른 화면이 없습니다. 현재 화면만 분석합니다.";
+    const selected = previousScreen(mode);
+    box.innerHTML = `<label><b>조작 전 화면 (선택)</b>
+        <select id="before-screen" aria-label="조작 전 화면">
+          <option value="">이전 화면 없이 분석</option>
+          ${options.map((v) => `<option value="${h(v.id)}" ${String(v.id) === selected ? "selected" : ""}>${h(v.title)} · #${h(v.id)}</option>`).join("")}
+        </select></label>
+        <img hidden alt="선택한 조작 전 화면">
+        <small>${caption}</small>`;
+    select = $("#before-screen", box);
+    if (!select.value) comparisonPair = undefined;
+    select.onchange = () => {
+      comparisonPair = { id: active.id, revision: active.revision, before: select.value };
+      $("#refresh-semantic", viewer).checked = false;
+      showClassification();
+    };
+    enhanceChoices(box);
+  }
+  const image = $("img", box);
+  image.hidden = !select.value;
+  if (select.value && image.getAttribute("src") !== thumb(select.value)) image.src = thumb(select.value);
+  select.disabled = busy || select.options.length < 2;
+  syncChoice(select);
+}
+function clearRegions() {
+  viewer.querySelectorAll("#art .learned-box").forEach((el) => el.remove());
+}
+function markBox(position, name, label, style, controls, hidden = false) {
+  if (!validBox(position)) return;
+  const box = document.createElement("div");
+  box.id = "learned-" + name;
+  box.className = "learned-box " + style;
+  box.hidden = hidden;
+  box.setAttribute("aria-hidden", "true");
+  const [left, top, width, height] = position.map((v) => v * 100 + "%");
+  Object.assign(box.style, { left, top, width, height });
+  $("#art", viewer).append(box);
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "sub";
+  toggle.setAttribute("aria-controls", box.id);
+  const render = () => { toggle.textContent = label + (box.hidden ? " 표시" : " 숨기기"); };
+  render();
+  toggle.onclick = () => {
+    box.hidden = !box.hidden;
+    render();
+  };
+  controls.append(toggle);
+}
+function markRegions(r, result) {
+  const controls = document.createElement("div");
+  controls.className = "learned-controls";
+  markBox(r.input_box, "input", "비교한 입력란", "used", controls);
+  markBox(r.vicinity_box, "vicinity", "검색 영역", "field", controls);
+  if (validBox(r.panel_box))
+    markBox(r.panel_box, "panel", "모달 경계 후보", "ignored", controls);
+  if (validBox(r.strip_box))
+    markBox(r.strip_box, "strip", r.strip_selected ? "배너" : "배너 후보", r.strip_selected ? "used" : "ignored", controls, !r.strip_selected);
+  if (regionLabel(r)) {
+    const adjusted = r.box_adjusted && validBox(r.pre_box);
+    markBox(r.region_box, "region", adjusted ? "보정 후" : "탐지 영역", r.region_used ? "used" : "ignored", controls);
+    if (adjusted) markBox(r.pre_box, "pre", "보정 전", "pre", controls, true);
+  }
+  if (r.focus_reason) {
+    markBox(r.field_box, "field", "입력란", "field", controls, validBox(r.input_box));
+    markBox(r.result_box, "result", "결과", "result", controls);
+    if (r.review_view === "interior")
+      markBox(r.interior_box, "focus", "창 내부", "focus", controls, true);
+    else if (r.focus_reason === "detail")
+      markBox(r.modal_box, "focus", "확대 범위", "focus", controls, true);
+  }
+  if (controls.childElementCount) result.prepend(controls);
+}
 function showClassification() {
   const result = $("#routing-result", viewer);
   const button = $("[data-do=classify]", viewer);
   if (!result || !button || !active) return;
+  clearRegions();
   const job = classification;
-  const toggle = $("#use-consensus", viewer);
-  if (toggle) {
-    toggle.disabled = !!job?.pending;
-    toggle.onchange = () => {
-      useConsensus = toggle.checked;
+  const options = viewer.querySelectorAll("input[data-review]");
+  const mode = selectedMode();
+  previousChooser(mode, !!job?.pending);
+  const refresh = $("#refresh-semantic", viewer);
+  $("#cache-option", viewer).hidden = !checksSemantic(mode);
+  if (!checksSemantic(mode)) refresh.checked = false;
+  refresh.disabled = !!job?.pending;
+  const calibrated = mode === "calibrated" || mode === "evidence";
+  const fused = integratedReview(mode);
+  for (const option of options) {
+    option.disabled = !!job?.pending;
+    option.onchange = () => {
+      refresh.checked = false;
+      reviewMode = option.checked ? option.dataset.review : "";
+      for (const other of options) if (other !== option) other.checked = false;
       showClassification();
     };
   }
   const same =
     job?.id === active.id &&
     job.revision === active.revision &&
-    job.consensus === !!toggle?.checked;
+    job.mode === mode && job.before === previousScreen(mode);
   button.disabled = !!job?.pending;
   if (button.disabled) {
     result.textContent = same
@@ -1017,8 +1155,35 @@ function showClassification() {
   }
   button.innerHTML = icon("ScanEye") + (same ? "다시 확인" : "Qwen으로 확인");
   if (!same) {
-    result.innerHTML =
-      "<small>4B의 판단이 불확실할 때만 8B로 다시 봅니다. 저장한 분류는 그대로 유지됩니다.</small>";
+    const hints = {
+      surface: "검색창이 열렸는지 먼저 살피고, 창 안의 항목이 검색어인지 탐색할 결과인지 구분합니다. 실제 입력 포커스는 확인할 수 없습니다.",
+      pixel: "글자를 읽을 수 없어도 돋보기나 입력란 윤곽에 닫기 표시, 배경 가림 등 단서가 함께 보이면 열린 검색창으로 판단합니다.",
+      detector: "학습한 모델이 찾은 검색창과 배너 후보를 원본에 표시합니다. 실선은 판정에 쓴 영역, 점선은 쓰지 않은 후보입니다.",
+      results: "검색창에 보이는 실제 결과, 추천 검색어, 결과 없음, 빈 검색창을 구분합니다. 4B가 목록 여부를 잘못 판단했을 가능성과 교정 전후 유형을 표시합니다.",
+      stable: "검색창과 배너가 겹칠 때 두 후보를 비교하고 기존 대표 유형의 보호 여부와 화면별 OCR 시도 횟수를 표시합니다.",
+      veto: "조작 전 화면이 있으면 검색 결과 목록 점수와 네 가지 상태 후보를 각각 제외할 근거를 확인합니다.",
+      contest: "조작 전 화면을 선택하면 입력란 안의 변화량과 검색창·다른 창·일반 배너·본문의 점수를 비교합니다.",
+      locality: "조작 전 화면을 선택하면 검색 영역 안팎의 변화와 전체·영역·결합 점수를 비교합니다.",
+      motion: "검색창과 배너의 변화를 구분해 기존 판정을 유지할지 확인합니다. 조작 전 화면을 선택하면 각 변화 유형의 점수도 표시합니다.",
+      transition: "상태 후보가 다를 때 직전 판정을 유지할지 결정합니다. 조작 전 화면을 선택하면 같은 위치에 검색창이 새로 나타났는지도 확인합니다.",
+      joint: "검색창이 실제로 열렸는지, 배너가 별도로 보이는지 다시 확인합니다. 창 안의 작업과 본문을 구분해 두 모델이 제시한 유형을 비교합니다.",
+      structure: "열린 창의 경계나 반복되는 카드가 보이면 8B에 재검토를 요청할 수 있습니다. 화면 구조와 8B의 단서를 종합해 최종 유형을 정합니다.",
+      purpose: "4B 분석 직후 검색창과 다른 창의 활성 점수를 구해 재검토할 화면을 추가합니다. 창 내부의 선택지가 설정 작업인지도 확인합니다.",
+      layers: "검색창이나 설정 창이 열렸는지 판단합니다. 배너 후보 위치와 채택 여부를 확인할 수 있습니다.",
+      origin: "목록이 검색창 안에 속하는지 확인하고 4B의 답을 바꿀 위험을 추정합니다. 이전 사례에서 얻은 효과와 시간을 고려해 8B에 추가로 질문합니다.",
+      focus: "창 경계가 뚜렷하면 8B가 내부만 살핍니다. 판정 변경 근거와 추가 질문의 예상 효과를 확인하고 같은 설정의 결과는 다시 사용합니다.",
+      utility: "4B가 틀렸을 가능성과 재검토에 걸릴 시간을 함께 고려합니다. 같은 입력과 설정으로 분석한 결과가 있으면 다시 사용합니다.",
+      semantic: "영역 안의 요소가 어떤 역할을 하는지 살펴봅니다. 판정 후보가 부족하면 8B가 한 번 더 확인합니다. 같은 입력과 설정으로 분석한 결과가 있으면 다시 사용합니다.",
+      refined: "화면에서 찾은 영역 경계를 보정합니다. 여러 후보가 다른 유형을 가리키면 조정 전 판정과 최종 선택을 함께 보여 줍니다.",
+      spatial: "입력란과 결과 목록의 위치를 살핍니다. 8B가 다시 볼 때는 원본을 축소해서 보내고 필요할 때만 확대 영역을 추가합니다.",
+      search: "추천 목록이나 닫기 버튼 등 화면에 보이는 단서로 검색창이 열렸는지 판단합니다. 실제 입력 포커스는 확인할 수 없습니다.",
+      banner: "이 기기에서 글자를 읽고 화면의 형태와 함께 살펴 배너와 모달을 구분합니다. 필요한 화면만 8B에 보냅니다.",
+      fused: "본문·배너·모달을 구분하고 필요한 화면만 8B가 다시 봅니다. 재검토한 화면에서는 입력 방식과 판단 근거를 볼 수 있습니다.",
+      evidence: "유형별 점수와 모달 단서로 재검토 대상을 고릅니다. 두 모델의 판단과 최종 선택의 근거를 확인할 수 있습니다.",
+      calibrated: "점수가 높아도 같은 유형에서 오답이 잦았던 구간은 8B가 다시 봅니다.",
+    };
+    const hint = hints[mode] || "4B의 판단이 불확실할 때만 8B로 다시 봅니다.";
+    result.innerHTML = `<small>${hint} 저장한 분류는 그대로 유지됩니다.</small>`;
     return;
   }
   const r = job.response;
@@ -1026,14 +1191,24 @@ function showClassification() {
     result.innerHTML = `<p class="danger">${h(job.error || r.error)}</p>`;
     return;
   }
-  const steps = r.review_error
-    ? "8B 응답 오류로 4B 판정 유지"
-    : r.reviewed
-      ? `4B ${r.first || "판단 보류"} → 8B ${r.predicted}`
-      : "4B 판정 확정 · 8B 생략";
+  let outcome;
+  if (mode === "evidence" || fused) {
+    outcome = reviewEvidence(r, h, mode) + (r.reviewed ? "" : "<p>8B 재검토 생략</p>");
+  } else {
+    const steps = r.review_error
+      ? "8B 응답 오류로 4B 판정 유지"
+      : r.reviewed
+        ? `4B ${r.first || "판단 보류"} → 8B ${r.predicted}`
+        : "4B 판정 확정 · 8B 생략";
+    outcome = `<p><strong>${h(r.predicted)}</strong> · ${h(steps)}</p>`;
+  }
   const threshold = r.effective_threshold ?? r.threshold;
   const asPercent = (value) => {
     if (!Number.isFinite(value)) return "확인 불가";
+    if (calibrated || fused) {
+      const precise = Number((value * 100).toFixed(6));
+      return precise === 100 && value < 1 ? "99.999999% 초과" : precise + "%";
+    }
     const shown = Number((value * 100).toFixed(3));
     return shown === 100 && value < 1 ? "99.999% 초과" : shown + "%";
   };
@@ -1044,33 +1219,77 @@ function showClassification() {
     asPercent(r.confidence) === thresholdText
       ? thresholdText + " 미만"
       : asPercent(r.confidence);
-  const signals = Number.isFinite(r.signal_ms)
-    ? `<p>화면 분류기 ${h(r.classifier)} · SigLIP ${h(r.siglip)} · ${Math.round(r.signal_ms)}ms</p>`
-    : r.effective_threshold != null
-      ? "<p>보조 분석을 생략했습니다.</p>"
-      : "";
-  result.innerHTML = `<p><strong>${h(r.predicted)}</strong> · ${h(steps)}</p>
+  let signals = "";
+  if (checksSpatial(mode)) {
+    signals = "<p>검색창이나 배너 후보를 채택해도 원본만 축소해 보낼 수 있습니다. 확대 재검토를 선택한 경우 ‘확대 범위 표시’로 실제로 확대한 위치를 확인할 수 있습니다. 입력란과 결과 위치가 표시되면 각 영역을 따로 숨길 수 있습니다.</p>";
+    if (checksRefined(mode))
+      signals += "<p>후보 점수는 판정 조정 모델의 선택 기준입니다. 정답 확률과는 다릅니다. 화면의 영역과 작업 단서는 조정 전 관찰입니다.</p>";
+    if (checksFocus(mode))
+      signals = "<p>창 내부만 분석한 경우 창 내부 표시를 눌러 8B의 입력 범위를 확인하세요. 시간은 대기를 제외한 예상 처리 시간입니다. 추가 질문은 근거가 부족하고 시간 대비 개선 가능성이 충분할 때 실행합니다.</p>";
+    if (checksTransition(mode))
+      signals += "<p>변경 점수는 직전 판정과 후보가 다를 때만 계산합니다. 조작 전 화면이 있으면 두 이미지의 밝기가 바뀐 영역과 현재 검색 단서를 확인합니다.</p>";
+    if (mode === "joint" || checksTransition(mode))
+      signals += "<p>활성 상태 재판정은 검색창과 배너 단서를 함께 확인합니다. 근거 통합에서는 후보 간 점수 차이가 작거나 뒷받침할 단서가 부족하면 직전 판정을 유지합니다.</p>";
+    if (checksStructure(mode))
+      signals += "<p>모달 경계 후보는 원본 위의 점선으로 표시합니다. 이 영역을 잘라서 8B에 보내지는 않습니다. 반복 구조 점수는 소개 화면이 목록인지 한 번 더 살피는 데 사용합니다.</p>";
+    if (mode === "utility")
+      signals += "<p>첫 판정의 오답 가능성은 과거 화면을 바탕으로 추정합니다. 재검토에 걸릴 시간도 8B 호출 여부에 반영합니다.</p>";
+    if (mode === "semantic")
+      signals += "<p>후보 부족 점수가 높거나 요소 역할과 유형이 어긋날 때, 또는 모델 간 합의가 약할 때는 8B에 별도로 작업과 유형을 묻습니다.</p>";
+  } else if (mode === "detector") {
+    signals = "<p>탐지 점수는 4B의 유형 선택 점수와 별개입니다. 열린 검색창은 4B 점수가 높아도 8B가 다시 확인합니다. 배너는 기존 재검토 기준을 따릅니다. 채택한 영역을 재검토할 때는 원본과 해당 영역의 확대 이미지를 함께 보냅니다. 영역 탐지와 이미지 탐지 모두 문자·이미지 분석 시간에 포함됩니다.</p>";
+  } else if (mode === "pixel") {
+    signals = "<p>돋보기나 입력란만 보일 때는 열린 창으로 확정하지 않습니다. 열린 검색창은 4B 점수가 높아도 8B가 다시 확인합니다. 이미지 탐지 시간과 4B 동시 처리 시간은 문자·이미지 분석 시간에 포함됩니다.</p>";
+  } else if (scansText(mode)) {
+    signals = "<p>4B가 유형과 단서를 함께 판단합니다. 화면 형태와 기기 내 OCR을 참고하며, 점수가 높아도 8B가 다시 볼 수 있습니다. OCR 시간에는 4B와 동시에 처리한 시간이 포함됩니다.</p>";
+  } else if (fused) {
+    signals = "<p>4B가 한 요청에서 유형과 단서를 함께 판단합니다. 점수가 높아도 화면 단서에 따라 8B가 다시 볼 수 있습니다.</p>";
+  } else if (calibrated) {
+    signals = "<p>이전 250장의 유형별 오답 기록으로 기준을 보정했습니다.</p>";
+  } else if (Number.isFinite(r.signal_ms)) {
+    signals = `<p>화면 분류기 ${h(r.classifier)} · SigLIP ${h(r.siglip)} · ${Math.round(r.signal_ms)}ms</p>`;
+  } else if (r.effective_threshold != null) {
+    signals = "<p>보조 분석을 생략했습니다.</p>";
+  }
+  const cached = checksSemantic(mode) && r.cache_hit;
+  const duration = (ms) => !Number.isFinite(ms) ? "확인 불가" :
+    ms < 1 ? "1ms 미만" : ms < 1000 ? Math.round(ms) + "ms" : (ms / 1000).toFixed(1) + "초";
+  const reuse = cached
+    ? `<p><strong>저장한 결과 사용</strong><br>아래 판정과 근거는 이전 분석 기록입니다.</p>`
+    : "";
+  result.innerHTML = `${reuse}${outcome}
+    ${!fused && r.modal_trigger
+      ? "<p>점수 기준을 통과했지만 모달로 보이는 창에서 4B가 작업 단서를 찾아 8B에 추가 검토를 요청했습니다.</p>"
+      : !fused && r.high_review ? "<p>기본 기준을 통과했지만 이 유형에서 오답이 잦았던 점수라 8B에 추가 검토를 요청했습니다.</p>" : ""}
+    ${mode !== "evidence" && !fused && r.high_review && !r.review_error && r.first !== r.predicted
+      ? "<p>두 모델의 판단이 다릅니다. 저장하기 전에 원본 화면의 주된 용도를 확인하세요.</p>"
+      : ""}
     ${r.signal_error ? `<p class="danger">${h(r.signal_error)}</p>` : ""}
     ${
       Number.isFinite(threshold)
         ? `<details><summary>8B 재검토 기준</summary>
       <p>4B 첫 판정 · ${h(r.first || "판단 보류")}<br>선택 점수 ${scoreText} · 적용 기준 ${thresholdText}</p>
       ${signals}<p>선택 점수는 유형 이름의 첫 토큰에 부여한 확률입니다.
-      점수가 기준보다 낮거나 확인되지 않으면 8B가 다시 분류합니다.</p></details>`
+      ${mode === "utility" || checksFocus(mode) ? "이 기준에 오류 예측과 예상 시간을 더해 8B로 보낼 화면을 정합니다." : "점수가 기준보다 낮거나 확인되지 않으면 8B가 다시 분류합니다."}</p>
+      ${mode === "evidence" ? "<p>4B는 첫 판정과 별도로 작업 단서를 확인합니다. 모달 후보에서 단서가 보이면 점수가 높아도 8B가 다시 봅니다.</p>" : ""}</details>`
         : ""
     }
-    <small>준비 포함 ${(r.wall_ms / 1000).toFixed(1)}초 · 분류를 바꾸려면 ‘분류 · 보드’에서 저장하세요.</small>`;
+    <small>${cached ? "조회 " + duration(r.cache_ms) : "준비 포함 " + duration(r.wall_ms)} · 분류를 바꾸려면 ‘분류 · 보드’에서 저장하세요.</small>`;
+  if (checksRegion(mode)) markRegions(r, result);
 }
 async function classifyPrimary() {
   if (!lib.cascadeReady || !active || classification?.pending) return;
   const { id, revision } = active;
-  const consensus = !!$("#use-consensus", viewer)?.checked;
-  const job = (classification = { id, revision, pending: true, consensus });
+  const mode = selectedMode();
+  const refresh = checksSemantic(mode) && $("#refresh-semantic", viewer).checked;
+  const before = previousScreen(mode);
+  const job = (classification = { id, revision, pending: true, mode, before });
   showClassification();
   try {
     job.response = await api(
       data(id) + "/classify",
-      consensus ? { revision, consensus } : { revision },
+      mode ? { revision, [mode]: true, ...(before ? { before_id: before } : {}),
+               ...(refresh ? { refresh: true } : {}) } : { revision },
     );
   } catch (e) {
     job.error = e.message;
@@ -1400,7 +1619,7 @@ async function action(a, el) {
     const v = active;
     ask(
       "화면을 삭제할까요?",
-      "저장한 이미지, 분류와 검토 내역이 함께 삭제됩니다.",
+      "저장한 이미지, 분류, 검토 내역과 이 화면의 구현 비교 기록이 함께 삭제됩니다.",
       async () => {
         await api(data(v.id) + "/delete", { revision: v.revision });
         if (active === v) {

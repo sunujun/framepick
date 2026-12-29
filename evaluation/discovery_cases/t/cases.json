@@ -1,0 +1,69 @@
+[
+  {
+    "id": "hq-order",
+    "title": "닫힌 메뉴 다음 포커스",
+    "goal": "The second Tab stop from page load should be the visible quote-copy control while the navigation menu is closed.",
+    "project": "Halo Quotes",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/AndyTheNerd/Halo-Quotes/commit/19dcd9a8ce7c21c2d10e9e4e1ad0f65d598b3057",
+    "versions": [
+      {
+        "version": "c05da9a6505a491f7b978dee4f6955e0cbc69281",
+        "url": "http://127.0.0.1:4992/"
+      },
+      {
+        "version": "19dcd9a8ce7c21c2d10e9e4e1ad0f65d598b3057",
+        "url": "http://127.0.0.1:4994/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "hq-reverse",
+    "title": "역방향으로 첫 번째 포커스 복귀",
+    "goal": "With the menu closed, Shift+Tab from the second Tab stop should return focus to the first stop, the navigation launcher.",
+    "project": "Halo Quotes",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/AndyTheNerd/Halo-Quotes/commit/19dcd9a8ce7c21c2d10e9e4e1ad0f65d598b3057",
+    "versions": [
+      {
+        "version": "c05da9a6505a491f7b978dee4f6955e0cbc69281",
+        "url": "http://127.0.0.1:4992/"
+      },
+      {
+        "version": "19dcd9a8ce7c21c2d10e9e4e1ad0f65d598b3057",
+        "url": "http://127.0.0.1:4994/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  }
+]

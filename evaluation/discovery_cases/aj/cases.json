@@ -1,0 +1,359 @@
+[
+  {
+    "id": "kiwi-help",
+    "project": "Kiwi Landlord Empire",
+    "title": "게임 규칙 설명창을 키보드로 닫기",
+    "goal": "On the initial welcome screen, choose How to play. Escape should close the instructions.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/Chalkybones/Landlord-game/commit/b355479351d821a80b3d57ae5701a8efbfda15f8",
+    "versions": [
+      {
+        "version": "be17017f4972297ff57cbe73fbc40176531e8e61",
+        "url": "http://127.0.0.1:5260/"
+      },
+      {
+        "version": "b355479351d821a80b3d57ae5701a8efbfda15f8",
+        "url": "http://127.0.0.1:5261/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#modal-actions .ghost"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "ahornberg-album",
+    "project": "FFW Ahornberg",
+    "title": "출동 기록 상세 사진창 닫기",
+    "goal": "After I open the Weißlenreuth incident from the list of deployments, Escape should dismiss that gallery.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/ffw-ahornberg/ffw-ahornberg.de/commit/e716acbf23b64f64d6481232fc5aa841ebbc3309",
+    "versions": [
+      {
+        "version": "c9c72c6eab904cc85fff2802b8bf48c063b9be31",
+        "url": "http://127.0.0.1:5262/"
+      },
+      {
+        "version": "e716acbf23b64f64d6481232fc5aa841ebbc3309",
+        "url": "http://127.0.0.1:5263/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".open-5mai26-modal"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "allen-contact",
+    "project": "Brad Allen",
+    "title": "상단 문의 창의 첫 포커스",
+    "goal": "When I open Contact from the header, keyboard focus should move inside the contact dialog.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/RenegadeJayhawk/RenegadeJayhawk.github.io/commit/8da36fd931df0f05e83645030e7ad72de5d83b5a",
+    "versions": [
+      {
+        "version": "c0e15bbb044105825ab94fd2fb937950fa71e0f7",
+        "url": "http://127.0.0.1:5264/"
+      },
+      {
+        "version": "8da36fd931df0f05e83645030e7ad72de5d83b5a",
+        "url": "http://127.0.0.1:5265/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "header button[onclick=\"openContactModal()\"]"
+      }
+    ]
+  },
+  {
+    "id": "macrofx-notes",
+    "project": "MacroFX Command Centre",
+    "title": "개인 메모장 창 닫기",
+    "goal": "Open Notes without typing anything. Pressing Escape should dismiss the notes window.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/rellis3/MacroFXModel/commit/7f21de907418cd76701af5c4be5538d15d28dffa",
+    "versions": [
+      {
+        "version": "7fa768d110cf10e1da11e7b26a5f9a8acf6739df",
+        "url": "http://127.0.0.1:5266/"
+      },
+      {
+        "version": "7f21de907418cd76701af5c4be5538d15d28dffa",
+        "url": "http://127.0.0.1:5267/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#scratchBtn"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "aegis-dialog",
+    "project": "AegisGuard Demo",
+    "title": "데모 알림 창을 닫고 포커스 복귀",
+    "goal": "Open the Emergency dialog and press Escape. It should close and return focus to the Emergency button.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/chinchiang/SecurityWebsiteCGemini/commit/9023c482207f04d0718bf3987ee1197e5bafe513",
+    "versions": [
+      {
+        "version": "0943f161dc53b19bc63f99ad70f18896d9821c5e",
+        "url": "http://127.0.0.1:5268/"
+      },
+      {
+        "version": "9023c482207f04d0718bf3987ee1197e5bafe513",
+        "url": "http://127.0.0.1:5269/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#openEmergencyModalBtn"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "navify-panel",
+    "project": "Navify",
+    "title": "첫 화면에서 가입 양식 표시",
+    "goal": "Clicking Sign Up on the welcome screen should open the sign-up dialog.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/mattleapertree-droid/NAVIFYBUDDY/commit/5033fdee56f3f6391de1dc6c20c4178a8149fcf8",
+    "versions": [
+      {
+        "version": "d3971f2e4589901bc7cc97a4204fb49ba2bd6cf1",
+        "url": "http://127.0.0.1:5270/"
+      },
+      {
+        "version": "5033fdee56f3f6391de1dc6c20c4178a8149fcf8",
+        "url": "http://127.0.0.1:5271/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#signUpBtn"
+      }
+    ]
+  },
+  {
+    "id": "formula-panel",
+    "project": "Formulae",
+    "title": "새 항목 편집창 열기",
+    "goal": "Clicking the top New Formula button should open a dialog with a Formula name field.",
+    "width": 1280,
+    "height": 900,
+    "source": "https://github.com/abhinavkarhale7-ctrl/Formulae/commit/5486f673117e7d49406ac131aac10d17ad61d4f4",
+    "versions": [
+      {
+        "version": "9530221b010bf06e2b675356593e3c93de1ccbc5",
+        "url": "http://127.0.0.1:5272/"
+      },
+      {
+        "version": "5486f673117e7d49406ac131aac10d17ad61d4f4",
+        "url": "http://127.0.0.1:5273/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.btn-sm[onclick=\"openModal()\"]"
+      }
+    ]
+  },
+  {
+    "id": "apex-consent",
+    "project": "ApexYard",
+    "title": "첫 방문 배너 닫기",
+    "goal": "On a first visit, pressing Escape should dismiss the cookie consent banner.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/me2resh/apexyard-site/commit/85f810601adc97a0479f79ac5da7b47a92db9d22",
+    "versions": [
+      {
+        "version": "1c09b00ac6aa3564b4e92c897762b4623032f8eb",
+        "url": "http://127.0.0.1:5274/"
+      },
+      {
+        "version": "85f810601adc97a0479f79ac5da7b47a92db9d22",
+        "url": "http://127.0.0.1:5275/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "orfeus-papers",
+    "project": "ORFEUS",
+    "title": "더보기 하위 메뉴로 키보드 이동",
+    "goal": "On a narrow screen, press Tab five times to reach More. ArrowDown should move focus to the Papers link in that submenu.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/pu-orfe/orfeus/commit/a8ac61c387fcfe04a15c19907743b04db67b29a5",
+    "versions": [
+      {
+        "version": "21515a78809afdfdd6124e80647af06e878c7bc5",
+        "url": "http://127.0.0.1:5276/"
+      },
+      {
+        "version": "a8ac61c387fcfe04a15c19907743b04db67b29a5",
+        "url": "http://127.0.0.1:5277/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "Tab",
+        "selector": "body"
+      },
+      {
+        "action": "press",
+        "value": "ArrowDown",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "vormiq-mobile",
+    "project": "Vormiq",
+    "title": "모바일 탐색 패널 닫기",
+    "goal": "On a phone, open the navigation menu and press Escape. The panel should close.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/hmdovic/vormiq/commit/eed4145bbe3eea706b9a7cafb028be0bcd6b38bc",
+    "versions": [
+      {
+        "version": "b57df5b3ef4ab2e4ed192c103edb604456cc5119",
+        "url": "http://127.0.0.1:5278/"
+      },
+      {
+        "version": "eed4145bbe3eea706b9a7cafb028be0bcd6b38bc",
+        "url": "http://127.0.0.1:5279/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.nav__toggle"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  },
+  {
+    "id": "mirr-mobile",
+    "project": "Mirr",
+    "title": "모바일 탐색창으로 포커스 이동",
+    "goal": "On a phone, opening the main menu should move focus inside the navigation panel.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/linaandwilliam-bot/mirr-website/commit/3aabe04a35fd839ee2c90effebe766bcc70bb2ea",
+    "versions": [
+      {
+        "version": "e0dab30a6c85e6daa1ccfac3e820053b4642b037",
+        "url": "http://127.0.0.1:5280/"
+      },
+      {
+        "version": "3aabe04a35fd839ee2c90effebe766bcc70bb2ea",
+        "url": "http://127.0.0.1:5281/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#nav-burger"
+      }
+    ]
+  },
+  {
+    "id": "mbachu-drawer",
+    "project": "Mbachu Emmanuel",
+    "title": "모바일 내비게이션을 닫고 포커스 복귀",
+    "goal": "After I open the mobile navigation panel, Escape should close it and return focus to the menu button.",
+    "width": 390,
+    "height": 900,
+    "source": "https://github.com/emmanuelebube13/Portfolio/commit/6c9b64828c76591b348c429e05ff3739265941b1",
+    "versions": [
+      {
+        "version": "708abb44813b52236be9225865ab0f84bbc21de7",
+        "url": "http://127.0.0.1:5282/"
+      },
+      {
+        "version": "6c9b64828c76591b348c429e05ff3739265941b1",
+        "url": "http://127.0.0.1:5283/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamburger-btn"
+      },
+      {
+        "action": "press",
+        "value": "Escape",
+        "selector": "body"
+      }
+    ]
+  }
+]

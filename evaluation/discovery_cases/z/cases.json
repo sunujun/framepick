@@ -1,0 +1,74 @@
+[
+  {
+    "id": "specimen-writing",
+    "project": "The Thinking Specimen",
+    "title": "키보드로 사이드바의 글 목록 링크에 도달",
+    "goal": "On the desktop About page, the third Tab should focus the Writing link in the sidebar.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/nazeefba-ui/nazeefba.github.io/commit/82f8e8fd0b61ff78f35d6f699400fc37232b58c8",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5050/#about",
+        "version": "b9724ef17da4de97d686e21875a638e1879c4b47"
+      },
+      {
+        "url": "http://127.0.0.1:5052/#about",
+        "version": "82f8e8fd0b61ff78f35d6f699400fc37232b58c8"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "specimen-email",
+    "project": "The Thinking Specimen",
+    "title": "역방향으로 사이드바의 이메일 링크에 도달",
+    "goal": "The third Shift+Tab from the end of the About page should land on the Email link in the sidebar.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/nazeefba-ui/nazeefba.github.io/commit/82f8e8fd0b61ff78f35d6f699400fc37232b58c8",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5050/#about",
+        "version": "b9724ef17da4de97d686e21875a638e1879c4b47"
+      },
+      {
+        "url": "http://127.0.0.1:5052/#about",
+        "version": "82f8e8fd0b61ff78f35d6f699400fc37232b58c8"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  }
+]

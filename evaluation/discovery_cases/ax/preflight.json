@@ -1,0 +1,256 @@
+[
+  {
+    "group": "ax",
+    "id": "learning-modules",
+    "version": "ebd31da353ba449a845e79c27f1c331b52382448",
+    "trace": [
+      "[\"link\",\"Module\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "모듈 목록에 첫 두 강의가 표시되지 않음"
+  },
+  {
+    "group": "ax",
+    "id": "learning-modules",
+    "version": "adcb402835da4efdd19a7e2ac809fa8bf6c0c355",
+    "trace": [
+      "[\"link\",\"Module\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "모듈 목록에서 첫 두 강의 제목 확인"
+  },
+  {
+    "group": "ax",
+    "id": "savory-options",
+    "version": "7bce6a509ad2e9d7c9f4c2923ef4b04934797e88",
+    "trace": [
+      "[\"ref-click\",\".button__bkfast\",1]",
+      "[\"ref-click\",\".button__savory\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "선택한 음식 목록에 English Breakfast 버튼 없음"
+  },
+  {
+    "group": "ax",
+    "id": "savory-options",
+    "version": "b51d870058e97e1c7f035761c2292a25ae0f7255",
+    "trace": [
+      "[\"ref-click\",\".button__bkfast\",1]",
+      "[\"ref-click\",\".button__savory\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "아침 메뉴에 English Breakfast 버튼 표시"
+  },
+  {
+    "group": "ax",
+    "id": "court-language",
+    "version": "3dd241584fc24902524f6de33bef84263000efa5",
+    "trace": [
+      "[\"button\",\"EN\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "영어 제목 또는 Courts 링크 없음"
+  },
+  {
+    "group": "ax",
+    "id": "court-language",
+    "version": "367219aeaf5e37d8572e60ec76cb3696cf22155c",
+    "trace": [
+      "[\"button\",\"EN\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "영어 제목과 Courts 링크 표시"
+  },
+  {
+    "group": "ax",
+    "id": "pool-slots",
+    "version": "b13bebb9360945a6e190f018d2f2f82428e07286",
+    "trace": [
+      "[\"ref-select\",\"#day-filter\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "월요일 수영장 시간대가 목록에 없음"
+  },
+  {
+    "group": "ax",
+    "id": "pool-slots",
+    "version": "0019f044d54fa6633699bca6022a8dc87485b935",
+    "trace": [
+      "[\"ref-select\",\"#day-filter\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "월요일 수영장과 오전 6시 30분 시간대가 같은 행에 표시"
+  },
+  {
+    "group": "ax",
+    "id": "hot-menu",
+    "version": "1f014f8c80ea914ebe2160a207fb617c913ce8db",
+    "trace": [
+      "[\"button\",\"🔥 Nóng\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "따뜻한 음료 목록에 Cà Phê Đen 없음"
+  },
+  {
+    "group": "ax",
+    "id": "hot-menu",
+    "version": "9ead7dd8c50550b3bca7b15a00bb2c955753fb8d",
+    "trace": [
+      "[\"button\",\"🔥 Nóng\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "따뜻한 음료 목록에 Cà Phê Đen 표시"
+  },
+  {
+    "group": "ax",
+    "id": "snippet-editor",
+    "version": "9b99bea527eee78e41265c00f91d2f402bba44bb",
+    "trace": [
+      "[\"ref-wait\",\"1000\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Vortex 항목 또는 편집기 예제가 없음"
+  },
+  {
+    "group": "ax",
+    "id": "snippet-editor",
+    "version": "f6c6962b5a6b8d0f2a2e2a4050cb95bff71794c3",
+    "trace": [
+      "[\"ref-wait\",\"1000\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "목록의 Vortex 항목과 편집기의 기본 예제 확인"
+  },
+  {
+    "group": "ax",
+    "id": "startup-view",
+    "version": "6a357d560e6d0cfed87e17a2ac5b5b744cd96bb4",
+    "trace": [
+      "[\"ref-wait\",\"2000\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "초기 로딩 화면에서 로그인 폼으로 전환되지 않음"
+  },
+  {
+    "group": "ax",
+    "id": "startup-view",
+    "version": "77ebeac691fb6775f7392baaab32000f88c3ab4e",
+    "trace": [
+      "[\"ref-wait\",\"2000\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "초기 로딩이 끝나고 로그인 폼 표시"
+  },
+  {
+    "group": "ax",
+    "id": "offer-missing",
+    "version": "93a6fb3da79adc7a9f83072aeabb2b2a070e0278",
+    "trace": [
+      "[\"ref-click\",\"#submit-btn\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "빈 이름 필드에 포커스가 없음"
+  },
+  {
+    "group": "ax",
+    "id": "offer-missing",
+    "version": "31426c19c123cd5dedb79025db8178cccfd6898d",
+    "trace": [
+      "[\"ref-click\",\"#submit-btn\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "빈 이름 필드에 포커스 이동"
+  },
+  {
+    "group": "ax",
+    "id": "title-removed",
+    "version": "fdebf0683cbd6bc06766cf5c7b825ee64ec57132",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "[\"ref-fill\",\"#title\",1]",
+      "[\"ref-fill\",\"#title\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "직무명이 비어도 생성 버튼 활성화"
+  },
+  {
+    "group": "ax",
+    "id": "title-removed",
+    "version": "0a43b7352ac06f1c4b27648c3b7e2f7822cd44d0",
+    "trace": [
+      "[\"ref-fill\",\"#name\",1]",
+      "[\"ref-fill\",\"#title\",1]",
+      "[\"ref-fill\",\"#title\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "직무명 삭제 후 생성 버튼 비활성화"
+  },
+  {
+    "group": "ax",
+    "id": "player-reset",
+    "version": "3e3576b6489d845d358cbff0e091f33374849209",
+    "trace": [
+      "[\"button\",\"2 Players\",1]",
+      "[\"ref-wait\",\"1000\",1]",
+      "[\"button\",\"↺\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "기존 인원 수가 유지되거나 선택창이 뜨지 않음"
+  },
+  {
+    "group": "ax",
+    "id": "player-reset",
+    "version": "43343ed1b61935b4bff203c6d096189e250fdb05",
+    "trace": [
+      "[\"button\",\"2 Players\",1]",
+      "[\"ref-wait\",\"1000\",1]",
+      "[\"button\",\"↺\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "인원 수가 초기화되고 1인·2인 선택이 다시 표시됨"
+  },
+  {
+    "group": "ax",
+    "id": "watch-reset",
+    "version": "3bdf6014ab65ac0bf33ef7e7005becc15a35e5dc",
+    "trace": [
+      "[\"button\",\"START\",1]",
+      "[\"ref-click\",\".reset\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "시간과 버튼 상태가 함께 초기화되지 않음"
+  },
+  {
+    "group": "ax",
+    "id": "watch-reset",
+    "version": "33d0429dfbf48bfce0ce13af6584b4759864c08e",
+    "trace": [
+      "[\"button\",\"START\",1]",
+      "[\"ref-click\",\".reset\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "시간 필드 네 개가 모두 0이고 가운데 버튼은 RESTART"
+  }
+]

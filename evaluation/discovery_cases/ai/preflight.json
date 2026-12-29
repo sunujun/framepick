@@ -1,0 +1,302 @@
+[
+  {
+    "group": "ai",
+    "id": "nav-atelier",
+    "version": "4b6b53a865b7e03eaf2a6debda048cdba55a150d",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴가 닫힘 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-atelier",
+    "version": "cc0e340053fcd5548928145be9001efc1b6742f6",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ai",
+    "id": "nav-initiative",
+    "version": "b206707869a52c7a6a7a836fbec38aef3b8782cf",
+    "trace": [
+      "[\"button\",\"תוכן עניינים\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-initiative",
+    "version": "61edaf9327f2ac220c3ffb8422e52d4ed5453667",
+    "trace": [
+      "[\"button\",\"תוכן עניינים\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ai",
+    "id": "nav-bakery",
+    "version": "b5949a8aa25c647e3a55808d9491c6f94359b4e8",
+    "trace": [
+      "[\"button\",\"Toggle Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-bakery",
+    "version": "bb19321a84b6fffcff8b58dafa00335c42cbc1c5",
+    "trace": [
+      "[\"button\",\"Toggle Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ai",
+    "id": "nav-calculator",
+    "version": "ace4f09697e49aaff07a89632a55e587105dc3ee",
+    "trace": [
+      "[\"button\",\"Menu\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Calculators 링크 미표시"
+  },
+  {
+    "group": "ai",
+    "id": "nav-calculator",
+    "version": "cc107ebb126c54fe2a915511d3f8907bee4a0b73",
+    "trace": [
+      "[\"button\",\"Menu\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Calculators 링크 표시"
+  },
+  {
+    "group": "ai",
+    "id": "nav-caccio",
+    "version": "92bbfe6f3892f605fbf87ba687deed1b8fb297cd",
+    "trace": [
+      "[\"button\",\"メニューを開く\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "첫 링크 Profile로 포커스가 이동하지 않음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-caccio",
+    "version": "8beceeec5a76881154323542421193d8105d413d",
+    "trace": [
+      "[\"button\",\"メニューを開く\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "첫 링크 Profile로 포커스 이동"
+  },
+  {
+    "group": "ai",
+    "id": "nav-chef",
+    "version": "792bd4366fa3f208f67c281f7fdf4f19c0f9328b",
+    "trace": [
+      "[\"button\",\"Toggle navigation\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-chef",
+    "version": "e6e98a35222c5713abf19ef866b7fb22ef972306",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ai",
+    "id": "nav-cabins",
+    "version": "8f91b846c186acb3a27b58fa6fa0e1995408f954",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴가 닫힘 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-cabins",
+    "version": "8d71b82c8805970d07bb1855c46a1843649073c6",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ai",
+    "id": "nav-sundaram",
+    "version": "0642a0872e9e4786b5de98a95ccd99a582bcdbf0",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-sundaram",
+    "version": "93e1ce6001fad33c14a46210a01f5f57974edf7a",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ai",
+    "id": "nav-dominguez",
+    "version": "511f6f60d718a3e975213beea5984295630c69f0",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-dominguez",
+    "version": "18579d709301324063a5096826b5d9bf9fabfba6",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ai",
+    "id": "nav-cookies",
+    "version": "0a387a25b398e67f67df4b8ac0e4b1375e82a402",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-cookies",
+    "version": "2aa8597733e0a63ddcf7c3b5aea2290f2a0dbe64",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ai",
+    "id": "nav-voyage",
+    "version": "46fa3efad1e2882675889655a4e2c542acab3a73",
+    "trace": [
+      "[\"button\",\"Открыть меню\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "ai",
+    "id": "nav-voyage",
+    "version": "66adf3bb2ecc060026490d069af03cac81e50fc6",
+    "trace": [
+      "[\"button\",\"Открыть меню\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "ai",
+    "id": "nav-mark",
+    "version": "3fed15a10511a5257cde673a4fa8f487d89a6280",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 열기 버튼에 포커스"
+  },
+  {
+    "group": "ai",
+    "id": "nav-mark",
+    "version": "9e8941253bc7a179c4a3975fa275a0d1867d5472",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 열기 버튼에 포커스"
+  }
+]

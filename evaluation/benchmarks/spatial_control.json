@@ -1,0 +1,1342 @@
+[
+  {
+    "sample": 1,
+    "target": [
+      0.23654,
+      0.13538,
+      0.525,
+      0.46154
+    ],
+    "field": [
+      0.240625,
+      0.14,
+      0.484375,
+      0.06
+    ],
+    "result": [
+      0.253125,
+      0.25625,
+      0.49375,
+      0.3025
+    ],
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 2,
+    "target": [
+      0,
+      0,
+      1,
+      0.08923
+    ],
+    "field": [
+      0.29609375,
+      0.01625,
+      0.3703125,
+      0.05625
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.0,
+      0.0,
+      1.0,
+      0.08888888888888889
+    ],
+    "spatial_panel": [
+      0.21431,
+      0.00259,
+      0.48,
+      0.083
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 3,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": [
+      0.35069,
+      0.23333,
+      0.30208,
+      0.53889
+    ],
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 4,
+    "target": [
+      0,
+      0.16923,
+      1,
+      0.25231
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 5,
+    "target": [
+      0.01538,
+      0.70154,
+      0.96924,
+      0.27384
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 6,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 7,
+    "target": [
+      0.23654,
+      0.09846,
+      0.52692,
+      0.42462
+    ],
+    "field": [
+      0.2375,
+      0.1,
+      0.525,
+      0.07
+    ],
+    "result": [
+      0.24375,
+      0.18,
+      0.5125,
+      0.21
+    ],
+    "read": true,
+    "detector_panel": [
+      0.205,
+      0.15,
+      0.59,
+      0.62
+    ],
+    "spatial_panel": [
+      0.23958,
+      0.1,
+      0.52431,
+      0.42222
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 8,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 9,
+    "target": [
+      0,
+      0.93538,
+      1,
+      0.06462
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 10,
+    "target": [
+      0.25192,
+      0.15077,
+      0.49616,
+      0.07692
+    ],
+    "field": [
+      0.27890625,
+      0.16125,
+      0.4328125,
+      0.035
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.0,
+      0.11177777740740741,
+      1.0,
+      0.21600000000000003
+    ],
+    "spatial_panel": [
+      0.0,
+      0.11177777740740741,
+      1.0,
+      0.21600000000000003
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 11,
+    "target": [
+      0,
+      0.86154,
+      1,
+      0.13846
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 12,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 13,
+    "target": [
+      0.19038,
+      0.11385,
+      0.60962,
+      0.06461
+    ],
+    "field": [
+      0.1921875,
+      0.1175,
+      0.578125,
+      0.05625
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.0,
+      0.11481,
+      1.0,
+      0.08148
+    ],
+    "spatial_panel": [
+      0.13981,
+      0.08981,
+      0.68333,
+      0.10741
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 14,
+    "target": [
+      0.25,
+      0.06769,
+      0.5,
+      0.08
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.36484375,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.22583,
+      0.06556,
+      0.48,
+      0.083
+    ],
+    "spatial_panel": [
+      0.275,
+      0.062,
+      0.45,
+      0.08
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 15,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.0,
+      0.0,
+      1.0,
+      0.31
+    ],
+    "spatial_panel": [
+      0.0638,
+      0.05259,
+      0.63,
+      0.26
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 16,
+    "target": [
+      0,
+      0.08308,
+      1,
+      0.23692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 17,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 18,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 19,
+    "target": [
+      0,
+      0.68308,
+      1,
+      0.31692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 20,
+    "target": [
+      0,
+      0,
+      1,
+      0.04923
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 21,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 22,
+    "target": [
+      0,
+      0.77231,
+      1,
+      0.22769
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 23,
+    "target": [
+      0.23654,
+      0.13538,
+      0.52692,
+      0.45847
+    ],
+    "field": [
+      0.240625,
+      0.14,
+      0.43984375,
+      0.05625
+    ],
+    "result": [
+      0.253125,
+      0.24875,
+      0.49375,
+      0.31
+    ],
+    "read": true,
+    "detector_panel": [
+      0.23958,
+      0.13889,
+      0.52431,
+      0.45556
+    ],
+    "spatial_panel": [
+      0.23958,
+      0.13889,
+      0.52431,
+      0.45556
+    ],
+    "same_detector": true,
+    "same_detector_items": true,
+    "same_spatial": true,
+    "same_spatial_items": true,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": true
+  },
+  {
+    "sample": 24,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 25,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 26,
+    "target": [
+      0,
+      0,
+      1,
+      0.03692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 27,
+    "target": [
+      0,
+      0.04,
+      1,
+      0.15077
+    ],
+    "field": [
+      0.3125,
+      0.085,
+      0.375,
+      0.06
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": [
+      0.0,
+      0.04074,
+      1.0,
+      0.14815
+    ],
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 28,
+    "target": [
+      0.64808,
+      0,
+      0.35192,
+      1
+    ],
+    "field": [
+      0.6671875,
+      0.13625,
+      0.3140625,
+      0.05625
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.64351,
+      0.11419,
+      0.35649,
+      0.701
+    ],
+    "spatial_panel": [
+      0.6493,
+      0.11604,
+      0.3507,
+      0.701
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 29,
+    "target": [
+      0.625,
+      0.62769,
+      0.34423,
+      0.32308
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 30,
+    "target": [
+      0,
+      0.16615,
+      1,
+      0.31077
+    ],
+    "field": [
+      0.08359375,
+      0.26375,
+      0.83359375,
+      0.055
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 31,
+    "target": [
+      0,
+      0.91077,
+      1,
+      0.08923
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 32,
+    "target": [
+      0,
+      0.13846,
+      1,
+      0.70769
+    ],
+    "field": [
+      0.28359375,
+      0.2675,
+      0.43203125,
+      0.06125
+    ],
+    "result": [
+      0.72421875,
+      0.50125,
+      0.24296875,
+      0.0975
+    ],
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 33,
+    "target": [
+      0,
+      0,
+      1,
+      0.19385
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.61226,
+      0.229,
+      0.38774,
+      0.701
+    ],
+    "spatial_panel": null,
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 34,
+    "target": [
+      0,
+      0.06769,
+      1,
+      0.07077
+    ],
+    "field": [
+      0.0484375,
+      0.07375,
+      0.903125,
+      0.05625
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 35,
+    "target": [
+      0.25,
+      0.12,
+      0.5,
+      0.37231
+    ],
+    "field": [
+      0.28515625,
+      0.13875,
+      0.4078125,
+      0.05
+    ],
+    "result": [
+      0.26328125,
+      0.2675,
+      0.4734375,
+      0.1525
+    ],
+    "read": true,
+    "detector_panel": [
+      0.28,
+      0.15,
+      0.44,
+      0.32
+    ],
+    "spatial_panel": [
+      0.205,
+      0.075,
+      0.59,
+      0.62
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 36,
+    "target": [
+      0.025,
+      0.73846,
+      0.95,
+      0.22154
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.48241,
+      0.05093,
+      0.42523,
+      0.10185
+    ],
+    "spatial_panel": null,
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 37,
+    "target": [
+      0.01154,
+      0.58769,
+      0.29423,
+      0.39385
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 38,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 39,
+    "target": [
+      0.25,
+      0.18769,
+      0.5,
+      0.50154
+    ],
+    "field": [
+      0.28203125,
+      0.205,
+      0.4203125,
+      0.035
+    ],
+    "result": [
+      0.25703125,
+      0.2675,
+      0.4859375,
+      0.365
+    ],
+    "read": true,
+    "detector_panel": [
+      0.22569,
+      0.16604,
+      0.54863,
+      0.701
+    ],
+    "spatial_panel": [
+      0.25,
+      0.18889,
+      0.5,
+      0.5
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 40,
+    "target": [
+      0.26538,
+      0.12,
+      0.46924,
+      0.08615
+    ],
+    "field": [
+      0.2671875,
+      0.1225,
+      0.465625,
+      0.07875
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.26736,
+      0.12222,
+      0.46875,
+      0.08333
+    ],
+    "spatial_panel": [
+      0.26736,
+      0.12222,
+      0.46875,
+      0.08333
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 41,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 42,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 43,
+    "target": [
+      0,
+      0.13846,
+      1,
+      0.09846
+    ],
+    "field": [
+      0.01875,
+      0.1525,
+      0.928125,
+      0.055
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.00208,
+      0.1287,
+      0.99792,
+      0.10185
+    ],
+    "spatial_panel": [
+      0.0,
+      0.15,
+      1.0,
+      0.08704
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 44,
+    "target": [
+      0,
+      0.76308,
+      1,
+      0.23692
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 45,
+    "target": [
+      0.25,
+      0.06769,
+      0.5,
+      0.12923
+    ],
+    "field": [
+      0.26015625,
+      0.08375,
+      0.359375,
+      0.045
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": [
+      0.25,
+      0.07222,
+      0.5,
+      0.12778
+    ],
+    "spatial_panel": [
+      0.28,
+      0.075,
+      0.44,
+      0.16
+    ],
+    "same_detector": true,
+    "same_detector_items": false,
+    "same_spatial": true,
+    "same_spatial_items": false,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 46,
+    "target": null,
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 47,
+    "target": [
+      0.75385,
+      0.47077,
+      0.23461,
+      0.51077
+    ],
+    "field": null,
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 48,
+    "target": [
+      0,
+      0.12615,
+      1,
+      0.60923
+    ],
+    "field": [
+      0.2984375,
+      0.14625,
+      0.49453125,
+      0.07
+    ],
+    "result": [
+      0.3125,
+      0.30375,
+      0.5625,
+      0.245
+    ],
+    "read": true,
+    "detector_panel": [
+      0.02,
+      0.075,
+      0.96,
+      0.83
+    ],
+    "spatial_panel": [
+      0.0,
+      0.05,
+      1.0,
+      0.74444
+    ],
+    "same_detector": true,
+    "same_detector_items": true,
+    "same_spatial": true,
+    "same_spatial_items": true,
+    "off_detector": true,
+    "off_detector_items": false,
+    "off_spatial": true,
+    "off_spatial_items": true
+  },
+  {
+    "sample": 49,
+    "target": [
+      0.25,
+      0.01846,
+      0.5,
+      0.04923
+    ],
+    "field": [
+      0.28125,
+      0.02125,
+      0.35234375,
+      0.04
+    ],
+    "result": null,
+    "read": true,
+    "detector_panel": null,
+    "spatial_panel": null,
+    "same_detector": false,
+    "same_detector_items": false,
+    "same_spatial": false,
+    "same_spatial_items": false,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  },
+  {
+    "sample": 50,
+    "target": [
+      0,
+      0.12,
+      1,
+      0.73538
+    ],
+    "field": [
+      0.046875,
+      0.15625,
+      0.90625,
+      0.0625
+    ],
+    "result": [
+      0.2734375,
+      0.3725,
+      0.6796875,
+      0.40625
+    ],
+    "read": true,
+    "detector_panel": [
+      0.205,
+      0.15,
+      0.59,
+      0.83
+    ],
+    "spatial_panel": [
+      0.02,
+      0.15,
+      0.96,
+      0.83
+    ],
+    "same_detector": true,
+    "same_detector_items": true,
+    "same_spatial": true,
+    "same_spatial_items": true,
+    "off_detector": false,
+    "off_detector_items": false,
+    "off_spatial": false,
+    "off_spatial_items": false
+  }
+]

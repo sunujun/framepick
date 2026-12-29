@@ -1,0 +1,297 @@
+[
+  {
+    "id": "busan-stores",
+    "category": "async",
+    "project": "미슐당",
+    "title": "부산 매장 선택 후 대연본점 확인",
+    "goal": "Click 부산 in the region bar. The loaded store list should include 미슐당 대연본점.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/rukka0808/misuldang_page/commit/e960d31bfb068ccbbbe4b4bdd08c6ce7b3356243",
+    "versions": [
+      {
+        "version": "68f2c2fa19d0b30a46589e7d36cd32870f901107",
+        "url": "http://127.0.0.1:5860/misuldang_page/stores.html"
+      },
+      {
+        "version": "e960d31bfb068ccbbbe4b4bdd08c6ce7b3356243",
+        "url": "http://127.0.0.1:5861/misuldang_page/stores.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-region=\"부산\"]"
+      }
+    ]
+  },
+  {
+    "id": "exam-topics",
+    "category": "async",
+    "project": "iPAS 備考系統",
+    "title": "기계학습 과목의 출제 빈도 상위 주제 표시",
+    "goal": "Click 科目三 機器學習. When the topics load, the TOP 20 list should include 特徵工程 Feature Engineering.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/sorryxx18/ipas-study/commit/84cd19c96bcda1052fd66fbcc3607ce58d25f996",
+    "versions": [
+      {
+        "version": "1208f3b9114c16281e927fd6da62304ff553c43f",
+        "url": "http://127.0.0.1:5862/ipas-study/docs/exam-emphasis.html"
+      },
+      {
+        "version": "84cd19c96bcda1052fd66fbcc3607ce58d25f996",
+        "url": "http://127.0.0.1:5863/ipas-study/docs/exam-emphasis.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#s3Btn"
+      }
+    ]
+  },
+  {
+    "id": "repository-lookup",
+    "category": "async",
+    "project": "RepoHunter",
+    "title": "저장소 이름으로 검색한 결과 표시",
+    "goal": "Type microsoft in the repository search field. The results should show microsoft/PowerToys.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/smartnfe/repohunter/commit/758243d9e94444e0bfe63dbc2376e552674811e9",
+    "versions": [
+      {
+        "version": "c1494a022a6d937a5c8158ab4fc26b80ff93b454",
+        "url": "http://127.0.0.1:5864/repohunter/"
+      },
+      {
+        "version": "758243d9e94444e0bfe63dbc2376e552674811e9",
+        "url": "http://127.0.0.1:5865/repohunter/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#search",
+        "value": "microsoft"
+      }
+    ]
+  },
+  {
+    "id": "match-centre",
+    "category": "async",
+    "project": "Match Centre",
+    "title": "대회명과 진행 단계 불러오기",
+    "goal": "Wait one second for the tournament data to load. The heading should read MINDTICKLE FIFA CHAMPIONSHIP 2026 and the subtitle should read Group Stage – Knockouts – Final.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/goofy-aah-vy/fifa-ps5-championship-2026/commit/41ea12501badf0591811a17ea4139db75f2ba0dc",
+    "versions": [
+      {
+        "version": "d7371aacc1a94f39b675f53214e62d4042253466",
+        "url": "http://127.0.0.1:5866/fifa-ps5-championship-2026/public/index.html"
+      },
+      {
+        "version": "41ea12501badf0591811a17ea4139db75f2ba0dc",
+        "url": "http://127.0.0.1:5867/fifa-ps5-championship-2026/public/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "1000"
+      }
+    ]
+  },
+  {
+    "id": "study-progress",
+    "category": "async",
+    "project": "错题管理智能体",
+    "title": "문제 데이터가 로드된 뒤 복습과 완료 수치 확인",
+    "goal": "Wait one second for the study data to load. The 待攻克 counter should show 329 and 已掌握 should show 9.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/00717joker/cuoti/commit/3f5bce61d35af69782863a5f562be730448569a2",
+    "versions": [
+      {
+        "version": "bc59e9161b68907ea607d4d64fb5a1143812e9ed",
+        "url": "http://127.0.0.1:5868/cuoti/netlify/index.html"
+      },
+      {
+        "version": "3f5bce61d35af69782863a5f562be730448569a2",
+        "url": "http://127.0.0.1:5869/cuoti/netlify/index.html"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "1000"
+      }
+    ]
+  },
+  {
+    "id": "core-skills",
+    "category": "async",
+    "project": "Diogo Silva Portfolio",
+    "title": "기본 목록 대신 실제 기술 목록 불러오기",
+    "goal": "Wait one second for the skills to load. The Core Competencies section should show SQL and Pandas.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/diogo-costa-silva/webfolio-v1-vanilla/commit/0be951a7554c5704b8261c7c4ac4a0d944a4cc4d",
+    "versions": [
+      {
+        "version": "8e97ae1a29233292831bcc3db8433b97f9a23075",
+        "url": "http://127.0.0.1:5870/webfolio-v1-vanilla/"
+      },
+      {
+        "version": "0be951a7554c5704b8261c7c4ac4a0d944a4cc4d",
+        "url": "http://127.0.0.1:5871/webfolio-v1-vanilla/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "1000"
+      }
+    ]
+  },
+  {
+    "id": "spectrum-intro",
+    "category": "async",
+    "project": "SPECTRUM KCT Business School",
+    "title": "학교 소개 화면에서 로딩 레이어 사라짐",
+    "goal": "Wait six seconds. The loading overlay should disappear and the SPECTRUM page heading should be visible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/maxieee/Spectrum-KCTBS/commit/1f481f27cefa7a6607084be21dd0e8ee6853f34a",
+    "versions": [
+      {
+        "version": "bf18ce93b923205a1d53c92abfeecd3f77058457",
+        "url": "http://127.0.0.1:5872/"
+      },
+      {
+        "version": "1f481f27cefa7a6607084be21dd0e8ee6853f34a",
+        "url": "http://127.0.0.1:5873/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "6000"
+      }
+    ]
+  },
+  {
+    "id": "collection-intro",
+    "category": "async",
+    "project": "1866 — Les Carnets du Sous-Sol",
+    "title": "상품 소개 화면이 로딩 화면을 벗어나는지 확인",
+    "goal": "Wait six seconds. The loading screen should disappear and the heading The Crime Is Within should be visible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Rafikhsn91-ui/1866/commit/ef13f3bce5966e104a74ec385fd681ff6a234fbf",
+    "versions": [
+      {
+        "version": "2bd916b2a7a01189695eeaa74ee036d6959f1f22",
+        "url": "http://127.0.0.1:5874/"
+      },
+      {
+        "version": "ef13f3bce5966e104a74ec385fd681ff6a234fbf",
+        "url": "http://127.0.0.1:5875/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "6000"
+      }
+    ]
+  },
+  {
+    "id": "shop-upgrades",
+    "category": "async",
+    "project": "CookieClicker",
+    "title": "상점 업그레이드 항목과 가격 표시",
+    "goal": "Wait one second for the shop to load. The Curseur upgrade should be listed at 15 cookies.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/marianmourlam/CookieClicker/commit/a235e19cc7d7bb680091427ede2dd7ff206132ac",
+    "versions": [
+      {
+        "version": "823a367db8b50748ebc3aabdc5a15a15459c0a84",
+        "url": "http://127.0.0.1:5876/CookieClicker/"
+      },
+      {
+        "version": "a235e19cc7d7bb680091427ede2dd7ff206132ac",
+        "url": "http://127.0.0.1:5877/CookieClicker/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "1000"
+      }
+    ]
+  },
+  {
+    "id": "property-broker",
+    "category": "async",
+    "project": "Walmart Realty",
+    "title": "일리노이주 스털링 매물의 담당 중개 업체 표시",
+    "goal": "Open View details for Development Land - Sterling, IL. Once the broker information loads, Broker Contact should show Pace Properties.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/WalmartRealty/Walmart-Realty/commit/b72e46f298c89e5263ad3c471adaa955f7b2b853",
+    "versions": [
+      {
+        "version": "3053b28abf67bd653ff4b7adf445a2ad43031530",
+        "url": "http://127.0.0.1:5878/Walmart-Realty/"
+      },
+      {
+        "version": "b72e46f298c89e5263ad3c471adaa955f7b2b853",
+        "url": "http://127.0.0.1:5879/Walmart-Realty/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "article.property-card[aria-label=\"View details for Development Land - Sterling, IL\"]"
+      }
+    ]
+  },
+  {
+    "id": "paused-reset",
+    "category": "data",
+    "project": "TaskFlow Cronómetro",
+    "title": "스톱워치 일시 정지 후 초기화 버튼 유지",
+    "goal": "Click Iniciar cronómetro, wait one second, then click Iniciar cronómetro again to pause. The Reiniciar cronómetro button should remain visible.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/emiliolangarica-maker/crown/commit/1b8429768d7deb15a74d4ec3bdfa237c51dc08a0",
+    "versions": [
+      {
+        "version": "369ca42def08378c7b9d76452d08c84cf2bfad29",
+        "url": "http://127.0.0.1:5880/"
+      },
+      {
+        "version": "1b8429768d7deb15a74d4ec3bdfa237c51dc08a0",
+        "url": "http://127.0.0.1:5881/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#start-stopwatch"
+      },
+      {
+        "action": "wait",
+        "value": "1000"
+      },
+      {
+        "action": "click",
+        "selector": "#start-stopwatch"
+      }
+    ]
+  }
+]

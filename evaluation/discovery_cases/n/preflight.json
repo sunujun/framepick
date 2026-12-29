@@ -1,0 +1,92 @@
+[
+  {
+    "group": "n",
+    "id": "studio-reverse",
+    "version": "6618b5e8b8324c0ece99ab356e10d14a1ad6d22f",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "메뉴 링크가 보임 · 마지막 링크에 초점 없음"
+  },
+  {
+    "group": "n",
+    "id": "studio-reverse",
+    "version": "2a73fa56a6a23347ef6b0d4ee9d39d790db4a014",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "메뉴 링크가 보임 · 마지막 링크에 초점"
+  },
+  {
+    "group": "n",
+    "id": "studio-projects",
+    "version": "6618b5e8b8324c0ece99ab356e10d14a1ad6d22f",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"02 Work\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "n",
+    "id": "studio-projects",
+    "version": "2a73fa56a6a23347ef6b0d4ee9d39d790db4a014",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"02 Work\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "n",
+    "id": "courses-escape",
+    "version": "9d2cffe0fdc7a94ce929111da34de5388b7b92ab",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "메뉴 링크가 보임 · 여는 버튼에 초점"
+  },
+  {
+    "group": "n",
+    "id": "courses-escape",
+    "version": "66b7ea2acf44432f4fd8ce54a4af9aaa7a382737",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 여는 버튼에 초점"
+  },
+  {
+    "group": "n",
+    "id": "courses-calendar",
+    "version": "9d2cffe0fdc7a94ce929111da34de5388b7b92ab",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Programs & Events\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  },
+  {
+    "group": "n",
+    "id": "courses-calendar",
+    "version": "66b7ea2acf44432f4fd8ce54a4af9aaa7a382737",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Programs & Events\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목 확인"
+  }
+]

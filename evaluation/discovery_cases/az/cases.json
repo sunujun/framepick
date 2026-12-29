@@ -1,0 +1,304 @@
+[
+  {
+    "id": "az-explorer",
+    "category": "filter",
+    "project": "FPL Points Dashboard",
+    "title": "선수 검색 결과가 없을 때 안내 표시",
+    "goal": "Open Player Explorer. Type \"MissingPlayer\" in Player name. The table should show \"No players match these filters.\" with no player rows.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/chuongt1311-droid/fpl-points-framework/commit/8b884f6379f23605dae8c0bb0eb064272dddd0e1",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5830/dashboard/index.html",
+        "version": "827adc8012fa039cf6762b2b1c86ccf1c9cdd223"
+      },
+      {
+        "url": "http://127.0.0.1:5831/dashboard/index.html",
+        "version": "8b884f6379f23605dae8c0bb0eb064272dddd0e1"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-view=explorer]"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-search",
+        "value": "MissingPlayer"
+      }
+    ]
+  },
+  {
+    "id": "az-writing",
+    "category": "filter",
+    "project": "Joe Freedman Writing",
+    "title": "글 목록에서 시 작품만 표시",
+    "goal": "Click Poetry in the writing filters. Only the five Poetry cards should remain visible.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/joefreedmanportfolio/joefreedmanportfolio.github.io/commit/c7b0a7f7df1863b165fa76f890308b41cda84ffc",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5832/writing/index.html",
+        "version": "46285882dffdf841d129363861dd9b24b53dd638"
+      },
+      {
+        "url": "http://127.0.0.1:5833/writing/index.html",
+        "version": "c7b0a7f7df1863b165fa76f890308b41cda84ffc"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-f=\"Poetry\"]"
+      }
+    ]
+  },
+  {
+    "id": "az-footwear",
+    "category": "filter",
+    "project": "FestiveCart",
+    "title": "상품 카테고리에서 신발만 조회",
+    "goal": "Choose the Footwear category card. The product grid should show only two Footwear products.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/aacho04/festivecart/commit/c81d4143a493d414602919efa29fe47ea486c549",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5834/",
+        "version": "16e0365844614b2d6d57a68f65ebf582a42a20e9"
+      },
+      {
+        "url": "http://127.0.0.1:5835/",
+        "version": "c81d4143a493d414602919efa29fe47ea486c549"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".cat-card[aria-label$=\"Footwear\"]"
+      }
+    ]
+  },
+  {
+    "id": "az-resources",
+    "category": "filter",
+    "project": "Penn Carey Law AI Resources",
+    "title": "검색 결과에 읽기 쉬운 탭 이름 표시",
+    "goal": "Click Search this site, then enter \"Prompt Injection\". Both results should display the section name \"Agentic AI\" with a space between the two words.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/pennai-law/penn-law-ai-resources/commit/bdcd8318dd37cf219e5cb0c5c5ebfcc6c79b8f2b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5836/",
+        "version": "c23bc918eb587e017a3182c76236f72c26e04006"
+      },
+      {
+        "url": "http://127.0.0.1:5837/",
+        "version": "bdcd8318dd37cf219e5cb0c5c5ebfcc6c79b8f2b"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".header-search"
+      },
+      {
+        "action": "fill",
+        "selector": "#search-input",
+        "value": "Prompt Injection"
+      }
+    ]
+  },
+  {
+    "id": "az-portfolio",
+    "category": "filter",
+    "project": "Hamza Shabbir",
+    "title": "분류별 작품을 모두 표시하면 더 보기 버튼 숨기기",
+    "goal": "Click Websites in the portfolio filters. Three website projects should be visible and the Load more projects button should disappear.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/mhamzase/mhamzase.github.io/commit/9e6cd68ef5a9f7ea230617ba11ae5c7abc5d0c64",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5838/#portfolio-filters",
+        "version": "5821ecec80d48f6567b5ad21c8fc586db1c351c1"
+      },
+      {
+        "url": "http://127.0.0.1:5839/#portfolio-filters",
+        "version": "9e6cd68ef5a9f7ea230617ba11ae5c7abc5d0c64"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-filter=website]"
+      }
+    ]
+  },
+  {
+    "id": "az-seoul",
+    "category": "filter",
+    "project": "Seoul Girl’s Edit",
+    "title": "식품에 속한 글과 예고 카드만 표시",
+    "goal": "Choose Food in the Browse filters. Only two cards should remain, the Korean pantry staples article and the convenience-store ramen preview.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/leehee-dotcom/morangie/commit/c1384408909ef1b7c3d06fc22b7e750b18c5597d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5840/",
+        "version": "112558223ad71aad3d11230ab6e36065b90e4800"
+      },
+      {
+        "url": "http://127.0.0.1:5841/",
+        "version": "c1384408909ef1b7c3d06fc22b7e750b18c5597d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-filter=food]"
+      }
+    ]
+  },
+  {
+    "id": "az-topics",
+    "category": "filter",
+    "project": "Casino of the World Blog",
+    "title": "주제를 선택해도 나머지 분류 버튼 유지",
+    "goal": "Click SLOTS above the blog posts. All ten category buttons should remain visible and the list should contain only the three Slots posts.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/strazdo55/casinooftheworld/commit/7ab7088ec4751aa1033c41c9468719a7fc11478e",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5842/blog/index.html",
+        "version": "d89c015dbca9b531ca17f186cbd6ae96244ee928"
+      },
+      {
+        "url": "http://127.0.0.1:5843/blog/index.html",
+        "version": "7ab7088ec4751aa1033c41c9468719a7fc11478e"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-category=slots]"
+      }
+    ]
+  },
+  {
+    "id": "az-tools",
+    "category": "filter",
+    "project": "AzhAI",
+    "title": "도구 검색 결과 카드가 투명하게 남는 문제",
+    "goal": "Enter \"Word Counter\" in Search tools. Only the Word Counter card should be visible in the results.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/faizulhasson5-sudo/azhai/commit/d8d81cf6a87247582d1ea297a789d6045636d25f",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5844/",
+        "version": "780a4af15d30f50359010864c5da4ae072d06879"
+      },
+      {
+        "url": "http://127.0.0.1:5845/",
+        "version": "d8d81cf6a87247582d1ea297a789d6045636d25f"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#heroSearch",
+        "value": "Word Counter"
+      }
+    ]
+  },
+  {
+    "id": "az-guides",
+    "category": "filter",
+    "project": "AWS DE Study Library",
+    "title": "분야 선택 후 학습 가이드 검색",
+    "goal": "Select APIs & agentic AI, then type \"Mastery\" in Search guides. API Mastery Track should be the only visible guide.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/sai-kumar-reddy-korsapati/aws-de/commit/eb49a9fb354de4972ae51c29b32afd981285b8c2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5846/",
+        "version": "6530db1bea8ca88a9cac46d6da81b3268d363b61"
+      },
+      {
+        "url": "http://127.0.0.1:5847/",
+        "version": "eb49a9fb354de4972ae51c29b32afd981285b8c2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-f=ai]"
+      },
+      {
+        "action": "fill",
+        "selector": "#q",
+        "value": "Mastery"
+      }
+    ]
+  },
+  {
+    "id": "az-fabrics",
+    "category": "filter",
+    "project": "New India Expert Tailoring",
+    "title": "여러 용도로 분류된 리넨 원단 찾기",
+    "goal": "Select Linen in the fabric filters. Only Premium Linen and Linen–Cotton Blend should be visible in the fabric grid.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/ranjithvettayan/new-india-expert-tailoring/commit/2d5c2bcf2c4593cd57caa1d7c67437d52ba2a7bb",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5848/fabrics.html",
+        "version": "be65bf25f0729c290888a34f7cbb66cfba35c963"
+      },
+      {
+        "url": "http://127.0.0.1:5849/fabrics.html",
+        "version": "2d5c2bcf2c4593cd57caa1d7c67437d52ba2a7bb"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-filter=linen]"
+      }
+    ]
+  },
+  {
+    "id": "az-batteries",
+    "category": "filter",
+    "project": "TOP Supplies & Infrastructures",
+    "title": "배터리 품목만 제품 목록에 표시",
+    "goal": "Select Batteries in the product catalog. Only the two battery products, Industrial Batteries and Generator Starter Batteries, should be visible.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/saintjulienwidemayeur-max/top-supplies/commit/cd49dd46495248631e2135c1cda05475302fc8a4",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5850/products.html",
+        "version": "04abb698c75df36a4eb54d68e9bff1768292cfa9"
+      },
+      {
+        "url": "http://127.0.0.1:5851/products.html",
+        "version": "cd49dd46495248631e2135c1cda05475302fc8a4"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-cat=bat]"
+      }
+    ]
+  }
+]

@@ -1,0 +1,872 @@
+[
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 1,
+    "target": [
+      0.71538,
+      0.12615,
+      0.23462,
+      0.06154
+    ],
+    "center": [
+      0.8328125,
+      0.1575
+    ],
+    "pixel_crop": [
+      0.0,
+      0.09155555555555556,
+      1.0,
+      0.6602962962962964
+    ],
+    "detector_crop": [
+      0.0,
+      0.09155555555555556,
+      1.0,
+      0.6602962962962964
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 2,
+    "target": [
+      0,
+      0.06462,
+      1,
+      0.14461
+    ],
+    "center": [
+      0.47343749999999996,
+      0.13625
+    ],
+    "pixel_crop": [
+      0.0,
+      0.06918518513071892,
+      1.0,
+      0.21599999999999997
+    ],
+    "detector_crop": [
+      0.205,
+      0.075,
+      0.59,
+      0.16
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 3,
+    "target": [
+      0.63654,
+      0.83385,
+      0.35192,
+      0.14769
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 4,
+    "target": [
+      0.25,
+      0.01231,
+      0.50192,
+      0.04923
+    ],
+    "center": [
+      0.457421875,
+      0.036250000000000004
+    ],
+    "pixel_crop": null,
+    "detector_crop": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 5,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 6,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 7,
+    "target": [
+      0.73654,
+      0.46462,
+      0.25192,
+      0.51384
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 8,
+    "target": [
+      0.68269,
+      0.05231,
+      0.30193,
+      0.05846
+    ],
+    "center": [
+      0.8203125,
+      0.08
+    ],
+    "pixel_crop": [
+      0.0,
+      0.013777777777777778,
+      1.0,
+      0.9862222222222222
+    ],
+    "detector_crop": [
+      0.12,
+      0.075,
+      0.76,
+      0.62
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 9,
+    "target": [
+      0.25,
+      0.06769,
+      0.5,
+      0.07693
+    ],
+    "center": [
+      0.43984375,
+      0.10625000000000001
+    ],
+    "pixel_crop": [
+      0.25,
+      0.06481481481481481,
+      0.5,
+      0.08333333333333333
+    ],
+    "detector_crop": [
+      0.22583,
+      0.06556,
+      0.48,
+      0.083
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": true,
+    "sample": 10,
+    "target": [
+      0.00577,
+      0.14154,
+      0.98846,
+      0.64
+    ],
+    "center": [
+      0.5,
+      0.215
+    ],
+    "pixel_crop": [
+      0.0,
+      0.15066666657407407,
+      1.0,
+      0.8493333334259259
+    ],
+    "detector_crop": [
+      0.0,
+      0.15066666657407407,
+      1.0,
+      0.8493333334259259
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 11,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 12,
+    "target": [
+      0.28077,
+      0.10154,
+      0.43846,
+      0.16
+    ],
+    "center": [
+      0.509375,
+      0.135
+    ],
+    "pixel_crop": [
+      0.28125,
+      0.09814814814814815,
+      0.4375,
+      0.16666666666666666
+    ],
+    "detector_crop": [
+      0.28125,
+      0.10556,
+      0.4375,
+      0.15556
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 13,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": true,
+    "sample": 14,
+    "target": [
+      0.03462,
+      0.78769,
+      0.77692,
+      0.17231
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 15,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 16,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": true,
+    "sample": 17,
+    "target": [
+      0.2,
+      0.03077,
+      0.6,
+      0.07692
+    ],
+    "center": [
+      0.518359375,
+      0.06875
+    ],
+    "pixel_crop": null,
+    "detector_crop": [
+      0.20139,
+      0.03333,
+      0.60069,
+      0.07778
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 18,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 19,
+    "target": [
+      0,
+      0.92923,
+      1,
+      0.07077
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": true,
+    "sample": 20,
+    "target": [
+      0.23654,
+      0.09846,
+      0.52692,
+      0.19385
+    ],
+    "center": [
+      0.465234375,
+      0.1325
+    ],
+    "pixel_crop": null,
+    "detector_crop": [
+      0.205,
+      0.075,
+      0.59,
+      0.62
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 21,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 22,
+    "target": [
+      0,
+      0.92615,
+      1,
+      0.07385
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 23,
+    "target": [
+      0.20192,
+      0.18462,
+      0.59616,
+      0.26153
+    ],
+    "center": [
+      0.4703125,
+      0.26625
+    ],
+    "pixel_crop": null,
+    "detector_crop": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 24,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 25,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 26,
+    "target": [
+      0.1,
+      0.87077,
+      0.8,
+      0.12923
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 27,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 28,
+    "target": [
+      0.63654,
+      0.83077,
+      0.35192,
+      0.15077
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 29,
+    "target": [
+      0,
+      0,
+      1,
+      0.08923
+    ],
+    "center": [
+      0.52265625,
+      0.04375
+    ],
+    "pixel_crop": null,
+    "detector_crop": null
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 30,
+    "target": [
+      0,
+      0.70462,
+      0.35962,
+      0.29538
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 31,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 32,
+    "target": [
+      0.69615,
+      0,
+      0.30385,
+      1
+    ],
+    "center": [
+      0.84765625,
+      0.11875
+    ],
+    "pixel_crop": [
+      0.0,
+      0.03537037035256409,
+      1.0,
+      0.648703703696485
+    ],
+    "detector_crop": [
+      0.45,
+      0.0,
+      0.55,
+      1.0
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 33,
+    "target": [
+      0,
+      0.07692,
+      1,
+      0.26462
+    ],
+    "center": [
+      0.220703125,
+      0.15250000000000002
+    ],
+    "pixel_crop": [
+      0.0,
+      0.08770370365497071,
+      1.0,
+      0.25303703708577
+    ],
+    "detector_crop": [
+      0.02,
+      0.075,
+      0.96,
+      0.32
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 34,
+    "target": [
+      0,
+      0,
+      1,
+      0.04615
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 35,
+    "target": [
+      0,
+      0.27077,
+      1,
+      0.14461
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 36,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 37,
+    "target": [
+      0,
+      0.88615,
+      1,
+      0.11385
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 38,
+    "target": [
+      0,
+      0.15077,
+      1,
+      0.79077
+    ],
+    "center": [
+      0.5,
+      0.23
+    ],
+    "pixel_crop": [
+      0.0,
+      0.16845321012763204,
+      1.0,
+      0.21599999999999997
+    ],
+    "detector_crop": [
+      0.0,
+      0.16845321012763204,
+      1.0,
+      0.21599999999999997
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 39,
+    "target": [
+      0.53654,
+      0.05231,
+      0.44038,
+      0.08615
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 40,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": true,
+    "off_pixel": false,
+    "off_detector": true,
+    "sample": 41,
+    "target": [
+      0.25,
+      0.18769,
+      0.5,
+      0.12923
+    ],
+    "center": [
+      0.460546875,
+      0.22249999999999998
+    ],
+    "pixel_crop": null,
+    "detector_crop": [
+      0.22236,
+      0.18222,
+      0.48,
+      0.26
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 42,
+    "target": [
+      0.15,
+      0.08,
+      0.7,
+      0.79077
+    ],
+    "center": [
+      0.509375,
+      0.11125
+    ],
+    "pixel_crop": null,
+    "detector_crop": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 43,
+    "target": null
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 44,
+    "target": [
+      0.625,
+      0,
+      0.375,
+      1
+    ],
+    "center": [
+      0.818359375,
+      0.037500000000000006
+    ],
+    "pixel_crop": [
+      0.625,
+      0.0,
+      0.375,
+      1.0
+    ],
+    "detector_crop": [
+      0.625,
+      0.0,
+      0.375,
+      1.0
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 45,
+    "target": [
+      0,
+      0.94154,
+      1,
+      0.05846
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": true,
+    "same_detector": true,
+    "off_pixel": true,
+    "off_detector": true,
+    "sample": 46,
+    "target": [
+      0.275,
+      0.15077,
+      0.45,
+      0.05846
+    ],
+    "center": [
+      0.5,
+      0.18
+    ],
+    "pixel_crop": [
+      0.27546296296296297,
+      0.14629629629629629,
+      0.44907407407407407,
+      0.06666666666666667
+    ],
+    "detector_crop": [
+      0.28,
+      0.075,
+      0.44,
+      0.16
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 47,
+    "target": [
+      0.00962,
+      0.79077,
+      0.48461,
+      0.19385
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 48,
+    "target": [
+      0.02885,
+      0.67692,
+      0.34423,
+      0.27385
+    ]
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 49,
+    "target": [
+      0,
+      0.10769,
+      1,
+      0.89231
+    ],
+    "center": [
+      0.55,
+      0.2725
+    ],
+    "pixel_crop": null,
+    "detector_crop": null
+  },
+  {
+    "read": true,
+    "same_pixel": false,
+    "same_detector": false,
+    "off_pixel": false,
+    "off_detector": false,
+    "sample": 50,
+    "target": [
+      0,
+      0.17231,
+      1,
+      0.07384
+    ],
+    "center": [
+      0.5,
+      0.20625
+    ],
+    "pixel_crop": null,
+    "detector_crop": null
+  }
+]

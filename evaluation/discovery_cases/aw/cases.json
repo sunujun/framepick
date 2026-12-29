@@ -1,0 +1,323 @@
+[
+  {
+    "id": "aw-pictogram",
+    "category": "filter",
+    "project": "Pictogram Kütüphanesi",
+    "title": "픽토그램 검색에서 일치하는 카드만 남기기",
+    "goal": "Type \"Kampanya\" in Pictogram ara. The gallery should show only the Kampanya card.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/metuyal/pictograms/commit/acb28fae1fff765d29c5064c1fea27d0e295302b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5730/",
+        "version": "645981242c7315f2e54eb0a7787963d5a139ba89"
+      },
+      {
+        "url": "http://127.0.0.1:5731/",
+        "version": "acb28fae1fff765d29c5064c1fea27d0e295302b"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#q",
+        "value": "Kampanya"
+      }
+    ]
+  },
+  {
+    "id": "aw-studio",
+    "category": "filter",
+    "project": "Studio Magico",
+    "title": "동물 색칠 도안만 표시",
+    "goal": "Open Colora, then select animali in the drawing gallery. Only the seven animal drawings should remain visible.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/MaraCDB/StudioMagico/commit/d13a1812df4f595283784520c69fdfb604870d9c",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5732/",
+        "version": "52da5d9494053cf2a2888ec7d710cf7689669c4e"
+      },
+      {
+        "url": "http://127.0.0.1:5733/",
+        "version": "d13a1812df4f595283784520c69fdfb604870d9c"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#path-colora"
+      },
+      {
+        "action": "click",
+        "selector": ".colora-filter[data-cat=animali]"
+      }
+    ]
+  },
+  {
+    "id": "aw-insider",
+    "category": "filter",
+    "project": "Insider Trading Tracker",
+    "title": "종목 검색에 기간 조건 함께 적용하기",
+    "goal": "Choose All in the date range, type \"IPWR\" in Ticker or company, then choose 7D. No trades should remain in the table and the message \"No trades match your filters.\" should appear.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/insideredgepro/insideredgepro.github.io/commit/fcf16bf258e6676d010910f5c705995b324d82b6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5734/",
+        "version": "bc147a9fdb3e978d06986b3ea0d73e94c2fd4afb"
+      },
+      {
+        "url": "http://127.0.0.1:5735/",
+        "version": "fcf16bf258e6676d010910f5c705995b324d82b6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "[data-range=all]"
+      },
+      {
+        "action": "fill",
+        "selector": "#search-input",
+        "value": "IPWR"
+      },
+      {
+        "action": "click",
+        "selector": "[data-range=\"7\"]"
+      }
+    ]
+  },
+  {
+    "id": "aw-gevix",
+    "category": "filter",
+    "project": "Gevix",
+    "title": "엔지니어링 주제의 글만 남기기",
+    "goal": "Click Engineering in the list of blog topics. Only the two Engineering articles, about React Native and Thirty days after launch, should remain visible.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/farhancc/gevix/commit/048ba1737ca447f0f49737c57d876a601aca9927",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5736/blog.html",
+        "version": "d15c84d133833303c92e4354d42b78cde50a252d"
+      },
+      {
+        "url": "http://127.0.0.1:5737/blog.html",
+        "version": "048ba1737ca447f0f49737c57d876a601aca9927"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".filters :nth-child(4)"
+      }
+    ]
+  },
+  {
+    "id": "aw-architecture",
+    "category": "filter",
+    "project": "Reshma Ghag",
+    "title": "이전 작품으로 이동해도 외관 분류 유지",
+    "goal": "Click Exterior Architecture, press Tab once, then press Enter to open the first project. Press ArrowLeft. The project viewer should still show the Exterior Architecture category.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/reshmaghag/reshmaghag.github.io/commit/3743caf889e2e5736aae3766560bf3586162d735",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5738/#filter-bar",
+        "version": "42f0392bcdb622fae3d285e4734fef5ee1e65300"
+      },
+      {
+        "url": "http://127.0.0.1:5739/#filter-bar",
+        "version": "3743caf889e2e5736aae3766560bf3586162d735"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".filter-chip[data-filter=exterior]"
+      },
+      {
+        "action": "press",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "value": "Enter"
+      },
+      {
+        "action": "press",
+        "value": "ArrowLeft"
+      }
+    ]
+  },
+  {
+    "id": "aw-store",
+    "category": "filter",
+    "project": "Abuzar Store",
+    "title": "알림창을 닫고 디자인 구독 상품만 조회",
+    "goal": "Dismiss the notice with Maybe Later, then click Design in the product categories. The product grid should show only the four Design Subscription cards.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/ABUZAR-alt/abuzar-storre/commit/79759cb3dd1882f3e2b4248ecc9ed261c342acb3",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5740/#products",
+        "version": "92a4f832a197413dc3fe8700a6706f356455ef72"
+      },
+      {
+        "url": "http://127.0.0.1:5741/#products",
+        "version": "79759cb3dd1882f3e2b4248ecc9ed261c342acb3"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".btn-later"
+      },
+      {
+        "action": "click",
+        "selector": ".cat-tab[onclick*=design]"
+      }
+    ]
+  },
+  {
+    "id": "aw-parks",
+    "category": "filter",
+    "project": "IXD Ontario Parks",
+    "title": "낚시 준비물 선택 시 빈 목록 방지",
+    "goal": "Click Fishing in the gear filters. Fishing should be the only gear section visible, and it should include Fishing rod & reel.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/Shokeent/IXD-Ontario-Parks/commit/19d2037578076aac5564d89c6bd6c13dd7c554b5",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5742/gear-list.html",
+        "version": "094aa03de537363b9e9f8d3d6512f92dbf415bff"
+      },
+      {
+        "url": "http://127.0.0.1:5743/gear-list.html",
+        "version": "19d2037578076aac5564d89c6bd6c13dd7c554b5"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".category-filters .filter-btn[data-category=fishing]"
+      }
+    ]
+  },
+  {
+    "id": "aw-hy",
+    "category": "filter",
+    "project": "H.Y. Portfolio",
+    "title": "에이전트로 제작한 응용 프로그램만 표시",
+    "goal": "Select 代理打造的應用 in the work filters. Only the four projects in that category should be visible in the portfolio grid.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/icegee1976/portfolio/commit/d9827b94af2a75c438f8a73da7ad052d1d427461",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5744/#work",
+        "version": "eb3f83215d7053072801fdcdaae75b55bcff84e5"
+      },
+      {
+        "url": "http://127.0.0.1:5745/#work",
+        "version": "d9827b94af2a75c438f8a73da7ad052d1d427461"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button.filter[data-cat=agent-apps]"
+      }
+    ]
+  },
+  {
+    "id": "aw-projects",
+    "category": "filter",
+    "project": "Code Projects",
+    "title": "게임 분류에서 체스 프로젝트 검색",
+    "goal": "Click Games and enter \"chess\" in Search projects. Async 3D Chess should be the only visible project.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/Worldtraveler247/code_projects/commit/e029da3735bed8cdd0d05f88a6da31c0282c559e",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5746/",
+        "version": "5db8a2644ffbcd7c7b46a7c7525f3a3a20207870"
+      },
+      {
+        "url": "http://127.0.0.1:5747/",
+        "version": "e029da3735bed8cdd0d05f88a6da31c0282c559e"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".filter-btn[data-filter=Games]"
+      },
+      {
+        "action": "fill",
+        "selector": "#card-search",
+        "value": "chess"
+      }
+    ]
+  },
+  {
+    "id": "aw-wind",
+    "category": "filter",
+    "project": "Wind",
+    "title": "데모 분류에 다른 추천 프로젝트가 남지 않는지 확인",
+    "goal": "Click 展示・Demo in the project filters. Only the three Demo projects should remain in the work grid.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/rock903400-byte/wind/commit/de541e611dbff8df35b8b1e4bfa7063439c9fa9f",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5748/#works",
+        "version": "f7754373b4275eb9dcda0985eea02050f766cb2f"
+      },
+      {
+        "url": "http://127.0.0.1:5749/#works",
+        "version": "de541e611dbff8df35b8b1e4bfa7063439c9fa9f"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".filter-btn[data-cat=demo]"
+      }
+    ]
+  },
+  {
+    "id": "aw-puzzles",
+    "category": "filter",
+    "project": "Malgordon",
+    "title": "여러 분류에 걸친 퍼즐 게임 표시",
+    "goal": "Select Puzzles in the product filters. The list should show only Shape Recall, Shape Rush and Bubble Bauble.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/Ragnahhhhrock/malgordon/commit/f40413cc27c68c84fe4fb4f7c5a198cafdf99cdb",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5750/products/index.html",
+        "version": "41adaa7415ef7123696d461390b48f21f9029bd0"
+      },
+      {
+        "url": "http://127.0.0.1:5751/products/index.html",
+        "version": "f40413cc27c68c84fe4fb4f7c5a198cafdf99cdb"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-filter=puzzles]"
+      }
+    ]
+  }
+]

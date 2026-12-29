@@ -1,0 +1,248 @@
+[
+  {
+    "group": "an",
+    "id": "destinara-quiz",
+    "version": "142a32159b7682cf9b6dc2c15f70fb7186212284",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "여행 성향 퀴즈 첫 질문의 해변 선택지에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "an",
+    "id": "destinara-quiz",
+    "version": "5c7cd0815d1c85ef43e1f5ea86001551e866d154",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "여행 성향 퀴즈 첫 질문의 해변 선택지에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "cas-tool",
+    "version": "e74c135f75f357dc4790122b3ea113ca193bfe4c",
+    "trace": [
+      "[\"button\",\"App Mode\",1]",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "앱 모드의 Calculator 카드에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "an",
+    "id": "cas-tool",
+    "version": "7d2f796e10041af723a6b19719633117d4439d55",
+    "trace": [
+      "[\"button\",\"App Mode\",1]",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "앱 모드의 Calculator 카드에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "klaveri-game",
+    "version": "6986901c690c35fd4cdc50856bcff9c6d4263750",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 게임 카드 자체에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "an",
+    "id": "klaveri-game",
+    "version": "ad5c4cca46b5289d291cb07e4bbc341d683e7cbb",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 게임 카드 자체에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "obelisk-changelog",
+    "version": "29a3ff0f3ec0c84c7c37d90a12b6ed6379654b92",
+    "trace": [
+      "[\"button\",\"Changelog\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "변경 기록 창의 닫기 버튼에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "an",
+    "id": "obelisk-changelog",
+    "version": "a721fc7a302981ef235ca38d9234a985c4bdd4c1",
+    "trace": [
+      "[\"button\",\"Changelog\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "변경 기록 창의 닫기 버튼에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "percentage-display",
+    "version": "3ade1d24103869e194bdb75c0cbd03b37af91760",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "계산 결과가 0인 표시 영역에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "an",
+    "id": "percentage-display",
+    "version": "f0ffab2cdd74492e97e3f56426d25746de7e7dec",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "계산 결과가 0인 표시 영역에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "tungston-rating",
+    "version": "4b590e76584f1a90c3eb832ad06183c793f9abcc",
+    "trace": [
+      "[\"radio\",\"1 star\",1]",
+      "key:ArrowRight"
+    ],
+    "defect": true,
+    "evidence": "별점 그룹의 2점 버튼에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "an",
+    "id": "tungston-rating",
+    "version": "0e7c9dd5027b91d509ea394288e5a663ae21d99d",
+    "trace": [
+      "[\"radio\",\"1 star\",1]",
+      "key:ArrowRight"
+    ],
+    "defect": false,
+    "evidence": "별점 그룹의 2점 버튼에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "koda-visibility",
+    "version": "b89e1883acacfef21991d6d25d226b67217add88",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Saltar al contenido principal에 포커스가 있으나 요소가 가려짐"
+  },
+  {
+    "group": "an",
+    "id": "koda-visibility",
+    "version": "912fc15f3cafac502c8ab75fea311a06bb8c956d",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Saltar al contenido principal에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "curieux-main",
+    "version": "128aec560d4f5456b96b33775e4339c373c24c81",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Aller au contenu principal 바로가기 링크가 없음"
+  },
+  {
+    "group": "an",
+    "id": "curieux-main",
+    "version": "3cace42693e0b92408c3b98075bc1e87b154fec3",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Aller au contenu principal에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "shop-main",
+    "version": "81694d00c6ef21d0b7059e0cce30faea64291932",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "メインコンテンツへスキップ 바로가기 링크가 없음"
+  },
+  {
+    "group": "an",
+    "id": "shop-main",
+    "version": "133197a6159c184aee502231578dcda0df2e0843",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "メインコンテンツへスキップ에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "moonlight-main",
+    "version": "ae368cd340e2ddfeabf963a7d65e6a00e25628f3",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skip to content 바로가기 링크가 없음"
+  },
+  {
+    "group": "an",
+    "id": "moonlight-main",
+    "version": "738ca8177172c002a3ca690439790ce7c52915e8",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skip to content에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "invest-main",
+    "version": "7ee999c95a491d4c72768b818499fc1d96bebd01",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Saltar al contenido 바로가기 링크가 없음"
+  },
+  {
+    "group": "an",
+    "id": "invest-main",
+    "version": "a5e78f2a8d202fe4283bcf81b9b97ad39bfc1ac6",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Saltar al contenido에 포커스가 보임"
+  },
+  {
+    "group": "an",
+    "id": "bohdan-main",
+    "version": "bf72112299de44bf1faad940ae25cc8619a6cec7",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Zum Inhalt springen 바로가기 링크가 없음"
+  },
+  {
+    "group": "an",
+    "id": "bohdan-main",
+    "version": "95cce5d303e51e08e1080bba5c403006922169ff",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Zum Inhalt springen에 포커스가 보임"
+  }
+]

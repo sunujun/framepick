@@ -1,0 +1,260 @@
+[
+  {
+    "group": "ah",
+    "id": "aventra-main",
+    "version": "9a25a23aaf1a310d2feac6848638842df689aa5e",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skip to main content에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "aventra-main",
+    "version": "7aa8669501ad48074332db53f7ab27434bac03cf",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skip to main content에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "kcg-content",
+    "version": "7e9b13213d6e70b64fe11d34bb6cdfaaa348bbdf",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "İçeriğe geç에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "kcg-content",
+    "version": "d26c16ee1835e96f7e47c05b2ac5c24172622c78",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "İçeriğe geç에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "givegrow-logo",
+    "version": "938115cf918039bb88cfa4a4ea96c51a35864112",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Give&Grow 로고에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "givegrow-logo",
+    "version": "85fe89cda7ea2de9acd28afdb0d2125c4dea02cb",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Give&Grow 로고에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "umliva-jump",
+    "version": "6393a80c0852be7ab7349ca18492db0ade582814",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Zum Inhalt springen에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "umliva-jump",
+    "version": "5fe08d03291ee8de59bee20882d3eb3fcb6f9356",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Zum Inhalt springen에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "santhosh-skip",
+    "version": "4c64e25fc2de5559968501de38d73ff3994a3772",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skip to content에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "santhosh-skip",
+    "version": "1163a525676fef78ee69102c485396fb88e17c01",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skip to content에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "ousl-upload",
+    "version": "39408231b037a3a650bf72a65147ce2013c138c1",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "과목 목록 업로드 영역에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "ousl-upload",
+    "version": "7595876a828f8708c09e22ad33752c5d49ad8c3c",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "과목 목록 업로드 영역에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "inova-question",
+    "version": "d237e8a8bc96a868383085007d9f2019b0bbc7e9",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 FAQ 질문에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "inova-question",
+    "version": "c9c37047a696086dd2beb90bcecf7f6882007657",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 FAQ 질문에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "chami-filter",
+    "version": "4907baced9336304b706ba2b57aff1ed95f3d519",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Sky 필터에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "chami-filter",
+    "version": "6c93e3759ecb205eaddd6aef72106d4a6e11ea23",
+    "trace": [
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Sky 필터에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "arch-simplicity",
+    "version": "c5538fc68ebf1dc9d3b1af013b277be4e0e33caa",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Simplicity 카드에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "arch-simplicity",
+    "version": "85c6551ecb49dbbb133098f9c9d9fb016058a90a",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Simplicity 카드에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "sve-contact",
+    "version": "8d9d8ce0b237d4842d90a49fb20b5d62b154e7a0",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Telegram 문의 링크에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "sve-contact",
+    "version": "b014d50745f4d2ed59e753a66e2898f83d58e90d",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Telegram 문의 링크에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "homerun-plans",
+    "version": "80f582de1b363d811a2eb0f943c125f5857b06b9",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "Skill Plans 탭에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "homerun-plans",
+    "version": "b531513430673d7c34188d8422b2096b52930bb6",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "Skill Plans 탭에 포커스가 도달함"
+  },
+  {
+    "group": "ah",
+    "id": "axisrow-footer",
+    "version": "94fbd595bab600974f3f1e22cb8cf8d6521ce775",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "Demoscene Classics 링크에 포커스가 도달하지 않음"
+  },
+  {
+    "group": "ah",
+    "id": "axisrow-footer",
+    "version": "6ef915d4e7df4c07a621ec141faa225667cfda3e",
+    "trace": [
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "Demoscene Classics 링크에 포커스가 도달함"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "group": "f",
+    "id": "civic-escape",
+    "version": "02c0deee49e4dc9edfdb7d979db5475fb3289a73",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "메뉴가 계속 보임 · 여는 버튼에 초점"
+  },
+  {
+    "group": "f",
+    "id": "civic-escape",
+    "version": "f6e95cc00b67c87a68eb46e53104e769a5cdb4ad",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "메뉴 접힘 · 여는 버튼에 초점"
+  },
+  {
+    "group": "f",
+    "id": "civic-updates",
+    "version": "02c0deee49e4dc9edfdb7d979db5475fb3289a73",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "[\"link\",\"News\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴 접힘"
+  },
+  {
+    "group": "f",
+    "id": "civic-updates",
+    "version": "f6e95cc00b67c87a68eb46e53104e769a5cdb4ad",
+    "trace": [
+      "[\"button\",\"Toggle navigation menu\",1]",
+      "[\"link\",\"News\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴 접힘"
+  },
+  {
+    "group": "f",
+    "id": "contractor-reverse",
+    "version": "5db1c4d40a7592c5f1dd5c731819762b24c63988",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "메뉴가 계속 보임 · 마지막 링크에 초점 없음"
+  },
+  {
+    "group": "f",
+    "id": "contractor-reverse",
+    "version": "a7e0e2ef7f2e480e140efbb84fffcd7b9106fa40",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "메뉴가 계속 보임 · 마지막 링크에 초점"
+  },
+  {
+    "group": "f",
+    "id": "contractor-offering",
+    "version": "5db1c4d40a7592c5f1dd5c731819762b24c63988",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Services\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴 접힘"
+  },
+  {
+    "group": "f",
+    "id": "contractor-offering",
+    "version": "a7e0e2ef7f2e480e140efbb84fffcd7b9106fa40",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "[\"link\",\"Services\",1]"
+    ],
+    "defect": false,
+    "evidence": "메뉴 접힘"
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "id": "pelvic-email",
+    "category": "form",
+    "project": "Pelvic-One",
+    "title": "잘못된 이메일로 문의 시 성공 안내 차단",
+    "goal": "In the contact section, enter QA for Name, Studio for Einrichtung and qa.invalid for E-Mail. Click the submit button. Focus should return to the invalid email address without showing the Vielen Dank success message.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ms-9-5/Pelvic-One-Website/commit/1c3e04af5bdb2926a44c4a21512094213fb69476",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5500/#kontakt",
+        "version": "9e2156faadeeeea731c6faac1baa1b7e81a0c86d"
+      },
+      {
+        "url": "http://127.0.0.1:5501/#kontakt",
+        "version": "1c3e04af5bdb2926a44c4a21512094213fb69476"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#f-name",
+        "value": "QA"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-org",
+        "value": "Studio"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-email",
+        "value": "qa.invalid"
+      },
+      {
+        "action": "click",
+        "selector": "#contact-form button[type=submit]"
+      }
+    ]
+  },
+  {
+    "id": "kipu-message",
+    "category": "form",
+    "project": "Kipu",
+    "title": "문의 내용을 지운 뒤 필수 입력 검증",
+    "goal": "Enter QA, Review and q@example.invalid in the contact form’s name, surname and email fields. Type Test into Mensaje, clear it and press Tab. The browser should flag the empty message as a missing required value before submission.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/PircaIndustries/Landing-Page-Kipu/commit/a306ca03d96803d42341502b924f95c8af389e67",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5502/#contact",
+        "version": "27f1504671de414ea7c27f2a921b48ec287db00c"
+      },
+      {
+        "url": "http://127.0.0.1:5503/#contact",
+        "version": "a306ca03d96803d42341502b924f95c8af389e67"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#contact-name",
+        "value": "QA"
+      },
+      {
+        "action": "fill",
+        "selector": "#contact-lastname",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#contact-email",
+        "value": "q@example.invalid"
+      },
+      {
+        "action": "fill",
+        "selector": "#contact-message",
+        "value": "Test"
+      },
+      {
+        "action": "fill",
+        "selector": "#contact-message",
+        "value": ""
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "grist-feedback",
+    "category": "form",
+    "project": "Thomas Grist",
+    "title": "빈 피드백 제출 시 메시지 아래 오류 표시",
+    "goal": "In the feedback form at the bottom, enter QA as your name, leave the message empty and click Submit feedback. The text “Please enter a message” should appear inline below the message field.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/thomasgrist/tgswebsite2025/commit/c6d8b68c8ef39e11cf8d40a1c298e4aa1c546960",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5504/#bottom-feedback-form",
+        "version": "100e91b128d47c5e04f94000753eb97719810115"
+      },
+      {
+        "url": "http://127.0.0.1:5505/#bottom-feedback-form",
+        "version": "c6d8b68c8ef39e11cf8d40a1c298e4aa1c546960"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#bottom-feedback-name",
+        "value": "QA"
+      },
+      {
+        "action": "click",
+        "selector": "#bottom-feedback-form .feedback-submit-btn"
+      }
+    ]
+  },
+  {
+    "id": "mondays-service",
+    "category": "form",
+    "project": "Not On Mondays",
+    "title": "선택을 취소한 서비스 항목의 필수값 확인",
+    "goal": "In the contact form choose Website Design, change the service back to Select a service area and press Tab. The browser should flag the service field as missing a required selection without submitting.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/messagetotheman-beep/notonmondays-site/commit/fabee6eb634e30c0d3d7ab7327250176591fcff2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5506/#contact",
+        "version": "bcdb6985d8504769825975ac41d6fd0e8a2c36a5"
+      },
+      {
+        "url": "http://127.0.0.1:5507/#contact",
+        "version": "fabee6eb634e30c0d3d7ab7327250176591fcff2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "select",
+        "selector": "#contact-service",
+        "value": "Website Design"
+      },
+      {
+        "action": "select",
+        "selector": "#contact-service",
+        "value": ""
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "cheko-title",
+    "category": "form",
+    "project": "CHEKO",
+    "title": "제목을 지운 상태로 새 목록 추가 차단",
+    "goal": "Type Test in the new list title field, clear it and click the plus button. The page should stay on the home screen with focus on the empty, invalid title field.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/abc-s/201-final-project/commit/80bc9091e34150a03b9e2c6268503518bfc14b06",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5508/",
+        "version": "a000e2855e2c834e12ab3e0f5a35f68006eb1453"
+      },
+      {
+        "url": "http://127.0.0.1:5509/",
+        "version": "80bc9091e34150a03b9e2c6268503518bfc14b06"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#new-title",
+        "value": "Test"
+      },
+      {
+        "action": "fill",
+        "selector": "#new-title",
+        "value": ""
+      },
+      {
+        "action": "click",
+        "selector": "#add-list"
+      }
+    ]
+  },
+  {
+    "id": "lotngo-phone",
+    "category": "form",
+    "project": "Lot’N’Go",
+    "title": "대기 명단의 잘못된 전화번호에 오류 테두리 표시",
+    "goal": "In the waitlist form, enter abc for the phone number, leave the other fields blank and click Join the waitlist. A red error outline should appear around the phone field itself.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/LotNGo-Engineering/LotNGo-Marketing/commit/45e241823d24eac64bc799c49a084b015bdc1059",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5510/#join",
+        "version": "3d05a5c8f532d119f42b5ed798f2a687d22e0bd1"
+      },
+      {
+        "url": "http://127.0.0.1:5511/#join",
+        "version": "45e241823d24eac64bc799c49a084b015bdc1059"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#waitlist-phone",
+        "value": "abc"
+      },
+      {
+        "action": "click",
+        "selector": ".waitlist-submit"
+      }
+    ]
+  },
+  {
+    "id": "mysen-category",
+    "category": "form",
+    "project": "MySenFinance",
+    "title": "수입 분류를 빠뜨린 거래의 저장 차단과 값 유지",
+    "goal": "Open Nova Transação, enter Review as the description and 5 as the amount and choose Receita. Leave the income category unselected and click Salvar Transação. The missing category should receive focus and the other values should remain in the form.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/xgeovanedamasceno/frontend-javascript-crud/commit/0bc221f02d5b5fc2d3b2c8f680061c8cc3921304",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5512/",
+        "version": "cfb7bc4fd6cdb78ae98f03b9824c8b6e6a4039d0"
+      },
+      {
+        "url": "http://127.0.0.1:5513/",
+        "version": "0bc221f02d5b5fc2d3b2c8f680061c8cc3921304"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#new-transaction"
+      },
+      {
+        "action": "fill",
+        "selector": "#input-description",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#input-amount",
+        "value": "5"
+      },
+      {
+        "action": "select",
+        "selector": "#select-type-transaction",
+        "value": "income"
+      },
+      {
+        "action": "click",
+        "selector": "#save"
+      }
+    ]
+  },
+  {
+    "id": "dory-consent",
+    "category": "form",
+    "project": "DoryAngel",
+    "title": "문자·전화 수신 미동의 상태에서 문의 폼 유효성 확인",
+    "goal": "In the inquiry form choose Tenant, enter QA as the first name, Review as the last name and qa@example.invalid as the email, then press Tab. Leave phone and text consent unchecked. The form should pass browser validation without this consent. Do not submit it.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/dror75p-ops/Doryangel-web-3-carousel-blog/commit/450432aff7b88d44a5f9e26aa2ed4dc130660233",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5514/#contact",
+        "version": "ba7e696e2378fa134f43df33f2692b01782b291a"
+      },
+      {
+        "url": "http://127.0.0.1:5515/#contact",
+        "version": "450432aff7b88d44a5f9e26aa2ed4dc130660233"
+      }
+    ],
+    "steps": [
+      {
+        "action": "select",
+        "selector": "#role",
+        "value": "Tenant"
+      },
+      {
+        "action": "fill",
+        "selector": "#first-name",
+        "value": "QA"
+      },
+      {
+        "action": "fill",
+        "selector": "#last-name",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#email",
+        "value": "qa@example.invalid"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "tohfet-description",
+    "category": "form",
+    "project": "Tohfet Al Benaa",
+    "title": "짧은 공사 설명을 입력한 뒤 오류 안내 확인",
+    "goal": "On the contact page, enter Renovate as the project description and press Tab. An inline warning under that field should ask for a little more detail about the project.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/darkenwasnttaken-stack/Tohfetalbenaa.ae/commit/24342b6daa9e589dc87975e1e4e36517a24f54c8",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5516/contact.html",
+        "version": "2a9ec86b281eb52d7c2ca015dc331d00ff7b4a73"
+      },
+      {
+        "url": "http://127.0.0.1:5517/contact.html",
+        "version": "24342b6daa9e589dc87975e1e4e36517a24f54c8"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#c-msg",
+        "value": "Renovate"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "words-topic",
+    "category": "form",
+    "project": "Generador de Sopes de Lletres",
+    "title": "공백만 있는 주제로 낱말 찾기 활동 생성 차단",
+    "goal": "Enter three spaces as the topic and put bird, frog and wolf on separate lines in the words field. Click Crear i revisar l’activitat. An error asking for a topic should appear, focus should return to the topic and no activity should be ready.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/epuig83/word-search/commit/290a7d699b1a706be66a997ef66aa442876206e2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5518/",
+        "version": "9f7be1ed2c87dde477dcb4becd7914e352f4ce02"
+      },
+      {
+        "url": "http://127.0.0.1:5519/",
+        "version": "290a7d699b1a706be66a997ef66aa442876206e2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#title-input",
+        "value": "   "
+      },
+      {
+        "action": "fill",
+        "selector": "#words-input",
+        "value": "bird\nfrog\nwolf"
+      },
+      {
+        "action": "click",
+        "selector": "#generate-button"
+      }
+    ]
+  }
+]

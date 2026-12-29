@@ -1,0 +1,149 @@
+[
+  {
+    "id": "shopify-progress",
+    "category": "data",
+    "project": "Shopify SEO Checklist",
+    "title": "체크박스 두 개를 선택한 후 전체 진척도 갱신",
+    "goal": "Check the first two homepage items about the SEO title and the above-the-fold paragraph. The overall progress counter should show 2 of 35 done (6%).",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/kaisdavis/seo-checklist/commit/eb1261e098d7434ceda7b4f295584da24f4490f2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5608/",
+        "version": "426be98f9d977935b9795a925109f2fdad673fc0"
+      },
+      {
+        "url": "http://127.0.0.1:5609/",
+        "version": "eb1261e098d7434ceda7b4f295584da24f4490f2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "label[for=\"home1\"]"
+      },
+      {
+        "action": "click",
+        "selector": "label[for=\"home2\"]"
+      }
+    ]
+  },
+  {
+    "id": "noir-quantity",
+    "category": "data",
+    "project": "LuxeScents & Time",
+    "title": "같은 향수를 두 번 담은 뒤 실제 수량과 표시 일치",
+    "goal": "Starting with an empty cart, click the add button next to the price of Noir Essence twice. The cart badge should show 2, matching the total quantity of this one product.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/semera01/semera/commit/8daf375eebe67849f01083455adbc18f32718b12",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5610/",
+        "version": "8da4d10870499de88c4c1c30d73a95ac6a1e7fa0"
+      },
+      {
+        "url": "http://127.0.0.1:5611/",
+        "version": "8daf375eebe67849f01083455adbc18f32718b12"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".product-card:first-child .add-to-cart"
+      },
+      {
+        "action": "click",
+        "selector": ".product-card:first-child .add-to-cart"
+      }
+    ]
+  },
+  {
+    "id": "zarek-sunglasses",
+    "category": "data",
+    "project": "Zarek",
+    "title": "추천 상품 담기와 장바구니 화면 전환",
+    "goal": "Click Add to Cart on the featured Geometric Metal Frame Sunglasses. The shopping cart page should open with one pair of those sunglasses and a cart badge of 1.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/brenonevesgit01/zarek/commit/2e12a102f9a95dc985d805c20f31c10cb9bc6300",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5612/",
+        "version": "023fec22fa77686b20ac1a7f14278c009dc1c354"
+      },
+      {
+        "url": "http://127.0.0.1:5613/",
+        "version": "2e12a102f9a95dc985d805c20f31c10cb9bc6300"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".featured__cta"
+      }
+    ]
+  },
+  {
+    "id": "streetstore-heart",
+    "category": "data",
+    "project": "StreetStore",
+    "title": "상품 상세로 이동하지 않고 관심 상품 표시",
+    "goal": "Click the heart on the first product card, Patte d’éléphant Jean. The heart on that card should become filled and the home page should stay open.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Lenovo452718/website/commit/7b5e6ba563ee44d2bb1964dd0ba4eef61e9453b5",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5614/",
+        "version": "a3bbc6eba0a790642f7cdb464bcf5329dc20eb63"
+      },
+      {
+        "url": "http://127.0.0.1:5615/",
+        "version": "7b5e6ba563ee44d2bb1964dd0ba4eef61e9453b5"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".product-card:first-child .wishlist-btn"
+      }
+    ]
+  },
+  {
+    "id": "solar-quantity",
+    "category": "data",
+    "project": "Solar Cart",
+    "title": "직접 입력한 수량의 상한을 장바구니에 반영",
+    "goal": "Enter 100 directly in the quantity box for the first featured LONGi Hi-MO X10 645W panel. Click Add To Cart and open the cart. The panel quantity and the cart badge should both be capped at 99.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/hadi1452/solar-cart/commit/8f8e9ba140bca8ab1754c9fc2e049c7f04448d3e",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5616/",
+        "version": "8482ac7a4485cc772e46231715343cfcf1cd462d"
+      },
+      {
+        "url": "http://127.0.0.1:5617/",
+        "version": "8f8e9ba140bca8ab1754c9fc2e049c7f04448d3e"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#featuredProducts .product-card:first-child .qty-input",
+        "value": "100"
+      },
+      {
+        "action": "click",
+        "selector": "#featuredProducts .product-card:first-child .btn-add-cart"
+      },
+      {
+        "action": "click",
+        "selector": ".cart-btn"
+      }
+    ]
+  }
+]

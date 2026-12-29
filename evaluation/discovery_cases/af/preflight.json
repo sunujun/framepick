@@ -1,0 +1,302 @@
+[
+  {
+    "group": "af",
+    "id": "mobile-resort",
+    "version": "a8290a739106dcd2a4f06adc4788ce0ee8c6fd67",
+    "trace": [
+      "[\"button\",\"Open Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 메뉴 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-resort",
+    "version": "9bf0308a697d26c176715bbd24f4ccd6595d6470",
+    "trace": [
+      "[\"button\",\"Open Menu\",1]",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 포커스"
+  },
+  {
+    "group": "af",
+    "id": "mobile-resume",
+    "version": "cc27d94b39858f4fd6e4c8ea6179c4ddfb57abb9",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 메뉴 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-resume",
+    "version": "71fe58e8cdfc907f26a9c44051643d1eab76d915",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 포커스"
+  },
+  {
+    "group": "af",
+    "id": "mobile-engineering",
+    "version": "b293bb08b8553d855196d77dc08ad887a8cee4f2",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 메뉴 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-engineering",
+    "version": "c906c692125da6c391c667a118f48aff74c15497",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 포커스"
+  },
+  {
+    "group": "af",
+    "id": "mobile-baisch",
+    "version": "3d5ea9b798ec2bc9efea728c395a1d1f3d6a9ad7",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-baisch",
+    "version": "81a860c5ce0bd20cdfaf3061a3d479a5fca7b104",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "af",
+    "id": "mobile-ucas",
+    "version": "d5e888dcdaa0aad609276461c08678d33e109bd0",
+    "trace": [
+      "[\"button\",\"فتح القائمة\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 메뉴 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-ucas",
+    "version": "2809f26a55be0add9a61e2494d0d9496d782011c",
+    "trace": [
+      "[\"button\",\"فتح القائمة\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 포커스"
+  },
+  {
+    "group": "af",
+    "id": "mobile-capta",
+    "version": "62afb85a780b9ae6fe49110ae8772f7791d0365f",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 메뉴 버튼에 포커스"
+  },
+  {
+    "group": "af",
+    "id": "mobile-capta",
+    "version": "e6af5d9139dfd6a36296ebe97c2f28e1b63fe5ee",
+    "trace": [
+      "[\"button\",\"Abrir menú\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 포커스"
+  },
+  {
+    "group": "af",
+    "id": "mobile-jewellers",
+    "version": "e6bd845e65f0bb257dd96cfe678e296c44f4e9a8",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Collections\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 목적지 제목이 보이지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-jewellers",
+    "version": "5b9ecf87cad8de7d56501fd83e84714461a9f371",
+    "trace": [
+      "[\"button\",\"Menu\",1]",
+      "[\"link\",\"Collections\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목이 보임"
+  },
+  {
+    "group": "af",
+    "id": "mobile-funay",
+    "version": "abfb8a8c9e5ffa2784177d577970177379f9949d",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-funay",
+    "version": "17af7fec5a8db078ca92c43405ef9a89be1c9364",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "af",
+    "id": "mobile-sreenivas",
+    "version": "fd0d906dcdc6c32c64f963159f1b65a5e709a810",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-sreenivas",
+    "version": "275edf3d228fdf6c3ba23ba5d2a6951171885b72",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "af",
+    "id": "mobile-neuron",
+    "version": "14786dd0a8fb95f6f71895c241741d22536a2990",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "[\"link\",\"Services\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 목적지 제목이 보이지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-neuron",
+    "version": "21c5abbf74ac61f9966cd6c40d3adb7089633c37",
+    "trace": [
+      "[\"button\",\"Toggle menu\",1]",
+      "[\"link\",\"Services\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 목적지 제목이 보임"
+  },
+  {
+    "group": "af",
+    "id": "mobile-gerbino",
+    "version": "60e9dbe81bd5e15f35c0e48e4b794e971b0591eb",
+    "trace": [
+      "[\"button\",\"menu\",1]",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-gerbino",
+    "version": "2f49fad0cefd0d1ff84775c552b9ca945cc04215",
+    "trace": [
+      "[\"button\",\"menu\",1]",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘"
+  },
+  {
+    "group": "af",
+    "id": "mobile-foundation",
+    "version": "46781c7374c23e36a6f02162b1a9961996ac61b7",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "메뉴 링크가 남음 · 메뉴 버튼으로 복귀하지 않음"
+  },
+  {
+    "group": "af",
+    "id": "mobile-foundation",
+    "version": "73df2731f589ffbd6a244a2b2dde3b30c2725e03",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab",
+      "key:Escape"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "메뉴가 닫힘 · 메뉴 버튼에 포커스"
+  }
+]

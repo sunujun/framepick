@@ -1,0 +1,306 @@
+[
+  {
+    "port": 5500,
+    "repo": "ms-9-5/Pelvic-One-Website",
+    "commit": "9e2156faadeeeea731c6faac1baa1b7e81a0c86d",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "c80452db66a45b9ef387600374c962aad1d17e675ede878c50c880b05a9e9ad4"
+  },
+  {
+    "port": 5501,
+    "repo": "ms-9-5/Pelvic-One-Website",
+    "commit": "1c3e04af5bdb2926a44c4a21512094213fb69476",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "0e8ec4edda925c215a97c988bce06879eaa62fa17ed62846a2ff885d3cbeab42"
+  },
+  {
+    "port": 5502,
+    "repo": "PircaIndustries/Landing-Page-Kipu",
+    "commit": "27f1504671de414ea7c27f2a921b48ec287db00c",
+    "paths": [
+      "index.html",
+      "scripts/script.js",
+      "styles/contact-style.css",
+      "styles/differences-style.css",
+      "styles/header-style.css",
+      "styles/home-style.css",
+      "styles/pricing-style.css",
+      "styles/proposal-style.css",
+      "styles/roles-style.css",
+      "styles/team-style.css"
+    ],
+    "sha256": "76842caa5c980a3069025cbd19b67490015425c0b84dc52898f0fbba91dbf19e"
+  },
+  {
+    "port": 5503,
+    "repo": "PircaIndustries/Landing-Page-Kipu",
+    "commit": "a306ca03d96803d42341502b924f95c8af389e67",
+    "paths": [
+      "index.html",
+      "scripts/script.js",
+      "styles/contact-style.css",
+      "styles/differences-style.css",
+      "styles/header-style.css",
+      "styles/home-style.css",
+      "styles/pricing-style.css",
+      "styles/proposal-style.css",
+      "styles/roles-style.css",
+      "styles/team-style.css"
+    ],
+    "sha256": "848666bc3c7accbeea30d4d909eb26d89622cec922037b44e75838410e9bf033"
+  },
+  {
+    "port": 5504,
+    "repo": "thomasgrist/tgswebsite2025",
+    "commit": "100e91b128d47c5e04f94000753eb97719810115",
+    "paths": [
+      "bottom-feedback.js",
+      "header-scroll.js",
+      "img/call-icon.svg",
+      "img/cv-icon.svg",
+      "img/ecomm-icon.svg",
+      "img/email-icon.svg",
+      "img/hands-on-icon.svg",
+      "img/journeys-icon.svg",
+      "img/linkedin-icon.svg",
+      "img/nav-arrow-grey.svg",
+      "img/nav-arrow.svg",
+      "img/performance-icon.svg",
+      "img/research-icon.svg",
+      "img/saas-icon.svg",
+      "img/tgs-mark.svg",
+      "img/tick.svg",
+      "img/timeline-arrow.svg",
+      "img/uk-icon.svg",
+      "img/vibe-code-icon.svg",
+      "index.html",
+      "mobile-nav.js",
+      "styles.css"
+    ],
+    "sha256": "e5493066ee759aa15f39b4dfcc228f8f30f171f237fbcbd0701e11653df66762"
+  },
+  {
+    "port": 5505,
+    "repo": "thomasgrist/tgswebsite2025",
+    "commit": "c6d8b68c8ef39e11cf8d40a1c298e4aa1c546960",
+    "paths": [
+      "bottom-feedback.js",
+      "header-scroll.js",
+      "img/call-icon.svg",
+      "img/cv-icon.svg",
+      "img/ecomm-icon.svg",
+      "img/email-icon.svg",
+      "img/hands-on-icon.svg",
+      "img/journeys-icon.svg",
+      "img/linkedin-icon.svg",
+      "img/nav-arrow-grey.svg",
+      "img/nav-arrow.svg",
+      "img/performance-icon.svg",
+      "img/research-icon.svg",
+      "img/saas-icon.svg",
+      "img/tgs-mark.svg",
+      "img/tick.svg",
+      "img/timeline-arrow.svg",
+      "img/uk-icon.svg",
+      "img/vibe-code-icon.svg",
+      "index.html",
+      "mobile-nav.js",
+      "styles.css"
+    ],
+    "sha256": "15779e9d08b88b8246f3f33b81f8f9f62ce4966548e61f58881bbe965fc640c2"
+  },
+  {
+    "port": 5506,
+    "repo": "messagetotheman-beep/notonmondays-site",
+    "commit": "bcdb6985d8504769825975ac41d6fd0e8a2c36a5",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "6ebbff23531be62cec2bc73a7ed96e3c95a3fb9c2250ecee9f9a6e2377386152"
+  },
+  {
+    "port": 5507,
+    "repo": "messagetotheman-beep/notonmondays-site",
+    "commit": "fabee6eb634e30c0d3d7ab7327250176591fcff2",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "6ea2d9a1c06d94955d276ddf76531dae84f41a28409c8692adcde9225384a7c7"
+  },
+  {
+    "port": 5508,
+    "repo": "abc-s/201-final-project",
+    "commit": "a000e2855e2c834e12ab3e0f5a35f68006eb1453",
+    "paths": [
+      "css/reset.css",
+      "css/style.css",
+      "img/about-us-svgrepo-com (2).svg",
+      "img/plus-svgrepo-com.svg",
+      "index.html",
+      "js/add-list.js",
+      "js/app.js",
+      "js/lists.js",
+      "lists.html"
+    ],
+    "sha256": "21dc68fcc8333a23ff08e584a56ab92b9e3696c8b75f3db4d99da4935bb89698"
+  },
+  {
+    "port": 5509,
+    "repo": "abc-s/201-final-project",
+    "commit": "80bc9091e34150a03b9e2c6268503518bfc14b06",
+    "paths": [
+      "css/reset.css",
+      "css/style.css",
+      "img/about-us-svgrepo-com (2).svg",
+      "img/plus-svgrepo-com.svg",
+      "index.html",
+      "js/add-list.js",
+      "js/app.js",
+      "js/lists.js",
+      "lists.html"
+    ],
+    "sha256": "569b2f559753bf6c1a0f92d6d4835d40edc64a2280e431d0cb38aba475661eab"
+  },
+  {
+    "port": 5510,
+    "repo": "LotNGo-Engineering/LotNGo-Marketing",
+    "commit": "3d05a5c8f532d119f42b5ed798f2a687d22e0bd1",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "39209001cbef969403f790f0542aeaaf1c0373cea2b9e314d714d0954a64e13d"
+  },
+  {
+    "port": 5511,
+    "repo": "LotNGo-Engineering/LotNGo-Marketing",
+    "commit": "45e241823d24eac64bc799c49a084b015bdc1059",
+    "paths": [
+      "index.html"
+    ],
+    "sha256": "e244ea4cbad97ac7d6b312971cf373661b3d0168b461e85d807121822e376356"
+  },
+  {
+    "port": 5512,
+    "repo": "xgeovanedamasceno/frontend-javascript-crud",
+    "commit": "cfb7bc4fd6cdb78ae98f03b9824c8b6e6a4039d0",
+    "paths": [
+      "css/index.css",
+      "index.html",
+      "js/index.js",
+      "js/modules/HandleStorage.js",
+      "js/modules/HandleTransaction.js",
+      "js/modules/HandleView.js",
+      "js/modules/UtilHandleView.js",
+      "js/modules/classes/Transaction.js"
+    ],
+    "sha256": "e5222909c2246262fc615b869a5dd55fda100dd2e43812d6185cd80e0d0970cd"
+  },
+  {
+    "port": 5513,
+    "repo": "xgeovanedamasceno/frontend-javascript-crud",
+    "commit": "0bc221f02d5b5fc2d3b2c8f680061c8cc3921304",
+    "paths": [
+      "css/index.css",
+      "index.html",
+      "js/index.js",
+      "js/modules/HandleStorage.js",
+      "js/modules/HandleTransaction.js",
+      "js/modules/HandleView.js",
+      "js/modules/UtilHandleView.js",
+      "js/modules/classes/Transaction.js"
+    ],
+    "sha256": "1c1bf646d00904c3e1ac726c0e028c834beccf8d6a5aeaf49d6e0298532bf826"
+  },
+  {
+    "port": 5514,
+    "repo": "dror75p-ops/Doryangel-web-3-carousel-blog",
+    "commit": "ba7e696e2378fa134f43df33f2692b01782b291a",
+    "paths": [
+      "blog-loader.js",
+      "index.html"
+    ],
+    "sha256": "3001bed6c8f69101582225e2f10cf6c9f66ab9e0aabd4e8208df30ab4e0c2793"
+  },
+  {
+    "port": 5515,
+    "repo": "dror75p-ops/Doryangel-web-3-carousel-blog",
+    "commit": "450432aff7b88d44a5f9e26aa2ed4dc130660233",
+    "paths": [
+      "blog-loader.js",
+      "index.html"
+    ],
+    "sha256": "de7490b275e23d722e94127a0763efdcd8aa2df7b8931a3abd32640c3e256df0"
+  },
+  {
+    "port": 5516,
+    "repo": "darkenwasnttaken-stack/Tohfetalbenaa.ae",
+    "commit": "2a9ec86b281eb52d7c2ca015dc331d00ff7b4a73",
+    "paths": [
+      "assets/css/style.css",
+      "assets/js/main.js",
+      "contact.html",
+      "index.html"
+    ],
+    "sha256": "9d961d6831339ac63ea3abcd543c37444a8cbb8b7da3cb08e39e469f5ff5a97a"
+  },
+  {
+    "port": 5517,
+    "repo": "darkenwasnttaken-stack/Tohfetalbenaa.ae",
+    "commit": "24342b6daa9e589dc87975e1e4e36517a24f54c8",
+    "paths": [
+      "assets/css/style.css",
+      "assets/js/main.js",
+      "contact.html",
+      "index.html"
+    ],
+    "sha256": "ec3e2bad141ae5495c8eb1a8e6186dd26d9b3a3279e67d6a62e42f9110499ca1"
+  },
+  {
+    "port": 5518,
+    "repo": "epuig83/word-search",
+    "commit": "9f7be1ed2c87dde477dcb4becd7914e352f4ce02",
+    "paths": [
+      "app-board.js",
+      "app-helpers.js",
+      "app-modal.js",
+      "app-session.js",
+      "app-storage.js",
+      "app-teacher.js",
+      "app.js",
+      "core.js",
+      "data.js",
+      "font-init.js",
+      "i18n.js",
+      "index.html",
+      "styles.css",
+      "vendor/canvas-confetti.browser.js"
+    ],
+    "sha256": "cb124246d0e58ae2bfae9da51d43c75cca6d4be7fe85cfb3241a8cd758e3c598"
+  },
+  {
+    "port": 5519,
+    "repo": "epuig83/word-search",
+    "commit": "290a7d699b1a706be66a997ef66aa442876206e2",
+    "paths": [
+      "app-board.js",
+      "app-helpers.js",
+      "app-modal.js",
+      "app-session.js",
+      "app-storage.js",
+      "app-teacher.js",
+      "app.js",
+      "core.js",
+      "data.js",
+      "font-init.js",
+      "i18n.js",
+      "index.html",
+      "styles.css",
+      "vendor/canvas-confetti.browser.js"
+    ],
+    "sha256": "6df5ae65640e9967a0c84fa02861dea8d6c306f35ffdf75bd37df870cbd371b1"
+  }
+]

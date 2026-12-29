@@ -1,0 +1,44 @@
+[
+  {
+    "group": "s",
+    "id": "talon-bypass",
+    "version": "68d6eadb3c4512a58052cb79990f5fb9ff52d55e",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "첫 포커스가 본문 바로가기 없이 상단 회사 링크로 이동"
+  },
+  {
+    "group": "s",
+    "id": "talon-bypass",
+    "version": "2c5fce554500323800c4792098ee3c426a811562",
+    "trace": [
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "첫 포커스에 본문으로 연결된 바로가기 링크가 보임"
+  },
+  {
+    "group": "s",
+    "id": "talon-call",
+    "version": "68d6eadb3c4512a58052cb79990f5fb9ff52d55e",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "화면에 보이는 하단 전화 링크로 포커스 이동"
+  },
+  {
+    "group": "s",
+    "id": "talon-call",
+    "version": "2c5fce554500323800c4792098ee3c426a811562",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "화면에 보이는 하단 전화 링크로 포커스 이동"
+  }
+]

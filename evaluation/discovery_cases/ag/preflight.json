@@ -1,0 +1,246 @@
+[
+  {
+    "group": "ag",
+    "id": "concierge-chat",
+    "version": "36267cbd6f94161cedb93958b231b921637f839b",
+    "trace": [
+      "[\"button\",\"Open chat\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "concierge-chat",
+    "version": "8170501a10ceaf7cf8c05f1b149fa49c13fd4a28",
+    "trace": [
+      "[\"button\",\"Open chat\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창 닫힘 · 원래 버튼에 포커스 복귀"
+  },
+  {
+    "group": "ag",
+    "id": "espresso-sync",
+    "version": "f827cc25f97303a937c0de3699421a7d7e960872",
+    "trace": [
+      "[\"button\",\"Sync settings\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "espresso-sync",
+    "version": "ed528d50fa88bc65cb99ee5da0f4d1c1c3b980ae",
+    "trace": [
+      "[\"button\",\"Sync settings\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창이 닫힘"
+  },
+  {
+    "group": "ag",
+    "id": "sapi-close",
+    "version": "5774580b4e53ac843d924aa6beb99a5266a3eaf7",
+    "trace": [
+      "[\"button\",\"View Deep Dive\",1]",
+      "[\"button\",\"Close modal\",1]"
+    ],
+    "defect": true,
+    "evidence": "창 닫힘 · 포커스 미복귀"
+  },
+  {
+    "group": "ag",
+    "id": "sapi-close",
+    "version": "d7f843befee635597b44a02c35e4d6b9b8d7e6db",
+    "trace": [
+      "[\"button\",\"Architecture brief\",1]",
+      "[\"button\",\"Close dialog\",1]"
+    ],
+    "defect": false,
+    "evidence": "창 닫힘 · 원래 버튼에 포커스 복귀"
+  },
+  {
+    "group": "ag",
+    "id": "lawnquote-map",
+    "version": "d11f7cbed759b45c7f2cc3ff7ccbfb328173712d",
+    "trace": [
+      "[\"button\",\"Measure on Aerial Map\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "lawnquote-map",
+    "version": "4e29d65c544105abe0782dc3be2cc572b4ee6d99",
+    "trace": [
+      "[\"button\",\"Measure on Aerial Map\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창이 닫힘"
+  },
+  {
+    "group": "ag",
+    "id": "xiangqi-settings",
+    "version": "c7baad70f1bef77511ca586dd87900aa76bebcde",
+    "trace": [
+      "[\"button\",\"对局设置\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창 닫힘 · 포커스 미복귀"
+  },
+  {
+    "group": "ag",
+    "id": "xiangqi-settings",
+    "version": "704fe606257bcba921a99879fa597870234edd42",
+    "trace": [
+      "[\"button\",\"对局设置\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창 닫힘 · 원래 버튼에 포커스 복귀"
+  },
+  {
+    "group": "ag",
+    "id": "foundation-story",
+    "version": "f68612f172f98cbd8272cd086dae25e15f55629d",
+    "trace": [
+      "[\"button\",\"閱讀更多關於 獨居不孤單：林阿嬤的溫暖午餐\",1]"
+    ],
+    "defect": true,
+    "evidence": "창 밖에 포커스"
+  },
+  {
+    "group": "ag",
+    "id": "foundation-story",
+    "version": "15dd2285414f5d5ce1147ce72a4f6a9491b25fbe",
+    "trace": [
+      "[\"button\",\"閱讀更多關於 獨居不孤單：林阿嬤的溫暖午餐\",1]"
+    ],
+    "defect": false,
+    "evidence": "창 내부에 포커스"
+  },
+  {
+    "group": "ag",
+    "id": "personae-settings",
+    "version": "84c4b9fe3787fa33b0e9c3178a8bdb7ee5828a50",
+    "trace": [
+      "[\"button\",\"Skip\",1]",
+      "[\"button\",\"Settings\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "personae-settings",
+    "version": "11f60bdc8e8907e9eb75f4e06911b996e917dae3",
+    "trace": [
+      "[\"button\",\"Skip\",1]",
+      "[\"button\",\"Settings\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창이 닫힘"
+  },
+  {
+    "group": "ag",
+    "id": "wonga-intro",
+    "version": "b0bffd25dd37b35b19cd4cc3023ff8e0e589eaad",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "wonga-intro",
+    "version": "175d9985a0e88151f8dd896acd52ccba2d258b9e",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창이 닫힘"
+  },
+  {
+    "group": "ag",
+    "id": "luna-drawer",
+    "version": "3589b13e4ff7bca0d9ac5a47da87ac781776ee8f",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": true,
+    "evidence": "창 밖에 포커스"
+  },
+  {
+    "group": "ag",
+    "id": "luna-drawer",
+    "version": "7f75caf60e9fa950ddc387ee521f8369b97886b2",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "창 내부에 포커스"
+  },
+  {
+    "group": "ag",
+    "id": "jaisurya-mobile",
+    "version": "32849965ae2b7516a1fef93b4e82a44be89ce17d",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "jaisurya-mobile",
+    "version": "78955c480ad0227adb00410136a028ecf57391b7",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창이 닫힘"
+  },
+  {
+    "group": "ag",
+    "id": "court-sidebar",
+    "version": "e652f9c9bc85be10e8fde31b1ac5ffaa2f7ef218",
+    "trace": [
+      "[\"button\",\"Toggle navigation\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "창이 열려 있음"
+  },
+  {
+    "group": "ag",
+    "id": "court-sidebar",
+    "version": "96a2503c8aef05ea11070f7fe295a41cc5f9c031",
+    "trace": [
+      "[\"button\",\"Open navigation menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "창이 닫힘"
+  }
+]

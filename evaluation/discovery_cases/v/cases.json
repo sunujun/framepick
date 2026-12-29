@@ -1,0 +1,60 @@
+[
+  {
+    "project": "Sundara Investment Group",
+    "source": "https://github.com/khalifa420x/Sundara-Investment-Group/commit/eb90c8d5d3269c62c3ee8172855f94cb031a4219",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "68c06249a01fa43d0087aefd2cc1cd6c85b7f9c0",
+        "url": "http://127.0.0.1:5010/"
+      },
+      {
+        "version": "eb90c8d5d3269c62c3ee8172855f94cb031a4219",
+        "url": "http://127.0.0.1:5012/"
+      }
+    ],
+    "id": "sundara-properties",
+    "title": "운영 중인 임대 매물 모음으로 이동",
+    "goal": "The mobile menu should take me to the rental property portfolio and leave the collection visible.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#hamburger"
+      },
+      {
+        "action": "click",
+        "selector": "#navMobile a[href=\"#portfolio\"], #mobile-menu a[href=\"#rentals\"]"
+      }
+    ]
+  },
+  {
+    "project": "Sundara Investment Group",
+    "source": "https://github.com/khalifa420x/Sundara-Investment-Group/commit/eb90c8d5d3269c62c3ee8172855f94cb031a4219",
+    "width": 390,
+    "height": 844,
+    "versions": [
+      {
+        "version": "68c06249a01fa43d0087aefd2cc1cd6c85b7f9c0",
+        "url": "http://127.0.0.1:5010/"
+      },
+      {
+        "version": "eb90c8d5d3269c62c3ee8172855f94cb031a4219",
+        "url": "http://127.0.0.1:5012/"
+      }
+    ],
+    "id": "sundara-acquisition",
+    "title": "매입 절차 안내로 이동",
+    "goal": "The mobile menu should take me to the property acquisition process and leave the explanation visible.",
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button#hamburger"
+      },
+      {
+        "action": "click",
+        "selector": ":is(#navMobile,#mobile-menu) a[href=\"#process\"]"
+      }
+    ]
+  }
+]

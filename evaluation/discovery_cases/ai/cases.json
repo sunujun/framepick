@@ -1,0 +1,392 @@
+[
+  {
+    "id": "nav-atelier",
+    "project": "Atelier JW",
+    "title": "메뉴 안에서 Tab을 누른 뒤 닫고 버튼으로 복귀",
+    "goal": "Open the mobile menu, press Tab once and then Escape. The menu should close and focus should return to its button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/ox8884/atelier-jw-website/commit/cc0e340053fcd5548928145be9001efc1b6742f6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5230/",
+        "version": "4b6b53a865b7e03eaf2a6debda048cdba55a150d"
+      },
+      {
+        "url": "http://127.0.0.1:5231/",
+        "version": "cc0e340053fcd5548928145be9001efc1b6742f6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-initiative",
+    "project": "From Friction to Initiative",
+    "title": "히브리어 목차 패널을 Escape로 닫기",
+    "goal": "The mobile table of contents menu should close when I press Escape.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/wenjygal/from-friction-to-initiative/commit/61edaf9327f2ac220c3ffb8422e52d4ed5453667",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5232/",
+        "version": "b206707869a52c7a6a7a836fbec38aef3b8782cf"
+      },
+      {
+        "url": "http://127.0.0.1:5233/",
+        "version": "61edaf9327f2ac220c3ffb8422e52d4ed5453667"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menuToggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-bakery",
+    "project": "PT Bayu Bagus Bakery",
+    "title": "첫 메뉴 항목에서 닫고 메뉴 버튼으로 복귀",
+    "goal": "After opening the mobile navigation and pressing Tab once, Escape should close it and restore focus to the menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/dyokism/PTBayuBagusBakery/commit/bb19321a84b6fffcff8b58dafa00335c42cbc1c5",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5234/",
+        "version": "b5949a8aa25c647e3a55808d9491c6f94359b4e8"
+      },
+      {
+        "url": "http://127.0.0.1:5235/",
+        "version": "bb19321a84b6fffcff8b58dafa00335c42cbc1c5"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".mobile-menu-btn"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-calculator",
+    "project": "Calculator Boss",
+    "title": "메뉴를 열면 계산기 목록 링크가 표시되는지 확인",
+    "goal": "On mobile, opening the navigation menu should reveal the Calculators link.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/sunnyarafatweb/My-Calculator/commit/cc107ebb126c54fe2a915511d3f8907bee4a0b73",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5236/",
+        "version": "ace4f09697e49aaff07a89632a55e587105dc3ee"
+      },
+      {
+        "url": "http://127.0.0.1:5237/",
+        "version": "cc107ebb126c54fe2a915511d3f8907bee4a0b73"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".menu-btn"
+      }
+    ]
+  },
+  {
+    "id": "nav-caccio",
+    "project": "Caccio Profile",
+    "title": "모바일 메뉴를 연 직후 첫 링크로 포커스 이동",
+    "goal": "When the mobile menu opens, keyboard focus should move to its first link, Profile.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/matatabi3126/my-first-site/commit/8beceeec5a76881154323542421193d8105d413d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5238/",
+        "version": "92bbfe6f3892f605fbf87ba687deed1b8fb297cd"
+      },
+      {
+        "url": "http://127.0.0.1:5239/",
+        "version": "8beceeec5a76881154323542421193d8105d413d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      }
+    ]
+  },
+  {
+    "id": "nav-chef",
+    "project": "Culinary Revolutionary",
+    "title": "셰프 서비스 메뉴에서 Escape로 닫기",
+    "goal": "I want to dismiss the mobile navigation menu with Escape.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/CanadaOrNaw/culinary-revolutionary-website/commit/e6e98a35222c5713abf19ef866b7fb22ef972306",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5240/",
+        "version": "792bd4366fa3f208f67c281f7fdf4f19c0f9328b"
+      },
+      {
+        "url": "http://127.0.0.1:5241/",
+        "version": "e6e98a35222c5713abf19ef866b7fb22ef972306"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menu-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-cabins",
+    "project": "Scenic Forests",
+    "title": "첫 링크에서 메뉴를 닫으면 버튼으로 포커스 복귀",
+    "goal": "Open the mobile menu and press Tab once. Escape should close it and put focus back on the menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/forbiddenlink/scenic-forests/commit/8d71b82c8805970d07bb1855c46a1843649073c6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5242/",
+        "version": "8f91b846c186acb3a27b58fa6fa0e1995408f954"
+      },
+      {
+        "url": "http://127.0.0.1:5243/",
+        "version": "8d71b82c8805970d07bb1855c46a1843649073c6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#menu-btn"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-sundaram",
+    "project": "Sandeep Sundaram",
+    "title": "Tab 두 번 이동하고 메뉴 닫기 및 포커스 복귀",
+    "goal": "Open the mobile navigation and press Tab twice. Escape should close the menu and restore focus to the button that opened it.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/sandeepsundaram/sandeepsundaram.github.io/commit/93e1ce6001fad33c14a46210a01f5f57974edf7a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5244/",
+        "version": "0642a0872e9e4786b5de98a95ccd99a582bcdbf0"
+      },
+      {
+        "url": "http://127.0.0.1:5245/",
+        "version": "93e1ce6001fad33c14a46210a01f5f57974edf7a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#navBurger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-dominguez",
+    "project": "Manuel Domínguez",
+    "title": "스페인어 모바일 메뉴에서 첫 링크로 이동하고 닫기",
+    "goal": "After opening the mobile menu and pressing Tab once, pressing Escape should dismiss the menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/manudomdd/manudomdd.github.io/commit/18579d709301324063a5096826b5d9bf9fabfba6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5246/",
+        "version": "511f6f60d718a3e975213beea5984295630c69f0"
+      },
+      {
+        "url": "http://127.0.0.1:5247/",
+        "version": "18579d709301324063a5096826b5d9bf9fabfba6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-cookies",
+    "project": "Big Cookies",
+    "title": "두 번째 메뉴 링크에서 Escape로 메뉴 닫기",
+    "goal": "Open the mobile navigation menu, press Tab twice and then Escape. The menu should close.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/waevciuwecp/big-cookies/commit/2aa8597733e0a63ddcf7c3b5aea2290f2a0dbe64",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5248/",
+        "version": "0a387a25b398e67f67df4b8ac0e4b1375e82a402"
+      },
+      {
+        "url": "http://127.0.0.1:5249/",
+        "version": "2aa8597733e0a63ddcf7c3b5aea2290f2a0dbe64"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#navToggle"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-voyage",
+    "project": "Magic Voyage",
+    "title": "러시아어 여행 메뉴를 Escape로 닫기",
+    "goal": "Pressing Escape should dismiss the open mobile menu.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/annkky/MAGIC-VOYAGE/commit/66adf3bb2ecc060026490d069af03cac81e50fc6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5250/",
+        "version": "46fa3efad1e2882675889655a4e2c542acab3a73"
+      },
+      {
+        "url": "http://127.0.0.1:5251/",
+        "version": "66adf3bb2ecc060026490d069af03cac81e50fc6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#burger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-mark",
+    "project": "Peter Mark",
+    "title": "모바일 내비게이션을 닫으면 메뉴 버튼으로 포커스 복귀",
+    "goal": "Closing the mobile menu with Escape should leave focus on its menu button.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/ptemark/PersonalWebsite/commit/9e8941253bc7a179c4a3975fa275a0d1867d5472",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5252/",
+        "version": "3fed15a10511a5257cde673a4fa8f487d89a6280"
+      },
+      {
+        "url": "http://127.0.0.1:5253/",
+        "version": "9e8941253bc7a179c4a3975fa275a0d1867d5472"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#nav-hamburger"
+      },
+      {
+        "action": "press",
+        "selector": ":focus",
+        "value": "Escape"
+      }
+    ]
+  }
+]

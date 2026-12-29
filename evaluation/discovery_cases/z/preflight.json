@@ -1,0 +1,50 @@
+[
+  {
+    "group": "z",
+    "id": "specimen-writing",
+    "version": "b9724ef17da4de97d686e21875a638e1879c4b47",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": true,
+    "evidence": "세 번째 포커스가 Writing 링크 이외의 요소에 도달함"
+  },
+  {
+    "group": "z",
+    "id": "specimen-writing",
+    "version": "82f8e8fd0b61ff78f35d6f699400fc37232b58c8",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab"
+    ],
+    "defect": false,
+    "evidence": "사이드바의 Writing 링크에 포커스가 도달함"
+  },
+  {
+    "group": "z",
+    "id": "specimen-email",
+    "version": "b9724ef17da4de97d686e21875a638e1879c4b47",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "역방향 이동으로 사이드바 Email 링크에 도달함"
+  },
+  {
+    "group": "z",
+    "id": "specimen-email",
+    "version": "82f8e8fd0b61ff78f35d6f699400fc37232b58c8",
+    "trace": [
+      "key:Shift+Tab",
+      "key:Shift+Tab",
+      "key:Shift+Tab"
+    ],
+    "defect": false,
+    "evidence": "역방향 이동으로 사이드바 Email 링크에 도달함"
+  }
+]

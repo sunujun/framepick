@@ -1,0 +1,264 @@
+[
+  {
+    "group": "aj",
+    "id": "kiwi-help",
+    "version": "be17017f4972297ff57cbe73fbc40176531e8e61",
+    "trace": [
+      "[\"button\",\"How to play\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "kiwi-help",
+    "version": "b355479351d821a80b3d57ae5701a8efbfda15f8",
+    "trace": [
+      "[\"button\",\"How to play\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "aj",
+    "id": "ahornberg-album",
+    "version": "c9c72c6eab904cc85fff2802b8bf48c063b9be31",
+    "trace": [
+      "[\"link\",\"Bewohntes Haus/Scheunenbrand mit Gasflaschen (Weißlenreuth)\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "ahornberg-album",
+    "version": "e716acbf23b64f64d6481232fc5aa841ebbc3309",
+    "trace": [
+      "[\"link\",\"Bewohntes Haus/Scheunenbrand mit Gasflaschen (Weißlenreuth)\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "aj",
+    "id": "allen-contact",
+    "version": "c0e15bbb044105825ab94fd2fb937950fa71e0f7",
+    "trace": [
+      "[\"button\",\"Contact\",1]"
+    ],
+    "defect": true,
+    "evidence": "탐색 영역에 포커스 없음"
+  },
+  {
+    "group": "aj",
+    "id": "allen-contact",
+    "version": "8da36fd931df0f05e83645030e7ad72de5d83b5a",
+    "trace": [
+      "[\"button\",\"Contact\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 영역 안으로 포커스 이동"
+  },
+  {
+    "group": "aj",
+    "id": "macrofx-notes",
+    "version": "7fa768d110cf10e1da11e7b26a5f9a8acf6739df",
+    "trace": [
+      "[\"button\",\"📝 Notes\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "macrofx-notes",
+    "version": "7f21de907418cd76701af5c4be5538d15d28dffa",
+    "trace": [
+      "[\"button\",\"📝 Notes\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "aj",
+    "id": "aegis-dialog",
+    "version": "0943f161dc53b19bc63f99ad70f18896d9821c5e",
+    "trace": [
+      "[\"button\",\"🚨 緊急通報 Emergency\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "aegis-dialog",
+    "version": "9023c482207f04d0718bf3987ee1197e5bafe513",
+    "trace": [
+      "[\"button\",\"🚨 緊急通報 Emergency\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 포커스 복귀"
+  },
+  {
+    "group": "aj",
+    "id": "navify-panel",
+    "version": "d3971f2e4589901bc7cc97a4204fb49ba2bd6cf1",
+    "trace": [
+      "[\"button\",\"Sign Up\",1]"
+    ],
+    "defect": true,
+    "evidence": "양식이 보이지 않음"
+  },
+  {
+    "group": "aj",
+    "id": "navify-panel",
+    "version": "5033fdee56f3f6391de1dc6c20c4178a8149fcf8",
+    "trace": [
+      "[\"button\",\"Sign Up\",1]"
+    ],
+    "defect": false,
+    "evidence": "양식 표시"
+  },
+  {
+    "group": "aj",
+    "id": "formula-panel",
+    "version": "9530221b010bf06e2b675356593e3c93de1ccbc5",
+    "trace": [
+      "[\"button\",\"+ New Formula\",1]"
+    ],
+    "defect": true,
+    "evidence": "이름 입력란이 보이지 않음"
+  },
+  {
+    "group": "aj",
+    "id": "formula-panel",
+    "version": "5486f673117e7d49406ac131aac10d17ad61d4f4",
+    "trace": [
+      "[\"button\",\"+ New\",1]"
+    ],
+    "defect": false,
+    "evidence": "편집창과 이름 입력란 표시"
+  },
+  {
+    "group": "aj",
+    "id": "apex-consent",
+    "version": "1c09b00ac6aa3564b4e92c897762b4623032f8eb",
+    "trace": [
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "apex-consent",
+    "version": "85f810601adc97a0479f79ac5da7b47a92db9d22",
+    "trace": [
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "aj",
+    "id": "orfeus-papers",
+    "version": "21515a78809afdfdd6124e80647af06e878c7bc5",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:ArrowDown"
+    ],
+    "defect": true,
+    "evidence": "Papers 하위 링크에 포커스 없음"
+  },
+  {
+    "group": "aj",
+    "id": "orfeus-papers",
+    "version": "a8ac61c387fcfe04a15c19907743b04db67b29a5",
+    "trace": [
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:Tab",
+      "key:ArrowDown"
+    ],
+    "defect": false,
+    "evidence": "Papers 하위 링크로 이동"
+  },
+  {
+    "group": "aj",
+    "id": "vormiq-mobile",
+    "version": "b57df5b3ef4ab2e4ed192c103edb604456cc5119",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "vormiq-mobile",
+    "version": "eed4145bbe3eea706b9a7cafb028be0bcd6b38bc",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘"
+  },
+  {
+    "group": "aj",
+    "id": "mirr-mobile",
+    "version": "e0dab30a6c85e6daa1ccfac3e820053b4642b037",
+    "trace": [
+      "[\"button\",\"Open menu\",1]"
+    ],
+    "defect": true,
+    "evidence": "탐색 영역에 포커스 없음"
+  },
+  {
+    "group": "aj",
+    "id": "mirr-mobile",
+    "version": "3aabe04a35fd839ee2c90effebe766bcc70bb2ea",
+    "trace": [
+      "[\"button\",\"Open menu\",1]"
+    ],
+    "defect": false,
+    "evidence": "탐색 영역 안으로 포커스 이동"
+  },
+  {
+    "group": "aj",
+    "id": "mbachu-drawer",
+    "version": "708abb44813b52236be9225865ab0f84bbc21de7",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": true,
+    "evidence": "패널이 열려 있음"
+  },
+  {
+    "group": "aj",
+    "id": "mbachu-drawer",
+    "version": "6c9b64828c76591b348c429e05ff3739265941b1",
+    "trace": [
+      "[\"button\",\"Open menu\",1]",
+      "key:Escape"
+    ],
+    "defect": false,
+    "evidence": "패널 닫힘 · 포커스 복귀"
+  }
+]

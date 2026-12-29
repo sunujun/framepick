@@ -150,6 +150,7 @@ def test_reproducible_input_and_api(fake, manifest):
         detail = response.json()
         assert detail["mlflow"].endswith("a" * 32)
         assert detail["active_id"] is None
+        assert client.get(URL + "/active").json() == {"active_id": None}
         assert detail["samples"][0]["host"] == "sample1.invalid"
         assert set(detail["samples"][1]["predictions"]) == set(KEYS)
         image_url = detail["samples"][0]["image"]
@@ -231,6 +232,7 @@ def test_replay_concurrency_and_cancel(fake, manifest, monkeypatch):
             current = client.get(URL + "/" + key).json()
             assert current["status"] == "running" and current["can_stop"]
             assert client.get(path).json()["active_id"] == key
+            assert client.get(URL + "/active").json() == {"active_id": key}
             assert (
                 client.post(path + "/repeat", json={"models": KEYS}).status_code == 409
             )
@@ -407,3 +409,16 @@ def test_published_example_can_be_read_without_private_data(tmp_path):
     samples, digest = store.freeze(manifest_path, tmp_path / "images")
     assert len(digest) == 64
     assert [s["label"] for s in samples] == ["목록"]
+
+
+def test_surface_protocol_uses_only_the_enabled_queue_and_loader(fake, manifest):
+    data, _ = fake
+    with run.exclusive(data):
+        report = run.begin(data, manifest, ["search", "surface"], "")
+    assert "4장, 12초" not in report["protocol"]
+    assert "3장 또는 8초" in report["protocol"]
+    assert "mmap for search, surface" in report["params"]["runtime"]
+    assert [m["params"]["policy"] for m in store.expose(report)["models"]] == [
+        "qwen-search-surface-v2",
+        "qwen-search-task-v2",
+    ]

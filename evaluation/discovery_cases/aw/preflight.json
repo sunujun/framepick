@@ -1,0 +1,260 @@
+[
+  {
+    "group": "aw",
+    "id": "aw-pictogram",
+    "version": "645981242c7315f2e54eb0a7787963d5a139ba89",
+    "trace": [
+      "[\"ref-fill\",\"#q\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Kampanya 일치 1개 · 다른 항목 11개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-pictogram",
+    "version": "acb28fae1fff765d29c5064c1fea27d0e295302b",
+    "trace": [
+      "[\"ref-fill\",\"#q\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Kampanya 일치 1개 · 다른 항목 0개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-studio",
+    "version": "52da5d9494053cf2a2888ec7d710cf7689669c4e",
+    "trace": [
+      "[\"button\",\"🎨 Colora Scegli un disegno e colorala con pennello e pastelli.\",1]",
+      "[\"button\",\"animali\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "동물 도안 일치 7개 · 다른 항목 9개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-studio",
+    "version": "d13a1812df4f595283784520c69fdfb604870d9c",
+    "trace": [
+      "[\"button\",\"🎨 Colora Scegli un disegno e colorala con pennello e pastelli.\",1]",
+      "[\"button\",\"animali\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "동물 도안 일치 7개 · 다른 항목 0개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-insider",
+    "version": "bc147a9fdb3e978d06986b3ea0d73e94c2fd4afb",
+    "trace": [
+      "[\"button\",\"All\",2]",
+      "[\"ref-fill\",\"#search-input\",1]",
+      "[\"button\",\"7D\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "거래 1건 · 빈 결과 안내 없음"
+  },
+  {
+    "group": "aw",
+    "id": "aw-insider",
+    "version": "fcf16bf258e6676d010910f5c705995b324d82b6",
+    "trace": [
+      "[\"button\",\"All\",2]",
+      "[\"ref-fill\",\"#search-input\",1]",
+      "[\"button\",\"7D\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "거래 0건 · 빈 결과 안내 있음"
+  },
+  {
+    "group": "aw",
+    "id": "aw-gevix",
+    "version": "d15c84d133833303c92e4354d42b78cde50a252d",
+    "trace": [
+      "[\"link\",\"Engineering\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "전체 8건 · 엔지니어링 기사 2건"
+  },
+  {
+    "group": "aw",
+    "id": "aw-gevix",
+    "version": "048ba1737ca447f0f49737c57d876a601aca9927",
+    "trace": [
+      "[\"button\",\"Engineering\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "전체 2건 · 엔지니어링 기사 2건"
+  },
+  {
+    "group": "aw",
+    "id": "aw-architecture",
+    "version": "42f0392bcdb622fae3d285e4734fef5ee1e65300",
+    "trace": [
+      "[\"button\",\"Exterior Architecture\",1]",
+      "key:Tab",
+      "[\"ref-press\",\"Enter\",1]",
+      "key:ArrowLeft"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "이전 작품 분류 · kids & play spaces"
+  },
+  {
+    "group": "aw",
+    "id": "aw-architecture",
+    "version": "3743caf889e2e5736aae3766560bf3586162d735",
+    "trace": [
+      "[\"button\",\"Exterior Architecture\",1]",
+      "key:Tab",
+      "[\"ref-press\",\"Enter\",1]",
+      "key:ArrowLeft"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "이전 작품 분류 · exterior architecture"
+  },
+  {
+    "group": "aw",
+    "id": "aw-store",
+    "version": "92a4f832a197413dc3fe8700a6706f356455ef72",
+    "trace": [
+      "[\"button\",\"Maybe Later\",1]",
+      "[\"button\",\"DESIGN\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "디자인 구독 상품 일치 4개 · 다른 항목 21개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-store",
+    "version": "79759cb3dd1882f3e2b4248ecc9ed261c342acb3",
+    "trace": [
+      "[\"button\",\"Maybe Later\",1]",
+      "[\"button\",\"DESIGN\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "디자인 구독 상품 일치 4개 · 다른 항목 0개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-parks",
+    "version": "094aa03de537363b9e9f8d3d6512f92dbf415bff",
+    "trace": [
+      "[\"button\",\"Fishing\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "장비 분류 없음 · 낚싯대 없음"
+  },
+  {
+    "group": "aw",
+    "id": "aw-parks",
+    "version": "19d2037578076aac5564d89c6bd6c13dd7c554b5",
+    "trace": [
+      "[\"button\",\"Fishing\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "장비 분류 fishing · 낚싯대 있음"
+  },
+  {
+    "group": "aw",
+    "id": "aw-hy",
+    "version": "eb3f83215d7053072801fdcdaae75b55bcff84e5",
+    "trace": [
+      "[\"button\",\"代理打造的應用\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "에이전트 응용 프로그램 일치 4개 · 다른 항목 9개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-hy",
+    "version": "d9827b94af2a75c438f8a73da7ad052d1d427461",
+    "trace": [
+      "[\"button\",\"代理打造的應用\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "에이전트 응용 프로그램 일치 4개 · 다른 항목 0개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-projects",
+    "version": "5db8a2644ffbcd7c7b46a7c7525f3a3a20207870",
+    "trace": [
+      "[\"button\",\"Games\",1]",
+      "[\"ref-fill\",\"#card-search\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Async 3D Chess 일치 1개 · 다른 항목 32개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-projects",
+    "version": "e029da3735bed8cdd0d05f88a6da31c0282c559e",
+    "trace": [
+      "[\"button\",\"Games\",1]",
+      "[\"ref-fill\",\"#card-search\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Async 3D Chess 일치 1개 · 다른 항목 0개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-wind",
+    "version": "f7754373b4275eb9dcda0985eea02050f766cb2f",
+    "trace": [
+      "[\"button\",\"展示・Demo\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "데모 프로젝트 일치 3개 · 다른 항목 3개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-wind",
+    "version": "de541e611dbff8df35b8b1e4bfa7063439c9fa9f",
+    "trace": [
+      "[\"button\",\"展示・Demo\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "데모 프로젝트 일치 3개 · 다른 항목 0개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-puzzles",
+    "version": "41adaa7415ef7123696d461390b48f21f9029bd0",
+    "trace": [
+      "[\"button\",\"Puzzles\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "목록 42개 · 퍼즐 게임 3개"
+  },
+  {
+    "group": "aw",
+    "id": "aw-puzzles",
+    "version": "f40413cc27c68c84fe4fb4f7c5a198cafdf99cdb",
+    "trace": [
+      "[\"button\",\"Puzzles\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "목록 3개 · 퍼즐 게임 3개"
+  }
+]

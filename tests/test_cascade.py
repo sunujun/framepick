@@ -140,8 +140,8 @@ def test_single_image_lazy_loading(monkeypatch, mode):
     events = []
 
     @contextmanager
-    def slot(key, *, warmup):
-        assert not warmup
+    def slot(key, *, warmup, mapped, compact=False):
+        assert not warmup and mapped and not compact
         events.append(key)
         try:
             yield ci.Slot(99, Path(key), 0)

@@ -1,0 +1,347 @@
+[
+  {
+    "id": "cabrera-content",
+    "project": "Cabrera Elite Baseball",
+    "title": "프로모션 링크보다 먼저 본문 바로가기 표시",
+    "goal": "On the homepage, the first Tab should reveal a visible Skip to content link before the promotion.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/inglowworld02/Cabrera-Elite-Prospect/commit/10a8e5e966b87a3575a3e851826c74d00b022fa5",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5100/",
+        "version": "033bf18cac6ce835615af042eee958408bc8ec8c"
+      },
+      {
+        "url": "http://127.0.0.1:5101/",
+        "version": "10a8e5e966b87a3575a3e851826c74d00b022fa5"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "odo-mobile",
+    "project": "Odometer",
+    "title": "모바일 헤더에서 로고 다음에 메뉴로 이동",
+    "goal": "On a phone, the second Tab should focus the Menu control next to the Odometer logo.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/modirniya/odo-landing/commit/acf0733a00f632ae82cd757ae1cc9def32322af3",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5102/",
+        "version": "a537abc2b663b0d4a48ecec089d834c5b13c82dd"
+      },
+      {
+        "url": "http://127.0.0.1:5103/",
+        "version": "acf0733a00f632ae82cd757ae1cc9def32322af3"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "pd-design",
+    "project": "Paolo Diomede",
+    "title": "디자인 선택 메뉴를 열고 첫 옵션으로 이동",
+    "goal": "Open Select design theme, then press Tab once. Focus should move to the Elegant Frame option in the menu.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/pdiomede/pdiomede.com/commit/9fa57eb60e2625197bd66cbe8038c82f99b37b8a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5104/",
+        "version": "37bf9b27f5018c3b4b32af61fbc3bd71d6773ff2"
+      },
+      {
+        "url": "http://127.0.0.1:5105/",
+        "version": "9fa57eb60e2625197bd66cbe8038c82f99b37b8a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#design-selector-button"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "remodel-skip",
+    "project": "Resilience Remodeling",
+    "title": "헤더를 건너뛸 수 있는 첫 키보드 링크",
+    "goal": "The first Tab on the homepage should reveal a visible Skip to main content link.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/danieljuliusstein/staticSite/commit/75b046eb25ef8a9887dac6aafe04ed2513ad3d09",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5106/",
+        "version": "24a25724564f4a25fad559423e150986cd47e27a"
+      },
+      {
+        "url": "http://127.0.0.1:5107/",
+        "version": "75b046eb25ef8a9887dac6aafe04ed2513ad3d09"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "rowlins-toggle",
+    "project": "Jerry Rowlins Portfolio",
+    "title": "모바일 첫 키 입력으로 탐색 메뉴에 접근",
+    "goal": "On mobile, the first Tab should focus the Open menu button in the header.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Row-lins24/Row-lins24.github.io/commit/fbd09df0c81232e31a8bc49cb45cfaa618a4bc5d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5108/",
+        "version": "6244433c94b62bc9f02c8d0bed808af54394f371"
+      },
+      {
+        "url": "http://127.0.0.1:5109/",
+        "version": "fbd09df0c81232e31a8bc49cb45cfaa618a4bc5d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "lee-entry",
+    "project": "LEE Portfolio",
+    "title": "모바일 메뉴를 열 때 첫 링크에 포커스 전달",
+    "goal": "Opening the mobile navigation menu should move focus to the first link, 首页 (Home).",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/Leehuailin/Leehuailin/commit/eef289a35a1ca1c7a71454c2f5a15e6db0ef8ca2",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5110/",
+        "version": "bda49357fd20daf2d43e772a789798eef106a755"
+      },
+      {
+        "url": "http://127.0.0.1:5111/",
+        "version": "eef289a35a1ca1c7a71454c2f5a15e6db0ef8ca2"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#hamburger"
+      }
+    ]
+  },
+  {
+    "id": "saung-book",
+    "project": "Saung Hadis",
+    "title": "맨 끝에서 역순으로 마지막 도서 카드에 접근",
+    "goal": "The first Shift+Tab from the end of the homepage should focus the Sunan ad-Dārimī book card.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/hamdisaepulalamsyah/saung-hadis/commit/9cc9bcafeca0468c8befc5f28439261f4db8ab3c",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5112/",
+        "version": "df8db5167f504f40279bc2bd06a7a34954c211e6"
+      },
+      {
+        "url": "http://127.0.0.1:5113/",
+        "version": "9cc9bcafeca0468c8befc5f28439261f4db8ab3c"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "ride-flip",
+    "project": "Ride Bangla Digital Card",
+    "title": "첫 키 입력으로 명함 앞면에 접근",
+    "goal": "The first Tab should focus the Flip card to back control on the front of the digital business card.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/ridebangla/CEO-NFC-Visiting-Card-/commit/dc3b6aeed8b0a3e657b404a01828b40a3fdecddf",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5114/",
+        "version": "a5fe5ffa560321d54f61bcc30cc2752dd74bde78"
+      },
+      {
+        "url": "http://127.0.0.1:5115/",
+        "version": "dc3b6aeed8b0a3e657b404a01828b40a3fdecddf"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "releases-card",
+    "project": "2240 Releases",
+    "title": "역순으로 마지막 음반 카드에 접근",
+    "goal": "The second Shift+Tab from the end of Releases should focus the Is It Even Easier? release card.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/2240LLC/2240-web/commit/e558d24a8cf619aebae4bbf5f70377f3b09e6d42",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5116/releases.html",
+        "version": "50ed71cd52542708b8d4dfe3ae20ee38fed07781"
+      },
+      {
+        "url": "http://127.0.0.1:5117/releases.html",
+        "version": "e558d24a8cf619aebae4bbf5f70377f3b09e6d42"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "pj-period",
+    "project": "PJ Trades",
+    "title": "결제 주기 탭에서 오른쪽 키로 이동",
+    "goal": "In the billing period section, press Tab once to focus Monthly, then ArrowRight. Focus should move to the 6-Month tab.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/vinnym1229-del/vjm-site/commit/10cd18cab9a3646c5fd17371b7dbc29f99ef92c7",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5118/#bundles",
+        "version": "575c14f9441c12528c4cbe1ebef6e163389e083b"
+      },
+      {
+        "url": "http://127.0.0.1:5119/#bundles",
+        "version": "10cd18cab9a3646c5fd17371b7dbc29f99ef92c7"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "ArrowRight"
+      }
+    ]
+  },
+  {
+    "id": "redline-articles",
+    "project": "Redline Site Services",
+    "title": "중복 링크를 건너뛰고 이전 기사 제목으로 이동",
+    "goal": "Starting at Contact, the second Shift+Tab should reach the What Causes Septic Line Breaks in Monroe & Union County article title.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/gpellis87/redline-site-demo/commit/46a140d8fccdc43a1df434788a0cf14ae26d275d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5120/#contact",
+        "version": "46586b2084e3ba63bd825af670df15ab982a6f35"
+      },
+      {
+        "url": "http://127.0.0.1:5121/#contact",
+        "version": "46a140d8fccdc43a1df434788a0cf14ae26d275d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "boyd-contact",
+    "project": "Isaiah Boyd Portfolio",
+    "title": "프로젝트 탭에서 End로 끝 탭에 도달",
+    "goal": "Press Tab twice to focus Projects, then press End. The Contact tab should receive focus.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/isaiahagi/isaiah-boyd/commit/99b89e03e76befd4c409f652262ca966ea039db5",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5122/",
+        "version": "70f73a09e2ea62d8228d426691be97a10d50c010"
+      },
+      {
+        "url": "http://127.0.0.1:5123/",
+        "version": "99b89e03e76befd4c409f652262ca966ea039db5"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "End"
+      }
+    ]
+  }
+]

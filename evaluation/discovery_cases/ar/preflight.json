@@ -1,0 +1,252 @@
+[
+  {
+    "group": "ar",
+    "id": "ar-zyekh",
+    "version": "b222de50acbc9f2224b7dd33aa8df946356247e3",
+    "trace": [
+      "[\"button\",\"[ Developer Utilities (9) ]\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "개발 도구 일치 5개 · 다른 항목 22개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-zyekh",
+    "version": "b539e68c7e31a614b17b693ec92eee308c2b8e5a",
+    "trace": [
+      "[\"button\",\"[ Developer Utilities (5) ]\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "개발 도구 일치 5개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-six",
+    "version": "c4e36761f8520ddb70142fcdfb4cabfc43a91ff2",
+    "trace": [
+      "[\"button\",\"Scroll17\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "스크롤 효과 일치 17개 · 다른 항목 59개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-six",
+    "version": "5fcfc3c12557701f4690ddabbdaf229408c61a94",
+    "trace": [
+      "[\"button\",\"Scroll17\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "스크롤 효과 일치 17개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-prompt",
+    "version": "3cb8cc1cdf83774c2bc5d1862a8d9aec00c88c2d",
+    "trace": [
+      "[\"ref-fill\",\"#search-tools\",1]",
+      "[\"button\",\"Typography\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Binder 검색과 Typography 필터를 함께 적용한 결과 1개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-prompt",
+    "version": "7d658783b04e67abf75503ac7b28e2e19cf07b7c",
+    "trace": [
+      "[\"ref-fill\",\"#search-tools\",1]",
+      "[\"button\",\"Typography\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Binder 검색과 Typography 필터를 함께 적용한 결과 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-ycs",
+    "version": "231b49246d1d478255f5ea7d88892c2bc5b7cf8a",
+    "trace": [
+      "[\"button\",\"Characters\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Usagi Psyduck 일치 0개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-ycs",
+    "version": "061aae4a1afe1af94e743920b491c7e3b72bf56e",
+    "trace": [
+      "[\"button\",\"Characters\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Usagi Psyduck 일치 1개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-waffle",
+    "version": "b468ac6a15c3870ccbad940084684a49a9fe4747",
+    "trace": [
+      "[\"button\",\"▸ OMELET BREAKFASTS 56\",1]",
+      "[\"button\",\"Milk\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "오믈렛 카드 5개 · 빈 카드 4개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-waffle",
+    "version": "9e45e771b85bdfbb7a80bdf8a8c730f7dfcddc0b",
+    "trace": [
+      "[\"button\",\"▸ OMELET BREAKFASTS 56\",1]",
+      "[\"button\",\"Milk\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "오믈렛 카드 1개 · 빈 카드 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-bmx",
+    "version": "6f989eb36923d5af4992d2efd3f57aded85d292a",
+    "trace": [
+      "[\"ref-fill\",\"#dict-search\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "가이드 10개 · 사전 항목 1개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-bmx",
+    "version": "fe3f7083400476c71f255e94b59feb7d5448a119",
+    "trace": [
+      "[\"ref-fill\",\"#dict-search\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "가이드 1개 · 사전 항목 1개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-spaatz",
+    "version": "2867cf866da1fa891188632abb303cdf0d77f8d2",
+    "trace": [
+      "[\"button\",\"Search\",1]",
+      "[\"ref-fill\",\"#search\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Helium 검색 결과 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-spaatz",
+    "version": "63f62993ee710f328271d10040b4be4c5d406cfd",
+    "trace": [
+      "[\"button\",\"Search\",1]",
+      "[\"ref-fill\",\"#search\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Helium 검색 결과 4개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-pilot",
+    "version": "7db255b5fdd768919b63ee15a947bad821d18ea5",
+    "trace": [
+      "[\"button\",\"대출·신용\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "대출·신용 일치 8개 · 다른 항목 38개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-pilot",
+    "version": "02fcf1e678a8c71b219769c0ef584dfb90901c7b",
+    "trace": [
+      "[\"button\",\"대출·신용\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "대출·신용 일치 8개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-world",
+    "version": "72e12e5acfe6216c2b262b2931ff4d12408c3bac",
+    "trace": [
+      "[\"button\",\"정치/외교3\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "정치/외교 일치 3개 · 다른 항목 7개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-world",
+    "version": "5828738f1d7eb23366160a44c99802a049c90b9a",
+    "trace": [
+      "[\"button\",\"정치/외교3\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "정치/외교 일치 3개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-poza",
+    "version": "ffac6fe4af9886153cdef4c11f4cba4b21fc8dc3",
+    "trace": [
+      "[\"button\",\"Kategorie\",1]",
+      "[\"button\",\"AI i technologia\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "AI 기사 일치 1개 · 다른 항목 16개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-poza",
+    "version": "5af5c5dfb88704316092aacf04f5dc61415a703f",
+    "trace": [
+      "[\"button\",\"Kategorie\",1]",
+      "[\"button\",\"AI i technologia\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "AI 기사 일치 1개 · 다른 항목 0개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-mortify",
+    "version": "c13f5cbd566373b48e62c5652e09d2564419817a",
+    "trace": [
+      "[\"button\",\"Custom Software\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "Custom Software 일치 1개 · 다른 항목 34개"
+  },
+  {
+    "group": "ar",
+    "id": "ar-mortify",
+    "version": "51551f30749836e057ab6cce65c8ce076d47cfb0",
+    "trace": [
+      "[\"button\",\"Custom Software\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "Custom Software 일치 1개 · 다른 항목 0개"
+  }
+]

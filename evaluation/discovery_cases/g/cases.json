@@ -1,0 +1,120 @@
+[
+  {
+    "id": "help-back",
+    "project": "JLJ Homepage",
+    "title": "번역 안내 종료 후 포커스 복귀",
+    "goal": "Dismissing the translation help dialog with its close control should restore keyboard focus to the launcher.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jasonlamardjones/jasonlamardjones.github.io/commit/ec20a5bab45c28612d43e883b854336072d6bade",
+    "versions": [
+      {
+        "version": "750e35b7e9f86cfe0339f2763c18e34b30f318dc",
+        "url": "http://127.0.0.1:4818/"
+      },
+      {
+        "version": "ec20a5bab45c28612d43e883b854336072d6bade",
+        "url": "http://127.0.0.1:4816/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#homeTranslateBtn"
+      },
+      {
+        "action": "click",
+        "selector": "#homeTranslateClose"
+      }
+    ]
+  },
+  {
+    "id": "help-dismiss",
+    "project": "JLJ Homepage",
+    "title": "키보드로 번역 안내 닫기",
+    "goal": "Escape should dismiss the translation assistance dialog.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jasonlamardjones/jasonlamardjones.github.io/commit/ec20a5bab45c28612d43e883b854336072d6bade",
+    "versions": [
+      {
+        "version": "750e35b7e9f86cfe0339f2763c18e34b30f318dc",
+        "url": "http://127.0.0.1:4818/"
+      },
+      {
+        "version": "ec20a5bab45c28612d43e883b854336072d6bade",
+        "url": "http://127.0.0.1:4816/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#homeTranslateBtn"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-escape",
+    "project": "JLJ Homepage",
+    "title": "키보드로 모바일 메뉴 접기",
+    "goal": "The compact site navigation should collapse on Escape.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/jasonlamardjones/jasonlamardjones.github.io/commit/ec20a5bab45c28612d43e883b854336072d6bade",
+    "versions": [
+      {
+        "version": "750e35b7e9f86cfe0339f2763c18e34b30f318dc",
+        "url": "http://127.0.0.1:4818/"
+      },
+      {
+        "version": "ec20a5bab45c28612d43e883b854336072d6bade",
+        "url": "http://127.0.0.1:4816/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Escape"
+      }
+    ]
+  },
+  {
+    "id": "nav-toggle",
+    "project": "JLJ Homepage",
+    "title": "모바일 메뉴의 열기와 닫기",
+    "goal": "The expanded mobile navigation menu should collapse when dismissed using its toggle.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/jasonlamardjones/jasonlamardjones.github.io/commit/ec20a5bab45c28612d43e883b854336072d6bade",
+    "versions": [
+      {
+        "version": "750e35b7e9f86cfe0339f2763c18e34b30f318dc",
+        "url": "http://127.0.0.1:4818/"
+      },
+      {
+        "version": "ec20a5bab45c28612d43e883b854336072d6bade",
+        "url": "http://127.0.0.1:4816/"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      },
+      {
+        "action": "click",
+        "selector": ".nav-toggle"
+      }
+    ]
+  }
+]

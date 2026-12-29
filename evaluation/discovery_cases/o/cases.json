@@ -1,0 +1,151 @@
+[
+  {
+    "id": "kariri-language",
+    "project": "Kariri Portfolio",
+    "title": "닫힌 탐색 메뉴를 건너뛰고 언어 전환 버튼에 도달",
+    "goal": "Forward keyboard navigation in the mobile header should reach the language switcher without entering the collapsed navigation.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/M3X0H/kariri/commit/f1503b74141a2c36ce7e451be21de4373110faef",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4960/",
+        "version": "28e60c1efd4ecda6dc00c61e9d0a201d7d6c33f3"
+      },
+      {
+        "url": "http://127.0.0.1:4962/",
+        "version": "f1503b74141a2c36ce7e451be21de4373110faef"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "kariri-profile",
+    "project": "Kariri Portfolio",
+    "title": "도입부의 직업 네트워크 링크에 역방향 포커스 이동",
+    "goal": "Tabbing backwards from the end of the page should reach the professional networking link in the introductory profile.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/M3X0H/kariri/commit/f1503b74141a2c36ce7e451be21de4373110faef",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4960/",
+        "version": "28e60c1efd4ecda6dc00c61e9d0a201d7d6c33f3"
+      },
+      {
+        "url": "http://127.0.0.1:4962/",
+        "version": "f1503b74141a2c36ce7e451be21de4373110faef"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "legal-skip",
+    "project": "Marketplace Legal Practice",
+    "title": "본문 건너뛰기 링크와 홈 로고의 포커스 순서",
+    "goal": "The keyboard tab order should offer a visible shortcut to the main content before reaching the header logo.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/zegizegic-star/-/commit/2053d6d935b1b116feddc32c2c156a4c96549c02",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4964/",
+        "version": "04808c10e0f32ced183d80d48f050475e2273938"
+      },
+      {
+        "url": "http://127.0.0.1:4966/",
+        "version": "2053d6d935b1b116feddc32c2c156a4c96549c02"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "legal-consent",
+    "project": "Marketplace Legal Practice",
+    "title": "페이지 하단에서 개인정보 처리 동의 링크로 역방향 이동",
+    "goal": "Reverse keyboard navigation from the bottom of the mobile page should reach the data processing consent link in the footer.",
+    "width": 390,
+    "height": 844,
+    "source": "https://github.com/zegizegic-star/-/commit/2053d6d935b1b116feddc32c2c156a4c96549c02",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:4964/",
+        "version": "04808c10e0f32ced183d80d48f050475e2273938"
+      },
+      {
+        "url": "http://127.0.0.1:4966/",
+        "version": "2053d6d935b1b116feddc32c2c156a4c96549c02"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  }
+]

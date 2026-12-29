@@ -1,0 +1,4113 @@
+[
+  {
+    "sample": "001",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998262879350556,
+      "modal": 2.7437446965338532e-05,
+      "inline": 0.00010211312461055159,
+      "other": 4.416149336848269e-05
+    },
+    "selected": false,
+    "score": 0.045122,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.045
+    ],
+    "ms": 17.21,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2520542670646515,
+        0.06550310829779635,
+        0.5054388148566971,
+        0.08528348400403232
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2520542670646515,
+        0.06550310829779635,
+        0.5054388148566971,
+        0.08528348400403232
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.037194,
+      "promoted": false,
+      "reason": "none",
+      "ms": 15.031
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.989923,
+      "modal": 0.003839,
+      "pixel_search": 0.98094,
+      "pixel_modal": 0.007555,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "002",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9926507918782823,
+      "modal": 0.002354799743016766,
+      "inline": 0.0047765962087375985,
+      "other": 0.00021781216996322758
+    },
+    "selected": false,
+    "score": 0.027173,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.35
+    ],
+    "ms": 14.846,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777785264148,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.11177777785264148,
+        1.0,
+        0.21600000000000003
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.959542,
+      "promoted": false,
+      "reason": "none",
+      "ms": 10.883
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.930314,
+      "modal": 0.01059,
+      "pixel_search": 0.866667,
+      "pixel_modal": 0.016968,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "003",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0475
+      ]
+    ],
+    "probabilities": {
+      "search": 0.01671210833107496,
+      "modal": 2.8377180107013636e-05,
+      "inline": 0.9821968314021651,
+      "other": 0.0010626830866529008
+    },
+    "selected": true,
+    "score": 0.938184,
+    "proposal": [
+      0.071875,
+      0.79,
+      0.9125,
+      0.18
+    ],
+    "ms": 21.562,
+    "purpose": {
+      "state": "inline",
+      "box": [
+        0.071875,
+        0.79,
+        0.9125,
+        0.18
+      ],
+      "iou": 0.0,
+      "raw_box": [
+        0.6616234549948574,
+        0.061713507126281236,
+        0.26982563624303535,
+        0.1420072424724375
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.071875,
+        0.79,
+        0.9125,
+        0.18
+      ],
+      "iou": 0.0,
+      "raw_box": [
+        0.6616234549948574,
+        0.061713507126281236,
+        0.26982563624303535,
+        0.1420072424724375
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.111031,
+      "promoted": false,
+      "reason": "none",
+      "ms": 18.081
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.008254,
+      "modal": 0.003718,
+      "pixel_search": 0.012107,
+      "pixel_modal": 0.007268,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "004",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.18
+      ]
+    ],
+    "probabilities": {
+      "search": 0.03240202156833728,
+      "modal": 0.036884190522174384,
+      "inline": 0.9048400191682717,
+      "other": 0.02587376874121648
+    },
+    "selected": false,
+    "score": 0.786353,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.22
+    ],
+    "ms": 21.974,
+    "purpose": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.6525858533345392,
+        0.2606763523195829,
+        0.34724516149967144,
+        0.1794610950920842
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.6525858533345392,
+        0.2606763523195829,
+        0.34724516149967144,
+        0.1794610950920842
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.006983,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.772
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": "설정",
+      "score": 0.010456,
+      "applied": false
+    },
+    "route": {
+      "search": 0.046146,
+      "modal": 0.014153,
+      "pixel_search": 0.068871,
+      "pixel_modal": 0.011296,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "005",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9999334062119086,
+      "modal": 1.0873889160008773e-06,
+      "inline": 5.1208726068568314e-05,
+      "other": 1.4297673106778784e-05
+    },
+    "selected": false,
+    "score": 0.817363,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 16.16,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.043933096018222595,
+        0.08842981522945277,
+        0.9237692954635548,
+        0.10555687387109446
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.043933096018222595,
+        0.08842981522945277,
+        0.9237692954635548,
+        0.10555687387109446
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.065635,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.915
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.915174,
+      "modal": 0.001087,
+      "pixel_search": 0.830477,
+      "pixel_modal": 0.002166,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "006",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.06
+      ],
+      [
+        0.0,
+        0.84,
+        1.0,
+        0.16
+      ]
+    ],
+    "probabilities": {
+      "search": 0.048106463041824685,
+      "modal": 0.0006152518563507642,
+      "inline": 0.8914514583055381,
+      "other": 0.05982682679628652
+    },
+    "selected": true,
+    "score": 0.886967,
+    "proposal": [
+      0.015625,
+      0.79,
+      0.359375,
+      0.18
+    ],
+    "ms": 18.927,
+    "purpose": {
+      "state": "inline",
+      "box": [
+        0.015625,
+        0.79,
+        0.359375,
+        0.18
+      ],
+      "iou": 0.2625109745390694,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.015625,
+        0.79,
+        0.359375,
+        0.18
+      ],
+      "iou": 0.2625109745390694,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.023902,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.085
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.01702,
+      "modal": 0.000529,
+      "pixel_search": 0.006132,
+      "pixel_modal": 0.000504,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "007",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.7825,
+        1.0,
+        0.2175
+      ]
+    ],
+    "probabilities": {
+      "search": 0.011480674227953557,
+      "modal": 0.001540709883228891,
+      "inline": 0.8526823075493509,
+      "other": 0.13429630833946668
+    },
+    "selected": true,
+    "score": 0.96769,
+    "proposal": [
+      0.0,
+      0.715,
+      1.0,
+      0.285
+    ],
+    "ms": 23.688,
+    "purpose": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.715,
+        1.0,
+        0.285
+      ],
+      "iou": 0.7631578947368424,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.715,
+        1.0,
+        0.285
+      ],
+      "iou": 0.7631578947368424,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.059443,
+      "promoted": false,
+      "reason": "none",
+      "ms": 22.195
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.357572,
+      "modal": 0.007666,
+      "pixel_search": 0.708548,
+      "pixel_modal": 0.013353,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "008",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.14681812969994673,
+      "modal": 0.0018665579105373717,
+      "inline": 0.7748325871036772,
+      "other": 0.07648272528583873
+    },
+    "selected": false,
+    "score": 0.144504,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.19
+    ],
+    "ms": 15.221,
+    "purpose": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.701811,
+      "promoted": false,
+      "reason": "none",
+      "ms": 12.582
+    },
+    "verdict": {
+      "before": "목록",
+      "candidate": "목록",
+      "score": 0.680919,
+      "applied": false
+    },
+    "route": {
+      "search": 0.20595,
+      "modal": 0.013132,
+      "pixel_search": 0.313298,
+      "pixel_modal": 0.011921,
+      "promoted": false,
+      "before": "keep"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "009",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.007999492148048666,
+      "modal": 0.37559803401656394,
+      "inline": 0.045787154501792486,
+      "other": 0.5706153193335949
+    },
+    "selected": true,
+    "score": 0.962413,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 15.616,
+    "purpose": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": [
+        0.203125,
+        0.383333,
+        0.625,
+        0.283333
+      ],
+      "raw_iou": 0.9882364567487726,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [
+      [
+        0.203125,
+        0.385,
+        0.625,
+        0.28
+      ]
+    ],
+    "structure_pass": {
+      "panel": [
+        0.203125,
+        0.383333,
+        0.625,
+        0.283333
+      ],
+      "quality": 0.94137,
+      "repeat": 0.285058,
+      "promoted": false,
+      "reason": "none",
+      "ms": 20.401
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": "설정",
+      "score": 0.846905,
+      "applied": false
+    },
+    "route": {
+      "search": 0.049487,
+      "modal": 0.516261,
+      "pixel_search": 0.09358,
+      "pixel_modal": 0.548253,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "010",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.06
+      ]
+    ],
+    "probabilities": {
+      "search": 0.021974944373845538,
+      "modal": 0.01367382139969368,
+      "inline": 0.24533014144609624,
+      "other": 0.7190210927803645
+    },
+    "selected": false,
+    "score": 0.48105,
+    "proposal": [
+      0.49375,
+      0.555,
+      0.490625,
+      0.415
+    ],
+    "ms": 20.783,
+    "purpose": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.090837,
+      "promoted": false,
+      "reason": "none",
+      "ms": 21.265
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.116796,
+      "modal": 0.009476,
+      "pixel_search": 0.200029,
+      "pixel_modal": 0.009288,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "011",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ]
+    ],
+    "probabilities": {
+      "search": 0.017869974656229488,
+      "modal": 0.00457843894339886,
+      "inline": 0.6306235951098212,
+      "other": 0.3469279912905504
+    },
+    "selected": true,
+    "score": 0.975343,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.095
+    ],
+    "ms": 16.722,
+    "purpose": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.095
+      ],
+      "iou": 0.6785714285714282,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.095
+      ],
+      "iou": 0.6785714285714282,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.339961,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.958
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.356834,
+      "modal": 0.015976,
+      "pixel_search": 0.70166,
+      "pixel_modal": 0.017857,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "012",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0032468538470918,
+      "modal": 0.5832365062588084,
+      "inline": 0.3662168109256057,
+      "other": 0.04729982896849409
+    },
+    "selected": false,
+    "score": 0.836856,
+    "proposal": [
+      0.0,
+      0.965,
+      1.0,
+      0.035
+    ],
+    "ms": 20.298,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [
+      [
+        0.453125,
+        0.665,
+        0.546875,
+        0.335
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.045656,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.205
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": "설정",
+      "score": 0.346398,
+      "applied": false
+    },
+    "route": {
+      "search": 0.125491,
+      "modal": 0.563541,
+      "pixel_search": 0.24209,
+      "pixel_modal": 0.456385,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": 0.24490757500305796,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "013",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.09
+      ]
+    ],
+    "probabilities": {
+      "search": 0.9878160041566157,
+      "modal": 5.9384704083522394e-05,
+      "inline": 0.009005464401953127,
+      "other": 0.0031191467373475738
+    },
+    "selected": false,
+    "score": 0.852882,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.07
+    ],
+    "ms": 16.084,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.03162720415747544,
+        0.08570491011001621,
+        0.9497433541850491,
+        0.11286032852996758
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.03162720415747544,
+        0.08570491011001621,
+        0.9497433541850491,
+        0.11286032852996758
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.29172,
+      "promoted": false,
+      "reason": "none",
+      "ms": 12.313
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.898656,
+      "modal": 0.004993,
+      "pixel_search": 0.852444,
+      "pixel_modal": 0.007118,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "014",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0023527758319217924,
+      "modal": 0.6967743380123472,
+      "inline": 0.03387869937668206,
+      "other": 0.2669941867790489
+    },
+    "selected": false,
+    "score": 0.598301,
+    "proposal": [
+      0.0,
+      0.73,
+      1.0,
+      0.27
+    ],
+    "ms": 20.481,
+    "purpose": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [
+      [
+        0.1484375,
+        0.145,
+        0.703125,
+        0.71
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.382989,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.093
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.045779,
+      "modal": 0.59098,
+      "pixel_search": 0.090534,
+      "pixel_modal": 0.422741,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "설정",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "015",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.023287852943202066,
+      "modal": 0.8217113702403479,
+      "inline": 0.001504653922750276,
+      "other": 0.15349612289369988
+    },
+    "selected": false,
+    "score": 0.857801,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 18.002,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.009253224805766513,
+        0.10907218489338211,
+        0.9693261087634669,
+        0.4070625559632358
+      ],
+      "raw_iou": 0.1890260745352063,
+      "dialog_box": [
+        0.009253224805766513,
+        0.10907218489338211,
+        0.9693261087634669,
+        0.4070625559632358
+      ],
+      "dialog_iou": 0.1890260745352063
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.009253224805766513,
+        0.10907218489338211,
+        0.9693261087634669,
+        0.4070625559632358
+      ],
+      "raw_iou": 0.1890260745352063,
+      "dialog_box": [
+        0.009253224805766513,
+        0.10907218489338211,
+        0.9693261087634669,
+        0.4070625559632358
+      ],
+      "dialog_iou": 0.1890260745352063
+    },
+    "dialogs": [
+      [
+        0.25625,
+        0.335,
+        0.4875,
+        0.33
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.094578,
+      "promoted": false,
+      "reason": "none",
+      "ms": 15.985
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": "설정",
+      "score": 0.890923,
+      "applied": false
+    },
+    "route": {
+      "search": 0.077867,
+      "modal": 0.445315,
+      "pixel_search": 0.091924,
+      "pixel_modal": 0.013065,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": "설정",
+      "score": 0.7312590242896743,
+      "applied": false,
+      "before": "설정",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "016",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0014455591597437856,
+      "modal": 0.11083933507381216,
+      "inline": 0.059782188140273355,
+      "other": 0.8279329176261706
+    },
+    "selected": true,
+    "score": 0.926038,
+    "proposal": [
+      0.0,
+      0.945,
+      1.0,
+      0.055
+    ],
+    "ms": 27.335,
+    "purpose": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.945,
+        1.0,
+        0.055
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.945,
+        1.0,
+        0.055
+      ],
+      "iou": 0.0,
+      "raw_box": [
+        0.299479,
+        0.245833,
+        0.401042,
+        0.508333
+      ],
+      "raw_iou": 0.9908620786740855,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [
+      [
+        0.3,
+        0.2475,
+        0.4,
+        0.505
+      ]
+    ],
+    "structure_pass": {
+      "panel": [
+        0.299479,
+        0.245833,
+        0.401042,
+        0.508333
+      ],
+      "quality": 0.998123,
+      "repeat": 0.188566,
+      "promoted": false,
+      "reason": "none",
+      "ms": 23.031
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": "설정",
+      "score": 0.487538,
+      "applied": false
+    },
+    "route": {
+      "search": 0.431492,
+      "modal": 0.085747,
+      "pixel_search": 0.861897,
+      "pixel_modal": 0.095953,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "017",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.1270827747820671,
+      "modal": 0.004933784173772782,
+      "inline": 0.7826788074034677,
+      "other": 0.08530463364069232
+    },
+    "selected": false,
+    "score": 0.348206,
+    "proposal": [
+      0.0,
+      0.76,
+      1.0,
+      0.23
+    ],
+    "ms": 20.361,
+    "purpose": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.007681,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.241
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.140465,
+      "modal": 0.009328,
+      "pixel_search": 0.187849,
+      "pixel_modal": 0.010887,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "018",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0575
+      ]
+    ],
+    "probabilities": {
+      "search": 0.028155899115113132,
+      "modal": 0.006936427533261077,
+      "inline": 0.27401891790011484,
+      "other": 0.690888755451511
+    },
+    "selected": true,
+    "score": 0.946815,
+    "proposal": [
+      0.0,
+      0.02,
+      1.0,
+      0.035
+    ],
+    "ms": 23.897,
+    "purpose": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.02,
+        1.0,
+        0.035
+      ],
+      "iou": 0.6086956521739132,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.02,
+        1.0,
+        0.035
+      ],
+      "iou": 0.6086956521739132,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.277336,
+      "promoted": false,
+      "reason": "none",
+      "ms": 22.219
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.052121,
+      "modal": 0.006525,
+      "pixel_search": 0.078157,
+      "pixel_modal": 0.004368,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "019",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.3106282740215852,
+      "modal": 0.04044586379707174,
+      "inline": 0.12415127995691567,
+      "other": 0.5247745822244274
+    },
+    "selected": false,
+    "score": 0.327577,
+    "proposal": [
+      0.015625,
+      0.555,
+      0.490625,
+      0.415
+    ],
+    "ms": 16.413,
+    "purpose": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.195312,
+        0.216667,
+        0.609375,
+        0.566667
+      ],
+      "raw_iou": 0.9926448519461354,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [
+      [
+        0.1953125,
+        0.22,
+        0.609375,
+        0.5625
+      ]
+    ],
+    "structure_pass": {
+      "panel": [
+        0.195312,
+        0.216667,
+        0.609375,
+        0.566667
+      ],
+      "quality": 0.973923,
+      "repeat": 0.187969,
+      "promoted": false,
+      "reason": "none",
+      "ms": 17.14
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.168474,
+      "modal": 0.423772,
+      "pixel_search": 0.136421,
+      "pixel_modal": 0.820611,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "020",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.9896471328286007,
+      "modal": 2.670346905937513e-05,
+      "inline": 0.006859782479960764,
+      "other": 0.0034663812223791435
+    },
+    "selected": false,
+    "score": 0.668087,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 29.327,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.04659130960990204,
+        1.0,
+        0.2464551734975709
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.04659130960990204,
+        1.0,
+        0.2464551734975709
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.188941,
+      "promoted": false,
+      "reason": "none",
+      "ms": 25.54
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.634246,
+      "modal": 0.002532,
+      "pixel_search": 0.27069,
+      "pixel_modal": 0.005011,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "021",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.3754158476447534,
+      "modal": 0.6236356176925163,
+      "inline": 0.0007128153746673725,
+      "other": 0.00023571928806295322
+    },
+    "selected": false,
+    "score": 0.753177,
+    "proposal": [
+      0.0,
+      0.77,
+      1.0,
+      0.15
+    ],
+    "ms": 17.072,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.225791530451247,
+        0.11537892154746723,
+        0.5793418696722561,
+        0.18531019144881553
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.225791530451247,
+        0.11537892154746723,
+        0.5793418696722561,
+        0.18531019144881553
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.118973,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.952
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": "설정",
+      "score": 0.094639,
+      "applied": false
+    },
+    "route": {
+      "search": 0.730253,
+      "modal": 0.212904,
+      "pixel_search": 0.477655,
+      "pixel_modal": 0.409147,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "022",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9991967851659892,
+      "modal": 4.85577418932757e-06,
+      "inline": 0.000755082380923932,
+      "other": 4.3276678897424636e-05
+    },
+    "selected": false,
+    "score": 0.139146,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 14.867,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.18321119397365065,
+        0.07572986778655934,
+        0.6409861978026985,
+        0.14622281342688137
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.18321119397365065,
+        0.07572986778655934,
+        0.6409861978026985,
+        0.14622281342688137
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.209611,
+      "promoted": false,
+      "reason": "none",
+      "ms": 10.896
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.990433,
+      "modal": 0.000473,
+      "pixel_search": 0.982004,
+      "pixel_modal": 0.000911,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "023",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9235819437893936,
+      "modal": 0.06963772735553102,
+      "inline": 0.006490138210719896,
+      "other": 0.0002901906443555079
+    },
+    "selected": false,
+    "score": 0.876229,
+    "proposal": [
+      0.015625,
+      0.79,
+      0.9125,
+      0.18
+    ],
+    "ms": 18.847,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.06425667730790985,
+        0.193137502306293,
+        0.8704087683216803,
+        0.7893390532624138
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.06425667730790985,
+        0.193137502306293,
+        0.8704087683216803,
+        0.7893390532624138
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.821189,
+      "promoted": false,
+      "reason": "none",
+      "ms": 14.9
+    },
+    "verdict": {
+      "before": "목록",
+      "candidate": "설정",
+      "score": 0.332881,
+      "applied": false
+    },
+    "route": {
+      "search": 0.836446,
+      "modal": 0.010517,
+      "pixel_search": 0.680696,
+      "pixel_modal": 0.01384,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "024",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.055
+      ]
+    ],
+    "probabilities": {
+      "search": 0.4993578803443029,
+      "modal": 6.95473148152335e-05,
+      "inline": 0.48622699455264157,
+      "other": 0.01434557778824021
+    },
+    "selected": false,
+    "score": 0.850715,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 20.899,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.182379789003281,
+        0.054460544798459826,
+        0.616886847915688,
+        0.4360284223968304
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.182379789003281,
+        0.054460544798459826,
+        0.616886847915688,
+        0.4360284223968304
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.980121,
+      "promoted": false,
+      "reason": "none",
+      "ms": 15.07
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": "목록",
+      "score": 0.640357,
+      "applied": false
+    },
+    "route": {
+      "search": 0.34423,
+      "modal": 0.00651,
+      "pixel_search": 0.356834,
+      "pixel_modal": 0.005902,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "025",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.205,
+        1.0,
+        0.075
+      ]
+    ],
+    "probabilities": {
+      "search": 0.011668558437107126,
+      "modal": 0.004752225336005231,
+      "inline": 0.2054015025029238,
+      "other": 0.7781777137239639
+    },
+    "selected": true,
+    "score": 0.941755,
+    "proposal": [
+      0.0,
+      0.215,
+      1.0,
+      0.045
+    ],
+    "ms": 22.538,
+    "purpose": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.215,
+        1.0,
+        0.045
+      ],
+      "iou": 0.6000000000000003,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.215,
+        1.0,
+        0.045
+      ],
+      "iou": 0.6000000000000003,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.032289,
+      "promoted": false,
+      "reason": "none",
+      "ms": 20.428
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.078058,
+      "modal": 0.002969,
+      "pixel_search": 0.150484,
+      "pixel_modal": 0.000903,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "026",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.00026573360249971346,
+      "modal": 0.9937496983871592,
+      "inline": 0.00021088565458720888,
+      "other": 0.005773682355753927
+    },
+    "selected": false,
+    "score": 0.170049,
+    "proposal": [
+      0.0,
+      0.1,
+      1.0,
+      0.17
+    ],
+    "ms": 19.836,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.255208,
+        0.104167,
+        0.502604,
+        0.3875
+      ],
+      "raw_iou": 0.9648440599903242,
+      "dialog_box": [
+        0.255208,
+        0.104167,
+        0.502604,
+        0.3875
+      ],
+      "dialog_iou": 0.9648440599903242
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.255208,
+        0.104167,
+        0.502604,
+        0.3875
+      ],
+      "raw_iou": 0.9648440599903242,
+      "dialog_box": [
+        0.255208,
+        0.104167,
+        0.502604,
+        0.3875
+      ],
+      "dialog_iou": 0.9648440599903242
+    },
+    "dialogs": [
+      [
+        0.2515625,
+        0.1,
+        0.5078125,
+        0.3975
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.026496,
+      "promoted": false,
+      "reason": "none",
+      "ms": 19.653
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": "설정",
+      "score": 0.972825,
+      "applied": false
+    },
+    "route": {
+      "search": 0.072883,
+      "modal": 0.885213,
+      "pixel_search": 0.144058,
+      "pixel_modal": 0.779601,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": "설정",
+      "score": 0.9965882105292831,
+      "applied": false,
+      "before": "설정",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "027",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9952590964209191,
+      "modal": 0.004113383841661208,
+      "inline": 0.0005232390518265591,
+      "other": 0.00010428068559320532
+    },
+    "selected": false,
+    "score": 0.980748,
+    "proposal": [
+      0.0,
+      0.7,
+      1.0,
+      0.26
+    ],
+    "ms": 22.845,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.15636946514081163,
+        0.05836711154917742,
+        0.6921686695854392,
+        0.09900871926602017
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.15636946514081163,
+        0.05836711154917742,
+        0.6921686695854392,
+        0.09900871926602017
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.094995,
+      "promoted": false,
+      "reason": "none",
+      "ms": 21.445
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": "설정",
+      "score": 0.009763,
+      "applied": false
+    },
+    "route": {
+      "search": 0.728407,
+      "modal": 0.016073,
+      "pixel_search": 0.459307,
+      "pixel_modal": 0.030138,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "028",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ]
+    ],
+    "probabilities": {
+      "search": 0.07900513728887013,
+      "modal": 0.00019740688161421874,
+      "inline": 0.9192274499654338,
+      "other": 0.0015700058640818909
+    },
+    "selected": true,
+    "score": 0.901168,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 25.468,
+    "purpose": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ],
+      "iou": 1.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ],
+      "iou": 1.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.987858,
+      "promoted": true,
+      "reason": "repeat",
+      "ms": 16.425
+    },
+    "verdict": {
+      "before": "목록",
+      "candidate": "목록",
+      "score": 0.843377,
+      "applied": false
+    },
+    "route": {
+      "search": 0.03812,
+      "modal": 0.002361,
+      "pixel_search": 0.033621,
+      "pixel_modal": 0.003445,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "029",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.015411654333122604,
+      "modal": 0.9726378071379818,
+      "inline": 0.010278090753593783,
+      "other": 0.001672447775301882
+    },
+    "selected": false,
+    "score": 0.898014,
+    "proposal": [
+      0.015625,
+      0.69,
+      0.490625,
+      0.28
+    ],
+    "ms": 18.866,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.028646,
+        0.729167,
+        0.572917,
+        0.225
+      ],
+      "raw_iou": 0.9564391270324315,
+      "dialog_box": [
+        0.028646,
+        0.729167,
+        0.572917,
+        0.225
+      ],
+      "dialog_iou": 0.9564391270324315
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.028646,
+        0.729167,
+        0.572917,
+        0.225
+      ],
+      "raw_iou": 0.9564391270324315,
+      "dialog_box": [
+        0.028646,
+        0.729167,
+        0.572917,
+        0.225
+      ],
+      "dialog_iou": 0.9564391270324315
+    },
+    "dialogs": [
+      [
+        0.025,
+        0.7275,
+        0.5796875,
+        0.2325
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.094751,
+      "promoted": false,
+      "reason": "none",
+      "ms": 18.335
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": "설정",
+      "score": 0.804838,
+      "applied": false
+    },
+    "route": {
+      "search": 0.21859,
+      "modal": 0.559437,
+      "pixel_search": 0.25461,
+      "pixel_modal": 0.361491,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": "설정",
+      "score": 0.7544938117615795,
+      "applied": false,
+      "before": "설정",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "030",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9997193664214562,
+      "modal": 9.079083032623728e-07,
+      "inline": 0.0002563039824029347,
+      "other": 2.34216878375623e-05
+    },
+    "selected": false,
+    "score": 0.744561,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.045
+    ],
+    "ms": 18.393,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0606793514351362,
+        0.11459904738055922,
+        0.9053604096297274,
+        0.09689826884675655
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0606793514351362,
+        0.11459904738055922,
+        0.9053604096297274,
+        0.09689826884675655
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.044255,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.787
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.946863,
+      "modal": 0.001043,
+      "pixel_search": 0.894044,
+      "pixel_modal": 0.00208,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "031",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.8249055388431162,
+      "modal": 0.00011897404550542177,
+      "inline": 0.10225715134882832,
+      "other": 0.07271833576255005
+    },
+    "selected": false,
+    "score": 0.631332,
+    "proposal": [
+      0.0,
+      0.855,
+      1.0,
+      0.05
+    ],
+    "ms": 22.928,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.01371569988623067,
+        0.14580457020978288,
+        0.9774510762275386,
+        0.08401285258043423
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.01371569988623067,
+        0.14580457020978288,
+        0.9774510762275386,
+        0.08401285258043423
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.057532,
+      "promoted": false,
+      "reason": "none",
+      "ms": 20.524
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.689341,
+      "modal": 0.008755,
+      "pixel_search": 0.572494,
+      "pixel_modal": 0.015715,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "032",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0018978172362777792,
+      "modal": 0.9937754926968544,
+      "inline": 0.0006269253767832107,
+      "other": 0.0036997646900845896
+    },
+    "selected": false,
+    "score": 0.121002,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.17
+    ],
+    "ms": 16.496,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.283854,
+        0.175,
+        0.432292,
+        0.658333
+      ],
+      "raw_iou": 0.975741586133051,
+      "dialog_box": [
+        0.283854,
+        0.175,
+        0.432292,
+        0.658333
+      ],
+      "dialog_iou": 0.975741586133051
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.283854,
+        0.175,
+        0.432292,
+        0.658333
+      ],
+      "raw_iou": 0.975741586133051,
+      "dialog_box": [
+        0.283854,
+        0.175,
+        0.432292,
+        0.658333
+      ],
+      "dialog_iou": 0.975741586133051
+    },
+    "dialogs": [
+      [
+        0.28125,
+        0.17,
+        0.4375,
+        0.66
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.076053,
+      "promoted": false,
+      "reason": "none",
+      "ms": 16.305
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.334145,
+      "modal": 0.61505,
+      "pixel_search": 0.668233,
+      "pixel_modal": 0.231651,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": "설정",
+      "score": 0.963430819833056,
+      "applied": true,
+      "before": "목록",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "033",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.02064475397857664,
+      "modal": 0.004706048290141572,
+      "inline": 0.4387561871705746,
+      "other": 0.5358930105607072
+    },
+    "selected": false,
+    "score": 0.188654,
+    "proposal": [
+      0.7125,
+      0.555,
+      0.271875,
+      0.415
+    ],
+    "ms": 16.075,
+    "purpose": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.629798,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.867
+    },
+    "verdict": {
+      "before": "목록",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.139158,
+      "modal": 0.004807,
+      "pixel_search": 0.260762,
+      "pixel_modal": 0.006877,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "034",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.023243301618299867,
+      "modal": 0.013696976773922473,
+      "inline": 0.23671989692846668,
+      "other": 0.726339824679311
+    },
+    "selected": false,
+    "score": 0.301295,
+    "proposal": [
+      0.0,
+      0.71,
+      1.0,
+      0.29
+    ],
+    "ms": 17.14,
+    "purpose": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.342428,
+      "promoted": false,
+      "reason": "none",
+      "ms": 15.039
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.066957,
+      "modal": 0.038462,
+      "pixel_search": 0.097641,
+      "pixel_modal": 0.067154,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "035",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9993568834327521,
+      "modal": 8.668162805445324e-07,
+      "inline": 0.0005901725446262528,
+      "other": 5.207720634117045e-05
+    },
+    "selected": false,
+    "score": 0.071171,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.08
+    ],
+    "ms": 16.867,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.00942928110727187,
+        0.09765694338193928,
+        0.9904476940354563,
+        0.14104932423612143
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.00942928110727187,
+        0.09765694338193928,
+        0.9904476940354563,
+        0.14104932423612143
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.013088,
+      "promoted": false,
+      "reason": "none",
+      "ms": 11.349
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.993363,
+      "modal": 0.000335,
+      "pixel_search": 0.988424,
+      "pixel_modal": 0.000654,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "036",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.72375,
+        1.0,
+        0.27625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.0026585710004918706,
+      "modal": 0.007781969755856363,
+      "inline": 0.024115996953323105,
+      "other": 0.9654434622903286
+    },
+    "selected": true,
+    "score": 0.950964,
+    "proposal": [
+      0.071875,
+      0.69,
+      0.9125,
+      0.28
+    ],
+    "ms": 19.104,
+    "purpose": {
+      "state": "other",
+      "box": [
+        0.071875,
+        0.69,
+        0.9125,
+        0.28
+      ],
+      "iou": 0.7318202635998169,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": [
+        0.071875,
+        0.69,
+        0.9125,
+        0.28
+      ],
+      "iou": 0.7318202635998169,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.053279,
+      "promoted": false,
+      "reason": "none",
+      "ms": 14.569
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": "설정",
+      "score": 0.150334,
+      "applied": false
+    },
+    "route": {
+      "search": 0.068179,
+      "modal": 0.011522,
+      "pixel_search": 0.133517,
+      "pixel_modal": 0.010071,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "037",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9978503506854745,
+      "modal": 5.521532070304038e-05,
+      "inline": 0.001738797305360059,
+      "other": 0.0003556366884625445
+    },
+    "selected": false,
+    "score": 0.037527,
+    "proposal": [
+      0.0,
+      0.965,
+      1.0,
+      0.035
+    ],
+    "ms": 15.238,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24578131768696515,
+        0.06502499991726537,
+        0.5157086125680697,
+        0.08632961835028177
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24578131768696515,
+        0.06502499991726537,
+        0.5157086125680697,
+        0.08632961835028177
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.02564,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.442
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.991893,
+      "modal": 0.003886,
+      "pixel_search": 0.984884,
+      "pixel_modal": 0.007645,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "038",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9971374776106657,
+      "modal": 7.662400560770963e-05,
+      "inline": 0.002327458760757092,
+      "other": 0.00045843962296936776
+    },
+    "selected": false,
+    "score": 0.432908,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 18.632,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.250969439954693,
+        0.06636788427931309,
+        0.505151766698114,
+        0.08232822339774884
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.250969439954693,
+        0.06636788427931309,
+        0.505151766698114,
+        0.08232822339774884
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.01315,
+      "promoted": false,
+      "reason": "none",
+      "ms": 17.604
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.98716,
+      "modal": 0.006629,
+      "pixel_search": 0.975772,
+      "pixel_modal": 0.013098,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "039",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9996315475252732,
+      "modal": 5.241858613131715e-05,
+      "inline": 0.00011425428892644018,
+      "other": 0.00020177959966906215
+    },
+    "selected": false,
+    "score": 0.19771,
+    "proposal": [
+      0.015625,
+      0.875,
+      0.678125,
+      0.095
+    ],
+    "ms": 17.044,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.20740740739057242
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.0,
+        0.0,
+        1.0,
+        0.20740740739057242
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.819708,
+      "promoted": false,
+      "reason": "none",
+      "ms": 12.451
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.771908,
+      "modal": 0.046198,
+      "pixel_search": 0.544926,
+      "pixel_modal": 0.091544,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "040",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9985865009712814,
+      "modal": 0.00013855197275823762,
+      "inline": 0.0008512541784492949,
+      "other": 0.00042369287751098974
+    },
+    "selected": false,
+    "score": 0.881586,
+    "proposal": [
+      0.071875,
+      0.875,
+      0.9125,
+      0.095
+    ],
+    "ms": 15.108,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24736248135843802,
+        0.18833727394638483,
+        0.5138899973536863,
+        0.07003703402160533
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.24736248135843802,
+        0.18833727394638483,
+        0.5138899973536863,
+        0.07003703402160533
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.136933,
+      "promoted": false,
+      "reason": "none",
+      "ms": 11.114
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": "설정",
+      "score": 0.041923,
+      "applied": false
+    },
+    "route": {
+      "search": 0.934251,
+      "modal": 0.02631,
+      "pixel_search": 0.873221,
+      "pixel_modal": 0.0522,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "041",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998556157078963,
+      "modal": 1.105838256988496e-06,
+      "inline": 0.00011727941618207761,
+      "other": 2.599903766473739e-05
+    },
+    "selected": false,
+    "score": 0.224452,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 16.703,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.003564991885226021,
+        0.0,
+        0.994440778729548,
+        0.1328897563375002
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.003564991885226021,
+        0.0,
+        0.994440778729548,
+        0.1328897563375002
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.018668,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.811
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.99079,
+      "modal": 0.000419,
+      "pixel_search": 0.981756,
+      "pixel_modal": 0.000831,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "042",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9996765682615034,
+      "modal": 9.252099174450199e-07,
+      "inline": 0.00029882068612054665,
+      "other": 2.3685842458661535e-05
+    },
+    "selected": false,
+    "score": 0.133089,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.435
+    ],
+    "ms": 14.8,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.026603547465804234,
+        0.0,
+        0.9507962738183917,
+        0.10833659634410037
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.026603547465804234,
+        0.0,
+        0.9507962738183917,
+        0.10833659634410037
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.022061,
+      "promoted": false,
+      "reason": "none",
+      "ms": 12.822
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.966573,
+      "modal": 0.001736,
+      "pixel_search": 0.933293,
+      "pixel_modal": 0.003469,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "043",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0034114857667590843,
+      "modal": 0.9853419690015124,
+      "inline": 3.974219954729886e-05,
+      "other": 0.011206803032181106
+    },
+    "selected": false,
+    "score": 0.054307,
+    "proposal": [
+      0.140625,
+      0.645,
+      0.71875,
+      0.335
+    ],
+    "ms": 18.219,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2109375,
+        0.25833333333333336,
+        0.5807291666666666,
+        0.48333333333333334
+      ],
+      "raw_iou": 0.9894477350898926,
+      "dialog_box": [
+        0.2109375,
+        0.25833333333333336,
+        0.5807291666666666,
+        0.48333333333333334
+      ],
+      "dialog_iou": 0.9894477350898926
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.2109375,
+        0.25833333333333336,
+        0.5807291666666666,
+        0.48333333333333334
+      ],
+      "raw_iou": 0.9894477350898926,
+      "dialog_box": [
+        0.2109375,
+        0.25833333333333336,
+        0.5807291666666666,
+        0.48333333333333334
+      ],
+      "dialog_iou": 0.9894477350898926
+    },
+    "dialogs": [
+      [
+        0.209375,
+        0.2575,
+        0.5796875,
+        0.485
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.326163,
+      "promoted": false,
+      "reason": "none",
+      "ms": 15.942
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": "설정",
+      "score": 0.928872,
+      "applied": false
+    },
+    "route": {
+      "search": 0.104505,
+      "modal": 0.874489,
+      "pixel_search": 0.196648,
+      "pixel_modal": 0.790574,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": "설정",
+      "score": 0.9772175469870943,
+      "applied": false,
+      "before": "설정",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "044",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.016592392756368646,
+      "modal": 0.631973465307714,
+      "inline": 0.01953566216233074,
+      "other": 0.33189847977358666
+    },
+    "selected": false,
+    "score": 0.101587,
+    "proposal": [
+      0.625,
+      0.345,
+      0.359375,
+      0.625
+    ],
+    "ms": 20.322,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [
+      [
+        0.1953125,
+        0.255,
+        0.609375,
+        0.49
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.251317,
+      "promoted": false,
+      "reason": "none",
+      "ms": 18.867
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": "기타",
+      "score": 0.871356,
+      "applied": false
+    },
+    "route": {
+      "search": 0.132898,
+      "modal": 0.522226,
+      "pixel_search": 0.252023,
+      "pixel_modal": 0.519073,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": 0.021971554873090236,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "045",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9855878337204164,
+      "modal": 0.001788338778892852,
+      "inline": 0.007494699376029706,
+      "other": 0.005129128124661105
+    },
+    "selected": false,
+    "score": 0.059543,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 19.018,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.6109077408218094,
+        0.0,
+        0.38909225917819057,
+        1.0
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.6109077408218094,
+        0.0,
+        0.38909225917819057,
+        1.0
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.59011,
+      "promoted": false,
+      "reason": "none",
+      "ms": 14.451
+    },
+    "verdict": {
+      "before": "목록",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.843406,
+      "modal": 0.025924,
+      "pixel_search": 0.758286,
+      "pixel_modal": 0.049776,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "046",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.00807476139562514,
+      "modal": 0.9909290879615856,
+      "inline": 0.0006261528103332487,
+      "other": 0.0003699978324559585
+    },
+    "selected": false,
+    "score": 0.757362,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.04
+    ],
+    "ms": 15.589,
+    "purpose": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.330729,
+        0.358333,
+        0.341146,
+        0.283333
+      ],
+      "raw_iou": 0.9613219666747479,
+      "dialog_box": [
+        0.330729,
+        0.358333,
+        0.341146,
+        0.283333
+      ],
+      "dialog_iou": 0.9613219666747479
+    },
+    "structure": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.330729,
+        0.358333,
+        0.341146,
+        0.283333
+      ],
+      "raw_iou": 0.9613219666747479,
+      "dialog_box": [
+        0.330729,
+        0.358333,
+        0.341146,
+        0.283333
+      ],
+      "dialog_iou": 0.9613219666747479
+    },
+    "dialogs": [
+      [
+        0.328125,
+        0.355,
+        0.34375,
+        0.2925
+      ]
+    ],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.092424,
+      "promoted": false,
+      "reason": "none",
+      "ms": 18.574
+    },
+    "verdict": {
+      "before": "설정",
+      "candidate": "설정",
+      "score": 0.978544,
+      "applied": false
+    },
+    "route": {
+      "search": 0.283432,
+      "modal": 0.687801,
+      "pixel_search": 0.554339,
+      "pixel_modal": 0.389151,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": "설정",
+      "score": 0.9961975465609533,
+      "applied": false,
+      "before": "설정",
+      "after": "설정"
+    }
+  },
+  {
+    "sample": "047",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9969555836455889,
+      "modal": 8.300367385640144e-05,
+      "inline": 0.0024959007933407387,
+      "other": 0.0004655118872139055
+    },
+    "selected": false,
+    "score": 0.131937,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.14
+    ],
+    "ms": 26.146,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.27321485490080993,
+        0.07511077773511327,
+        0.4604092239483802,
+        0.07541484302977344
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.27321485490080993,
+        0.07511077773511327,
+        0.4604092239483802,
+        0.07541484302977344
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.079635,
+      "promoted": false,
+      "reason": "none",
+      "ms": 18.707
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.991714,
+      "modal": 0.004047,
+      "pixel_search": 0.984977,
+      "pixel_modal": 0.007922,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  },
+  {
+    "sample": "048",
+    "truth": "other",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.06
+      ],
+      [
+        0.0,
+        0.915,
+        1.0,
+        0.085
+      ]
+    ],
+    "probabilities": {
+      "search": 0.0006020201922074552,
+      "modal": 0.0010889071165451282,
+      "inline": 0.1614047559601798,
+      "other": 0.8369043167310677
+    },
+    "selected": true,
+    "score": 0.971437,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 16.789,
+    "purpose": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.9,
+        1.0,
+        0.1
+      ],
+      "iou": 0.8499999999999993,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.9,
+        1.0,
+        0.1
+      ],
+      "iou": 0.8499999999999993,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.010296,
+      "promoted": false,
+      "reason": "none",
+      "ms": 21.255
+    },
+    "verdict": {
+      "before": "랜딩",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.027035,
+      "modal": 0.001638,
+      "pixel_search": 0.053586,
+      "pixel_modal": 0.000699,
+      "promoted": false,
+      "before": "pass"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "랜딩",
+      "after": "랜딩"
+    }
+  },
+  {
+    "sample": "049",
+    "truth": "inline",
+    "targets": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ]
+    ],
+    "probabilities": {
+      "search": 0.028004312827857886,
+      "modal": 0.0005311803578389139,
+      "inline": 0.9669986610204646,
+      "other": 0.004465845793838503
+    },
+    "selected": true,
+    "score": 0.909972,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 19.702,
+    "purpose": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.86,
+        1.0,
+        0.14
+      ],
+      "iou": 0.0,
+      "raw_box": null,
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.902661,
+      "promoted": false,
+      "reason": "none",
+      "ms": 15.496
+    },
+    "verdict": {
+      "before": "목록",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.189835,
+      "modal": 0.006133,
+      "pixel_search": 0.310351,
+      "pixel_modal": 0.011768,
+      "promoted": false,
+      "before": "save"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "목록",
+      "after": "목록"
+    }
+  },
+  {
+    "sample": "050",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9991970959282149,
+      "modal": 1.9886304811330692e-05,
+      "inline": 0.000593929066535814,
+      "other": 0.00018908870043783587
+    },
+    "selected": false,
+    "score": 0.378592,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.14
+    ],
+    "ms": 16.632,
+    "purpose": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23387117518660788,
+        0.14137960197209645,
+        0.5089897132006593,
+        0.37760142036830713
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "structure": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0,
+      "raw_box": [
+        0.23387117518660788,
+        0.14137960197209645,
+        0.5089897132006593,
+        0.37760142036830713
+      ],
+      "raw_iou": 0.0,
+      "dialog_box": null,
+      "dialog_iou": 0.0
+    },
+    "dialogs": [],
+    "structure_pass": {
+      "panel": null,
+      "quality": 0.0,
+      "repeat": 0.596815,
+      "promoted": false,
+      "reason": "none",
+      "ms": 13.306
+    },
+    "verdict": {
+      "before": "기타",
+      "candidate": null,
+      "score": null,
+      "applied": false
+    },
+    "route": {
+      "search": 0.989869,
+      "modal": 0.000214,
+      "pixel_search": 0.980771,
+      "pixel_modal": 0.00032,
+      "promoted": false,
+      "before": "protect"
+    },
+    "action": {
+      "candidate": null,
+      "score": null,
+      "applied": false,
+      "before": "기타",
+      "after": "기타"
+    }
+  }
+]

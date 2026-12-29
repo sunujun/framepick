@@ -1,0 +1,435 @@
+[
+  {
+    "id": "kasalo-short-name",
+    "category": "form",
+    "project": "Kasalo",
+    "title": "두 글자 이름의 잘못된 경고",
+    "goal": "In the inquiry form, enter Li in Name and press Tab. This two-letter name should be accepted without a visible name error.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/zeiky111/kasalo/commit/1b463d719f2fdabf1305a26c62a20a7b09ab413d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5800/#contact",
+        "version": "483f952353c96b48199871d4c9f5050a9c51f743"
+      },
+      {
+        "url": "http://127.0.0.1:5801/#contact",
+        "version": "1b463d719f2fdabf1305a26c62a20a7b09ab413d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#name",
+        "value": "Li"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "manay-inline-email",
+    "category": "form",
+    "project": "Manay",
+    "title": "잘못된 이메일을 입력한 항목 옆에 안내",
+    "goal": "In the waitlist form, enter Review for Your Name and qa.invalid for Email. Click Get Early Access. A persistent inline error beside Email should ask for a valid email address.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/simonCatBot/manay-website/commit/dc1dc7ab90e32dd8f2f50c393fc6567a9dd54afb",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5802/#waitlist",
+        "version": "c1ffa13f24c1d3f9d555423e34bde4373963a99e"
+      },
+      {
+        "url": "http://127.0.0.1:5803/#waitlist",
+        "version": "dc1dc7ab90e32dd8f2f50c393fc6567a9dd54afb"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#name",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#email",
+        "value": "qa.invalid"
+      },
+      {
+        "action": "click",
+        "selector": "#waitlistForm button[type=submit]"
+      }
+    ]
+  },
+  {
+    "id": "rpm-quote-contact",
+    "category": "form",
+    "project": "RPM Global Exports",
+    "title": "견적 요청에서 회사명과 국가 필수 입력",
+    "goal": "In the quote form, fill Full Name with Review, Email with qa@example.invalid, select Chia Seeds for Product, enter 50 MT for Quantity and press Tab. Company Name should receive focus. Company Name and Country should both be visible required fields.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/rpmglobalexports-debug/rmpglobalexports/commit/b535fa9e8ce22e4ccf6951a07a6879de000c35b6",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5804/#quote",
+        "version": "3589727c44baf8a3e7194722cd8ee942f7ebf7f3"
+      },
+      {
+        "url": "http://127.0.0.1:5805/#quote",
+        "version": "b535fa9e8ce22e4ccf6951a07a6879de000c35b6"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#full-name",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#email",
+        "value": "qa@example.invalid"
+      },
+      {
+        "action": "select",
+        "selector": "#product",
+        "value": "Chia Seeds"
+      },
+      {
+        "action": "fill",
+        "selector": "#quantity",
+        "value": "50 MT"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "firnas-optional-org",
+    "category": "form",
+    "project": "Firnas Technologies",
+    "title": "소속을 비워 둔 개인 문의",
+    "goal": "In the contact form, enter QA for Name and Studio for Organization. Clear Organization and press Tab. The empty Organization field should pass validation because it is optional.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/enesbakkar/firnas_v2/commit/710f30320d9582330b53552a6173da4fcded2d90",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5806/contact/",
+        "version": "3aba132bf19d5a3d7a380888a7a2f9dfe5dd60f7"
+      },
+      {
+        "url": "http://127.0.0.1:5807/contact/",
+        "version": "710f30320d9582330b53552a6173da4fcded2d90"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#contact-name",
+        "value": "QA"
+      },
+      {
+        "action": "fill",
+        "selector": "#contact-org",
+        "value": "Studio"
+      },
+      {
+        "action": "fill",
+        "selector": "#contact-org",
+        "value": ""
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "josmian-consent",
+    "category": "form",
+    "project": "Josmiancare",
+    "title": "문의 양식에서 수집 동의를 취소했을 때의 유효성",
+    "goal": "On the homepage contact form, enter Review as Name, qa@example.invalid as Email Address, Review as Subject and Question as the message. Check and then uncheck the data collection consent box. Leaving it unchecked should make the checkbox and the form invalid.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/kayexpert/Josmiancare/commit/121ef7f8b6ba65c30ac36abe63005dfe9b2ca314",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5808/",
+        "version": "b62480bacc826975875565b2ab546d6563dada79"
+      },
+      {
+        "url": "http://127.0.0.1:5809/",
+        "version": "121ef7f8b6ba65c30ac36abe63005dfe9b2ca314"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": ".contact-form-home input[placeholder=\"Name\"]",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": ".contact-form-home input[placeholder=\"Email Address\"]",
+        "value": "qa@example.invalid"
+      },
+      {
+        "action": "fill",
+        "selector": ".contact-form-home input[placeholder=\"Subject\"]",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": ".contact-form-home textarea",
+        "value": "Question"
+      },
+      {
+        "action": "click",
+        "selector": ".contact-form-home input[type=checkbox]"
+      },
+      {
+        "action": "click",
+        "selector": ".contact-form-home input[type=checkbox]"
+      }
+    ]
+  },
+  {
+    "id": "muntin-service-choice",
+    "category": "form",
+    "project": "Muntin Digital",
+    "title": "상담 분야 미선택 시 항목 옆의 오류 안내",
+    "goal": "On the contact form, type Review for Your name, qa@example.invalid for Email and Question for goals. Leave all services unchecked, then click Send & book your call. The service choices should show an inline error asking you to select at least one option.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Donwonmagic/potentially-profitable/commit/8da9ff62c9b24007535e64da3f5ce073b610e051",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5810/#contact",
+        "version": "12701225dfc6924260ee02298e7717132ad6abd4"
+      },
+      {
+        "url": "http://127.0.0.1:5811/#contact",
+        "version": "8da9ff62c9b24007535e64da3f5ce073b610e051"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#f-name",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-email",
+        "value": "qa@example.invalid"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-goals",
+        "value": "Question"
+      },
+      {
+        "action": "click",
+        "selector": "#formSubmit"
+      }
+    ]
+  },
+  {
+    "id": "levent-email-domain",
+    "category": "form",
+    "project": "Levent Marine Tech",
+    "title": "도메인 확장자가 없는 이메일 형식 검증",
+    "goal": "In the contact form, enter Review for Ad Soyad, qa@example for E-posta and Question for Mesajınız. Click Talep Gönder. The form should flag the address missing a domain extension with a visible inline email error and focus the email field.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/leventepostaabd/leventmarinetech-site/commit/a2263498d24d3bc5572f41a51748dec96cf34268",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5812/#contact",
+        "version": "e3ccb9f50d48b6a4f7059727665607f125f5ce7e"
+      },
+      {
+        "url": "http://127.0.0.1:5813/#contact",
+        "version": "a2263498d24d3bc5572f41a51748dec96cf34268"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#f-name",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-email",
+        "value": "qa@example"
+      },
+      {
+        "action": "fill",
+        "selector": "#f-message",
+        "value": "Question"
+      },
+      {
+        "action": "click",
+        "selector": "#contactForm button[type=submit]"
+      }
+    ]
+  },
+  {
+    "id": "classic-negative-price",
+    "category": "form",
+    "project": "Classic Car Shop",
+    "title": "신규 차량의 음수 가격 제한",
+    "goal": "In the add-car form, enter Classic as the car name and -10 as the price in tomans, then press Tab. The price field should be invalid because the amount is below the minimum.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Pouria728/classic-car-shop/commit/0a4f83e2167b84691746adce54e6cdac9e88cd24",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5814/add-product.html",
+        "version": "65d3388382211c08c0ac5afd51fc9598a9ff9121"
+      },
+      {
+        "url": "http://127.0.0.1:5815/add-product.html",
+        "version": "0a4f83e2167b84691746adce54e6cdac9e88cd24"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#name",
+        "value": "Classic"
+      },
+      {
+        "action": "fill",
+        "selector": "#price",
+        "value": "-10"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "shike-dark-mode",
+    "category": "data",
+    "project": "食客 Food Delivery",
+    "title": "테마 전환과 브라우저 설정 저장",
+    "goal": "Starting with the default light theme, click the moon button next to the shopping cart. The page should switch to dark mode and save the dark theme preference in local storage.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/Seawhy-ai/food-delivery/commit/e16febfe8fe70100a6c8d3814e3d24ac7538897d",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5816/",
+        "version": "2b5ae3d9c62aa0cc47f29c8de0f01aa05752a541"
+      },
+      {
+        "url": "http://127.0.0.1:5817/",
+        "version": "e16febfe8fe70100a6c8d3814e3d24ac7538897d"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".controls .btn-secondary"
+      }
+    ]
+  },
+  {
+    "id": "todo-space-only",
+    "category": "data",
+    "project": "JS Apps Todo",
+    "title": "공백으로 된 할 일 등록 방지",
+    "goal": "Enter Plan in the task input and click +. Enter three spaces in the same input and click + again. Only Plan should appear in the task list, and the task count should remain 1.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/fadyehabamer/js-apps/commit/1d1a2ba533bc3ace547f03bbb52a1c15fb3437b4",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5818/Todo-App/",
+        "version": "7044a1a589e5f65455e7ff02b9685b31c756147c"
+      },
+      {
+        "url": "http://127.0.0.1:5819/Todo-App/",
+        "version": "1d1a2ba533bc3ace547f03bbb52a1c15fb3437b4"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "input",
+        "value": "Plan"
+      },
+      {
+        "action": "click",
+        "selector": ".plus"
+      },
+      {
+        "action": "fill",
+        "selector": "input",
+        "value": "   "
+      },
+      {
+        "action": "click",
+        "selector": ".plus"
+      }
+    ]
+  },
+  {
+    "id": "rojas-blank-message",
+    "category": "data",
+    "project": "Jessica Rojas",
+    "title": "내용이 공백뿐인 문의의 저장 차단",
+    "goal": "Enter Review in Name, qa@example.invalid in Email and three spaces in Message. Click Send Message. The blank message should not create a contact submission in browser local storage.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/jessicarojas1/jessicarojas1.github.io/commit/79533274b6495ade69ffdcc3fd74d69693966bd1",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5820/contact.html",
+        "version": "19eeaa23b3cb5c464a42ffb0e67560c494221f1c"
+      },
+      {
+        "url": "http://127.0.0.1:5821/contact.html",
+        "version": "79533274b6495ade69ffdcc3fd74d69693966bd1"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#cf-name",
+        "value": "Review"
+      },
+      {
+        "action": "fill",
+        "selector": "#cf-email",
+        "value": "qa@example.invalid"
+      },
+      {
+        "action": "fill",
+        "selector": "#cf-message",
+        "value": "   "
+      },
+      {
+        "action": "click",
+        "selector": "#contactForm button[type=submit]"
+      }
+    ]
+  }
+]

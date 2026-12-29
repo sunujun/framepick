@@ -1,0 +1,200 @@
+[
+  {
+    "group": "at",
+    "id": "cup-fixtures",
+    "version": "b7c5300e4973035e19dd08e476edf0e5da04167c",
+    "trace": [
+      "[\"link\",\"Fixtures\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "A조 경기 목록을 표시하지 못함"
+  },
+  {
+    "group": "at",
+    "id": "cup-fixtures",
+    "version": "ad6e5ee45608199d23476372cc7e18fbf255430a",
+    "trace": [
+      "[\"link\",\"Fixtures\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "A조 경기와 멕시코 표시"
+  },
+  {
+    "group": "at",
+    "id": "encounter-roster",
+    "version": "32440bd3e34639e839c1a2c30afd3ac2d9b2affa",
+    "trace": [
+      "[\"button\",\"Encounter\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "명단에 Ren Suzuki 선택지 없음"
+  },
+  {
+    "group": "at",
+    "id": "encounter-roster",
+    "version": "3a21011684f35c50c03225ab3874fe7d735077b1",
+    "trace": [
+      "[\"button\",\"Encounter\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "명단에서 Ren Suzuki 선택 가능"
+  },
+  {
+    "group": "at",
+    "id": "curso-module",
+    "version": "d39c7649ed05ecda184811585dcab2dde9b4ada2",
+    "trace": [
+      "[\"ref-click\",\"#continueBtn\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "첫 강의의 제목이나 본문 로드 실패"
+  },
+  {
+    "group": "at",
+    "id": "curso-module",
+    "version": "62b7f94b5d90ec8656b26ae8680397fd9ccab041",
+    "trace": [
+      "[\"ref-click\",\"#continueBtn\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "첫 강의 제목과 본문 표시"
+  },
+  {
+    "group": "at",
+    "id": "topics-tools",
+    "version": "3243fd3609633fbb46b3e55f2355d542d72848a9",
+    "trace": [
+      "[\"button\",\"Tools\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "도구 카드를 불러오지 못함"
+  },
+  {
+    "group": "at",
+    "id": "topics-tools",
+    "version": "18449f8c4b2a52a8c1dfaaff0ae26c9d7513d7b9",
+    "trace": [
+      "[\"button\",\"Tools\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "도구 카드 두 종류 모두 표시"
+  },
+  {
+    "group": "at",
+    "id": "signal-log",
+    "version": "5cdfd28844457c975c5f61f3672fe1bdd67f8511",
+    "trace": [
+      "[\"ref-fill\",\"#signal-search\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "일치하는 두 행을 표시하지 못함"
+  },
+  {
+    "group": "at",
+    "id": "signal-log",
+    "version": "f159b04f0dd953636db37c64f51552d0e062285c",
+    "trace": [
+      "[\"ref-fill\",\"#signal-search\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "검색 결과 두 행 표시"
+  },
+  {
+    "group": "at",
+    "id": "bird-library",
+    "version": "5762a0d48310ea96d1e2e4370f4a19dc019bcbe8",
+    "trace": [
+      "[\"ref-wait\",\"2000\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "대륙별 퀴즈 목록 로드 실패"
+  },
+  {
+    "group": "at",
+    "id": "bird-library",
+    "version": "bd8e7e02016c971a40f4cef03d21578bc5c330c8",
+    "trace": [
+      "[\"ref-wait\",\"2000\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "아프리카와 아시아 퀴즈 목록 표시"
+  },
+  {
+    "group": "at",
+    "id": "spanish-map",
+    "version": "9ebdad132bfbd85d7598e7e5f4055be3742c0003",
+    "trace": [
+      "[\"ref-wait\",\"2000\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "초기 로딩 화면에 머무름"
+  },
+  {
+    "group": "at",
+    "id": "spanish-map",
+    "version": "8068ea2321d11ab79ec882a196a9c833adbc7ef1",
+    "trace": [
+      "[\"ref-wait\",\"2000\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "단어 세트 세 개 로드 후 지도 표시"
+  },
+  {
+    "group": "at",
+    "id": "luong-load",
+    "version": "56ceb35bf512aad6ef954e7f5069aa23e4f7f880",
+    "trace": [
+      "[\"ref-wait\",\"4000\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "로딩 레이어가 소개 화면을 가림"
+  },
+  {
+    "group": "at",
+    "id": "luong-load",
+    "version": "ada0a46b62f47a28729e0d60e901f6199213cf7a",
+    "trace": [
+      "[\"ref-wait\",\"4000\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "로딩 레이어 해제 후 소개 화면 표시"
+  },
+  {
+    "group": "at",
+    "id": "ar-load",
+    "version": "7afa0be4f12c61e47a45fc5eea306041db3e412e",
+    "trace": [
+      "[\"ref-wait\",\"5000\",1]"
+    ],
+    "build": "before",
+    "defect": true,
+    "evidence": "로딩 레이어가 소개 화면을 가림"
+  },
+  {
+    "group": "at",
+    "id": "ar-load",
+    "version": "36d53775ab53494024293d936bb5788b3e0da825",
+    "trace": [
+      "[\"ref-wait\",\"5000\",1]"
+    ],
+    "build": "after",
+    "defect": false,
+    "evidence": "로딩 레이어 해제 후 소개 화면 표시"
+  }
+]

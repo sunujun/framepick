@@ -1,0 +1,1787 @@
+[
+  {
+    "sample": "001",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0.6325,
+        1,
+        0.3675
+      ]
+    ],
+    "probabilities": {
+      "search": 0.0065047187853284755,
+      "modal": 0.006163356459490152,
+      "inline": 0.9825043626017388,
+      "other": 0.004827562153442685
+    },
+    "selected": true,
+    "score": 0.969287,
+    "proposal": [
+      0.071875,
+      0.79,
+      0.9125,
+      0.18
+    ],
+    "ms": 23.778,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.071875,
+        0.79,
+        0.9125,
+        0.18
+      ],
+      "iou": 0.44693877551020395
+    }
+  },
+  {
+    "sample": "002",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9534348809772497,
+      "modal": 0.046458043815441684,
+      "inline": 6.429942429175433e-05,
+      "other": 4.277578301690812e-05
+    },
+    "selected": false,
+    "score": 0.763222,
+    "proposal": [
+      0.30625,
+      0.79,
+      0.678125,
+      0.18
+    ],
+    "ms": 20.769,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "003",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.03625
+      ],
+      [
+        0,
+        0.03625,
+        1,
+        0.03625
+      ],
+      [
+        0.095312,
+        0.31125,
+        0.809375,
+        0.06
+      ]
+    ],
+    "probabilities": {
+      "search": 0.025709242195668572,
+      "modal": 0.006817157099986922,
+      "inline": 0.8752893006382232,
+      "other": 0.09218430006612134
+    },
+    "selected": true,
+    "score": 0.934475,
+    "proposal": [
+      0.0,
+      0.035,
+      1.0,
+      0.025
+    ],
+    "ms": 19.401,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.035,
+        1.0,
+        0.025
+      ],
+      "iou": 0.6333333333333336
+    }
+  },
+  {
+    "sample": "004",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9991666451934563,
+      "modal": 0.0001193023364014455,
+      "inline": 0.000686106229959372,
+      "other": 2.7946240182776306e-05
+    },
+    "selected": false,
+    "score": 0.025761,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.35
+    ],
+    "ms": 13.965,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "005",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998925043123544,
+      "modal": 8.613686174858012e-05,
+      "inline": 1.2323861527835773e-05,
+      "other": 9.034964369062605e-06
+    },
+    "selected": false,
+    "score": 0.159229,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.27
+    ],
+    "ms": 16.725,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "006",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.07738801282642034,
+      "modal": 0.9122801124461879,
+      "inline": 0.002212237768342271,
+      "other": 0.008119636959049535
+    },
+    "selected": false,
+    "score": 0.159531,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.035
+    ],
+    "ms": 15.531,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "007",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998869117803668,
+      "modal": 8.966277017393253e-05,
+      "inline": 7.757885256148646e-06,
+      "other": 1.5667564203100707e-05
+    },
+    "selected": false,
+    "score": 0.19332,
+    "proposal": [
+      0.34375,
+      0.9,
+      0.3125,
+      0.08
+    ],
+    "ms": 15.62,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "008",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0002712145410977361,
+      "modal": 0.996980849991074,
+      "inline": 2.8495904141392703e-05,
+      "other": 0.0027194395636867684
+    },
+    "selected": false,
+    "score": 0.65256,
+    "proposal": [
+      0.30625,
+      0.79,
+      0.678125,
+      0.18
+    ],
+    "ms": 26.642,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "009",
+    "truth": "other",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.05875
+      ]
+    ],
+    "probabilities": {
+      "search": 0.015902495637177053,
+      "modal": 0.0024562564435753366,
+      "inline": 0.27641079473727,
+      "other": 0.7052304531819775
+    },
+    "selected": true,
+    "score": 0.796964,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 16.657,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ],
+      "iou": 0.8510638297872342
+    }
+  },
+  {
+    "sample": "010",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.013821302746486904,
+      "modal": 0.011219990880534578,
+      "inline": 0.10575349574715566,
+      "other": 0.8692052106258229
+    },
+    "selected": false,
+    "score": 0.610436,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.315
+    ],
+    "ms": 19.05,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "011",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9985706408816774,
+      "modal": 0.000726000966836057,
+      "inline": 0.000682485328058308,
+      "other": 2.0872823428326066e-05
+    },
+    "selected": false,
+    "score": 0.022467,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.19
+    ],
+    "ms": 13.993,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "012",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.0475
+      ],
+      [
+        0,
+        0.0475,
+        1,
+        0.055
+      ],
+      [
+        0.35,
+        0.9375,
+        0.3,
+        0.0625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.31959251418199514,
+      "modal": 9.083623309082524e-05,
+      "inline": 0.6730518309503086,
+      "other": 0.007264818634605441
+    },
+    "selected": true,
+    "score": 0.867263,
+    "proposal": [
+      0.0,
+      0.045,
+      1.0,
+      0.045
+    ],
+    "ms": 23.771,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.045,
+        1.0,
+        0.045
+      ],
+      "iou": 0.7391304347826085
+    }
+  },
+  {
+    "sample": "013",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9999716543044685,
+      "modal": 9.725061048388515e-06,
+      "inline": 1.8069338009231626e-05,
+      "other": 5.512964738307847e-07
+    },
+    "selected": false,
+    "score": 0.026019,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.435
+    ],
+    "ms": 15.592,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "014",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9999008932338388,
+      "modal": 2.41757227687883e-05,
+      "inline": 5.114963610144353e-05,
+      "other": 2.378140729108075e-05
+    },
+    "selected": false,
+    "score": 0.190841,
+    "proposal": [
+      0.34375,
+      0.805,
+      0.3125,
+      0.175
+    ],
+    "ms": 18.279,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "015",
+    "truth": "other",
+    "targets": [],
+    "probabilities": {
+      "search": 0.016603494811678655,
+      "modal": 0.0005284517300956011,
+      "inline": 0.1931944315499001,
+      "other": 0.7896736219083257
+    },
+    "selected": false,
+    "score": 0.528009,
+    "proposal": [
+      0.0,
+      0.835,
+      1.0,
+      0.165
+    ],
+    "ms": 23.0,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "016",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.7552967604378918,
+      "modal": 0.004915973660926892,
+      "inline": 0.22119926471486878,
+      "other": 0.018588001186312552
+    },
+    "selected": false,
+    "score": 0.097524,
+    "proposal": [
+      0.0,
+      0.95,
+      1.0,
+      0.05
+    ],
+    "ms": 14.722,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "017",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9994858025209286,
+      "modal": 0.0003491406352704267,
+      "inline": 6.481803735378492e-05,
+      "other": 0.00010023880644724027
+    },
+    "selected": false,
+    "score": 0.350079,
+    "proposal": [
+      0.0,
+      0.86,
+      1.0,
+      0.14
+    ],
+    "ms": 15.836,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "018",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.919209476537695,
+      "modal": 0.05510144237438467,
+      "inline": 0.008309076201711512,
+      "other": 0.01738000488620888
+    },
+    "selected": false,
+    "score": 0.382047,
+    "proposal": [
+      0.015625,
+      0.345,
+      0.490625,
+      0.625
+    ],
+    "ms": 16.666,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "019",
+    "truth": "other",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.04625
+      ],
+      [
+        0,
+        0.905,
+        1,
+        0.095
+      ]
+    ],
+    "probabilities": {
+      "search": 0.01324367356456348,
+      "modal": 0.0006407994801195885,
+      "inline": 0.9345956711146749,
+      "other": 0.05151985584064206
+    },
+    "selected": true,
+    "score": 0.914705,
+    "proposal": [
+      0.0,
+      0.015,
+      1.0,
+      0.03
+    ],
+    "ms": 27.968,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.015,
+        1.0,
+        0.03
+      ],
+      "iou": 0.6486486486486487
+    }
+  },
+  {
+    "sample": "020",
+    "truth": "other",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.045
+      ]
+    ],
+    "probabilities": {
+      "search": 0.026185202593491205,
+      "modal": 0.006908413719478071,
+      "inline": 0.28607667449769725,
+      "other": 0.6808297091893335
+    },
+    "selected": false,
+    "score": 0.745269,
+    "proposal": [
+      0.49375,
+      0.69,
+      0.490625,
+      0.28
+    ],
+    "ms": 17.751,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "021",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0008157261823502393,
+      "modal": 0.9946914221494928,
+      "inline": 0.0006073538275065864,
+      "other": 0.0038854978406503656
+    },
+    "selected": false,
+    "score": 0.726208,
+    "proposal": [
+      0.0,
+      0.155,
+      1.0,
+      0.06
+    ],
+    "ms": 24.396,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "022",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.04625
+      ],
+      [
+        0,
+        0.20375,
+        1,
+        0.03875
+      ],
+      [
+        0.0125,
+        0.7425,
+        0.546875,
+        0.2375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.011816304658959925,
+      "modal": 0.0009290379365099197,
+      "inline": 0.9730030013752292,
+      "other": 0.014251656029301
+    },
+    "selected": true,
+    "score": 0.920871,
+    "proposal": [
+      0.0,
+      0.975,
+      1.0,
+      0.025
+    ],
+    "ms": 18.977,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.975,
+        1.0,
+        0.025
+      ],
+      "iou": 0.01797175866495509
+    }
+  },
+  {
+    "sample": "023",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.0525
+      ]
+    ],
+    "probabilities": {
+      "search": 0.02960600231377225,
+      "modal": 0.0001375877269203669,
+      "inline": 0.94767848588992,
+      "other": 0.022577924069387353
+    },
+    "selected": true,
+    "score": 0.898634,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.05
+    ],
+    "ms": 16.882,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.05
+      ],
+      "iou": 0.9523809523809523
+    }
+  },
+  {
+    "sample": "024",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.045
+      ]
+    ],
+    "probabilities": {
+      "search": 0.17213497029126765,
+      "modal": 9.355553200192905e-05,
+      "inline": 0.8192857036472947,
+      "other": 0.008485770529435702
+    },
+    "selected": true,
+    "score": 0.90796,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.04
+    ],
+    "ms": 16.066,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.04
+      ],
+      "iou": 0.8888888888888891
+    }
+  },
+  {
+    "sample": "025",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.04625
+      ]
+    ],
+    "probabilities": {
+      "search": 0.14112686172264927,
+      "modal": 0.0025709618221531664,
+      "inline": 0.8127307762962342,
+      "other": 0.04357140015896334
+    },
+    "selected": true,
+    "score": 0.891683,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.19
+    ],
+    "ms": 30.672,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.81,
+        1.0,
+        0.19
+      ],
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "026",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9972481933982446,
+      "modal": 7.33454326419485e-05,
+      "inline": 0.0022355074414517105,
+      "other": 0.0004429537276616412
+    },
+    "selected": false,
+    "score": 0.064027,
+    "proposal": [
+      0.34375,
+      0.805,
+      0.3125,
+      0.175
+    ],
+    "ms": 18.505,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "027",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0.89625,
+        1,
+        0.10375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.19944602086342114,
+      "modal": 0.0016690435159880898,
+      "inline": 0.7721583666064228,
+      "other": 0.026726569014167912
+    },
+    "selected": false,
+    "score": 0.968368,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 20.879,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "028",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9957386224083242,
+      "modal": 6.081872798682329e-05,
+      "inline": 0.0034954066882119023,
+      "other": 0.0007051521754771268
+    },
+    "selected": false,
+    "score": 0.040179,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.19
+    ],
+    "ms": 19.531,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "029",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.000776715076911873,
+      "modal": 0.9896285414488785,
+      "inline": 0.0012941741481369074,
+      "other": 0.00830056932607262
+    },
+    "selected": false,
+    "score": 0.589947,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.04
+    ],
+    "ms": 20.677,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "030",
+    "truth": "other",
+    "targets": [
+      [
+        0.014063,
+        0.0225,
+        0.971875,
+        0.06
+      ]
+    ],
+    "probabilities": {
+      "search": 0.049436497369356444,
+      "modal": 0.0019386545576682123,
+      "inline": 0.2925475430011349,
+      "other": 0.6560773050718404
+    },
+    "selected": true,
+    "score": 0.853866,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.1
+    ],
+    "ms": 23.552,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.0,
+        1.0,
+        0.1
+      ],
+      "iou": 0.5831249999999998
+    }
+  },
+  {
+    "sample": "031",
+    "truth": "other",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.04
+      ],
+      [
+        0,
+        0.2025,
+        1,
+        0.1125
+      ]
+    ],
+    "probabilities": {
+      "search": 0.012854023362695411,
+      "modal": 0.0004888713579908443,
+      "inline": 0.33914637681007703,
+      "other": 0.6475107284692367
+    },
+    "selected": true,
+    "score": 0.846084,
+    "proposal": [
+      0.015625,
+      0.69,
+      0.359375,
+      0.28
+    ],
+    "ms": 17.971,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": [
+        0.015625,
+        0.69,
+        0.359375,
+        0.28
+      ],
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "032",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.8729110899220104,
+      "modal": 0.12603016280910695,
+      "inline": 0.0010256616319926821,
+      "other": 3.30856368900055e-05
+    },
+    "selected": false,
+    "score": 0.094433,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.04
+    ],
+    "ms": 16.818,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "033",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9984086631873084,
+      "modal": 3.910196703957734e-05,
+      "inline": 0.0013712021241079168,
+      "other": 0.00018103272154415602
+    },
+    "selected": false,
+    "score": 0.543459,
+    "proposal": [
+      0.7125,
+      0.555,
+      0.271875,
+      0.415
+    ],
+    "ms": 18.721,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "034",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0829505008379236,
+      "modal": 0.006956329106105742,
+      "inline": 0.24065304725212414,
+      "other": 0.6694401228038466
+    },
+    "selected": true,
+    "score": 0.88751,
+    "proposal": [
+      0.0,
+      0.81,
+      1.0,
+      0.19
+    ],
+    "ms": 16.842,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.81,
+        1.0,
+        0.19
+      ],
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "035",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998427304285136,
+      "modal": 5.488831242811596e-05,
+      "inline": 8.897860342069811e-05,
+      "other": 1.340265563767338e-05
+    },
+    "selected": false,
+    "score": 0.020102,
+    "proposal": [
+      0.0,
+      0.73,
+      1.0,
+      0.27
+    ],
+    "ms": 13.365,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "036",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0.1875,
+        1,
+        0.0675
+      ]
+    ],
+    "probabilities": {
+      "search": 0.01899161570656374,
+      "modal": 0.0025328363713891795,
+      "inline": 0.9324621435050794,
+      "other": 0.046013404416967676
+    },
+    "selected": false,
+    "score": 0.58515,
+    "proposal": [
+      0.0,
+      0.185,
+      1.0,
+      0.07
+    ],
+    "ms": 16.841,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "037",
+    "truth": "other",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.04875
+      ]
+    ],
+    "probabilities": {
+      "search": 0.025005463919200197,
+      "modal": 0.0068879601555923865,
+      "inline": 0.29381588721376434,
+      "other": 0.6742906887114432
+    },
+    "selected": true,
+    "score": 0.818719,
+    "proposal": [
+      0.0,
+      0.82,
+      1.0,
+      0.07
+    ],
+    "ms": 24.729,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": [
+        0.0,
+        0.82,
+        1.0,
+        0.07
+      ],
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "038",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9975633968153902,
+      "modal": 6.301287959520484e-05,
+      "inline": 0.0019775164474103318,
+      "other": 0.0003960738576041776
+    },
+    "selected": false,
+    "score": 0.410943,
+    "proposal": [
+      0.0,
+      0.9,
+      1.0,
+      0.1
+    ],
+    "ms": 17.964,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "039",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.00011197345395916813,
+      "modal": 0.9909988014317845,
+      "inline": 0.00013651396267748167,
+      "other": 0.008752711151578921
+    },
+    "selected": false,
+    "score": 0.293666,
+    "proposal": [
+      0.0,
+      0.005,
+      1.0,
+      0.35
+    ],
+    "ms": 16.841,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "040",
+    "truth": "inline",
+    "targets": [],
+    "probabilities": {
+      "search": 0.13217505103792912,
+      "modal": 0.0026491989711385135,
+      "inline": 0.8512835121463497,
+      "other": 0.013892237844582664
+    },
+    "selected": false,
+    "score": 0.368781,
+    "proposal": [
+      0.0,
+      0.855,
+      1.0,
+      0.145
+    ],
+    "ms": 16.432,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "041",
+    "truth": "other",
+    "targets": [
+      [
+        0.017969,
+        0.88875,
+        0.30625,
+        0.0825
+      ]
+    ],
+    "probabilities": {
+      "search": 0.004374706567460174,
+      "modal": 0.0007839604846062412,
+      "inline": 0.2844868063500046,
+      "other": 0.710354526597929
+    },
+    "selected": true,
+    "score": 0.920688,
+    "proposal": [
+      0.140625,
+      0.9,
+      0.71875,
+      0.08
+    ],
+    "ms": 16.365,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": [
+        0.140625,
+        0.9,
+        0.71875,
+        0.08
+      ],
+      "iou": 0.187718397129694
+    }
+  },
+  {
+    "sample": "042",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0.11375,
+        1,
+        0.09125
+      ],
+      [
+        0,
+        0.205,
+        1,
+        0.04125
+      ]
+    ],
+    "probabilities": {
+      "search": 0.017291270958714133,
+      "modal": 0.0023986398570759546,
+      "inline": 0.9380841410531306,
+      "other": 0.042225948131079265
+    },
+    "selected": true,
+    "score": 0.814,
+    "proposal": [
+      0.0,
+      0.21,
+      1.0,
+      0.035
+    ],
+    "ms": 30.508,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.21,
+        1.0,
+        0.035
+      ],
+      "iou": 0.8484848484848484
+    }
+  },
+  {
+    "sample": "043",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0.22625,
+        1,
+        0.04
+      ],
+      [
+        0.0125,
+        0.70625,
+        0.546875,
+        0.27375
+      ]
+    ],
+    "probabilities": {
+      "search": 0.06044209704886307,
+      "modal": 0.06169397589821561,
+      "inline": 0.7996226746916558,
+      "other": 0.07824125236126551
+    },
+    "selected": true,
+    "score": 0.977504,
+    "proposal": [
+      0.0,
+      0.71,
+      1.0,
+      0.29
+    ],
+    "ms": 18.137,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.71,
+        1.0,
+        0.29
+      ],
+      "iou": 0.5055841637129674
+    }
+  },
+  {
+    "sample": "044",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9946008564624825,
+      "modal": 0.00014454990569411611,
+      "inline": 0.004883493924473789,
+      "other": 0.00037109970734949284
+    },
+    "selected": false,
+    "score": 0.057693,
+    "proposal": [
+      0.34375,
+      0.805,
+      0.3125,
+      0.175
+    ],
+    "ms": 16.389,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "045",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.9998046280724738,
+      "modal": 3.2878635891792956e-05,
+      "inline": 0.00011607008939920513,
+      "other": 4.642320223510217e-05
+    },
+    "selected": false,
+    "score": 0.067884,
+    "proposal": [
+      0.0,
+      0.0,
+      1.0,
+      0.115
+    ],
+    "ms": 16.341,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "046",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.0016231286821111511,
+      "modal": 0.9951729282586869,
+      "inline": 0.0007511336342469354,
+      "other": 0.0024528094249549413
+    },
+    "selected": false,
+    "score": 0.367676,
+    "proposal": [
+      0.0,
+      0.18,
+      1.0,
+      0.135
+    ],
+    "ms": 20.702,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "047",
+    "truth": "other",
+    "targets": [
+      [
+        0,
+        0,
+        1,
+        0.05
+      ]
+    ],
+    "probabilities": {
+      "search": 0.027522791149781282,
+      "modal": 0.0037855675391072017,
+      "inline": 0.20119220498371898,
+      "other": 0.7674994363273926
+    },
+    "selected": false,
+    "score": 0.734645,
+    "proposal": [
+      0.0,
+      0.65,
+      1.0,
+      0.245
+    ],
+    "ms": 17.751,
+    "origin": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "other",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "048",
+    "truth": "inline",
+    "targets": [
+      [
+        0,
+        0.855,
+        1,
+        0.145
+      ]
+    ],
+    "probabilities": {
+      "search": 0.07974665455874975,
+      "modal": 0.0007113375635179442,
+      "inline": 0.8940940806755198,
+      "other": 0.025447927202212485
+    },
+    "selected": true,
+    "score": 0.954388,
+    "proposal": [
+      0.0,
+      0.835,
+      1.0,
+      0.165
+    ],
+    "ms": 21.74,
+    "origin": {
+      "state": "inline",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "inline",
+      "box": [
+        0.0,
+        0.835,
+        1.0,
+        0.165
+      ],
+      "iou": 0.878787878787879
+    }
+  },
+  {
+    "sample": "049",
+    "truth": "search",
+    "targets": [],
+    "probabilities": {
+      "search": 0.999603124341489,
+      "modal": 0.0003578606788161064,
+      "inline": 1.7938120420098555e-05,
+      "other": 2.1076859274873497e-05
+    },
+    "selected": false,
+    "score": 0.138082,
+    "proposal": [
+      0.30625,
+      0.875,
+      0.678125,
+      0.095
+    ],
+    "ms": 18.095,
+    "origin": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "search",
+      "box": null,
+      "iou": 0.0
+    }
+  },
+  {
+    "sample": "050",
+    "truth": "modal",
+    "targets": [],
+    "probabilities": {
+      "search": 0.010890807474381845,
+      "modal": 0.9883536059229321,
+      "inline": 8.075027542462172e-05,
+      "other": 0.0006748363272613712
+    },
+    "selected": false,
+    "score": 0.73382,
+    "proposal": [
+      0.0,
+      0.245,
+      1.0,
+      0.175
+    ],
+    "ms": 18.228,
+    "origin": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    },
+    "layers": {
+      "state": "modal",
+      "box": null,
+      "iou": 0.0
+    }
+  }
+]

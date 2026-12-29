@@ -1,0 +1,57 @@
+id,project,source,split,truth,description,pixels,first_version,old_prediction,old_all_match,old_design_flag,old_css,old_remaining,first_prediction,first_all_match,first_design_flag,first_css,first_remaining,retest_prediction,retest_all_match,retest_design_flag,retest_css,retest_remaining
+djangopackages-1,Django Packages,https://djangopackages.org/,holdout,design,color 변경,810,1.1,design,1,1,,,design,1,1,,,design,1,1,color: #0B3C26,0
+djangopackages-2,Django Packages,https://djangopackages.org/,holdout,design,padding-left 변경,1096,1.1,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0
+djangopackages-3,Django Packages,https://djangopackages.org/,holdout,design,text-decoration-line 변경,91,1.1,design,1,1,,,design,1,1,,,design,1,1,text-decoration-line: none,0
+djangopackages-4,Django Packages,https://djangopackages.org/,holdout,data,1.55.0 → 2.07.8,179,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+djangopackages-5,Django Packages,https://djangopackages.org/,holdout,data,django-modern-rest → django-tasks,533,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+djangopackages-6,Django Packages,https://djangopackages.org/,holdout,data,django application → django extension,790,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+ghostty-1,Ghostty,https://ghostty.org/download,holdout,design,color 변경,5579,1.1,design,1,1,color: #F0F0F4,0,design,1,1,color: #F0F0F4,0,design,1,1,color: #F0F0F4,0
+ghostty-2,Ghostty,https://ghostty.org/download,holdout,design,padding-left 변경,572,1.1,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0
+ghostty-3,Ghostty,https://ghostty.org/download,holdout,design,font-size 변경,22746,1.1,design,1,1,,,design,1,1,font-size: 25px,0,design,1,1,font-size: 25px,0
+ghostty-4,Ghostty,https://ghostty.org/download,holdout,data,1.4.0 → 1.5.3,364,1.1,data,0,0,,,data,1,0,,,data,1,0,,
+ghostty-5,Ghostty,https://ghostty.org/download,holdout,data,macOS → FreeBSD,855,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+ghostty-6,Ghostty,https://ghostty.org/download,holdout,data,Universal Binary → Apple Silicon,2607,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+keepassxc-1,KeePassXC,https://keepassxc.org/download/,holdout,design,color 변경,546,1.1,design,1,1,,,design,1,1,,,design,1,1,color: #45862B,0
+keepassxc-2,KeePassXC,https://keepassxc.org/download/,holdout,design,translate 변경,1809,1.1,design,1,1,,,design,1,1,translate: 0px 0px,0,design,1,1,translate: 0px 0px,0
+keepassxc-3,KeePassXC,https://keepassxc.org/download/,holdout,design,font-size 변경,8412,1.1,uncertain,0,0,,,uncertain,0,0,,,design,1,1,font-size: 36px,0
+keepassxc-4,KeePassXC,https://keepassxc.org/download/,holdout,data,2.8.0 → 2.9.1,103,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+keepassxc-5,KeePassXC,https://keepassxc.org/download/,holdout,data,Apple Silicon → Intel Core,8631,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+keepassxc-6,KeePassXC,https://keepassxc.org/download/,holdout,data,x64 → ARM64,8748,1.1,uncertain,0,0,,,uncertain,0,0,,,data,1,0,,
+qbittorrent-1,qBittorrent,https://www.qbittorrent.org/download,holdout,design,color 변경,757,1.1,design,1,1,color: #282F33,0,design,1,1,color: #282F33,0,design,1,1,color: #282F33,0
+qbittorrent-2,qBittorrent,https://www.qbittorrent.org/download,holdout,design,padding-left 변경,1775,1.1,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0
+qbittorrent-3,qBittorrent,https://www.qbittorrent.org/download,holdout,design,text-decoration-line 변경,285,1.1,design,1,1,,,design,1,1,text-decoration-line: underline,0,design,1,1,text-decoration-line: underline,0
+qbittorrent-4,qBittorrent,https://www.qbittorrent.org/download,holdout,data,5.3.2 → 5.4.9,207,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+qbittorrent-5,qBittorrent,https://www.qbittorrent.org/download,holdout,data,13+ → 15+,53,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+qbittorrent-6,qBittorrent,https://www.qbittorrent.org/download,holdout,data,Windows 10+ → Windows 11+,115,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+latex-caption,vincentdoerig/latex-css,https://github.com/vincentdoerig/latex-css/commit/f8aec451f9dfc71e4575fca6de6325cc7b551fd4,blind,data,목차의 영문 대소문자 변경,1563,1.2,design,0,1,,,design,0,1,,,data,1,0,,
+latex-logo,vincentdoerig/latex-css,https://github.com/vincentdoerig/latex-css/commit/880b1b3587e63a950048f0dd175be10e44ba1c67,blind,design,로고 글자의 기준선과 여백 변경,1700,1.2,uncertain,0,0,,,uncertain,0,0,,,design,1,1,,
+latex-title,vincentdoerig/latex-css,https://github.com/vincentdoerig/latex-css/commit/5a5fe7079f21baaf574f6c444ec1b494dccc1011,blind,design,초록 제목 단계와 스타일 변경,11874,1.2,design,0,1,,,design,0,1,,,design,0,1,,
+latex-url,vincentdoerig/latex-css,https://github.com/vincentdoerig/latex-css/commit/ee2bb85334d1fea867d94b33f1ae742732c5f601,blind,data,설치 예시의 주소 변경,8154,1.2,data,1,0,,,data,1,0,,,data,1,0,,
+freecad-1,FreeCAD,https://www.freecad.org/download/,development,design,color 변경,703,1.1,design,1,1,color: #404040,0,design,1,1,color: #404040,0,design,1,1,color: #404040,0
+freecad-2,FreeCAD,https://www.freecad.org/download/,development,design,translate 변경,983,1.1,design,1,1,,,design,1,1,translate: 0px 0px,0,design,1,1,translate: 0px 0px,0
+freecad-3,FreeCAD,https://www.freecad.org/download/,development,design,font-size 변경,66673,1.1,design,0,1,,,design,0,1,font-size: 47px,2129,design,0,1,font-size: 47px,2129
+freecad-4,FreeCAD,https://www.freecad.org/download/,development,data,December 3 → November 7,136,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+freecad-5,FreeCAD,https://www.freecad.org/download/,development,data,413.8 → 526.1,91,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+freecad-6,FreeCAD,https://www.freecad.org/download/,development,data,Intel Disk Image → AMD Disk Image,905,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+handbrake-1,HandBrake,https://handbrake.fr/downloads.php,development,design,background-color 변경,7858,1.1,design,1,1,background-color: #167D81,0,design,1,1,background-color: #167D81,0,design,1,1,background-color: #167D81,0
+handbrake-2,HandBrake,https://handbrake.fr/downloads.php,development,design,padding-left 변경,1905,1.1,design,1,1,padding-left: 11px,2180,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0
+handbrake-3,HandBrake,https://handbrake.fr/downloads.php,development,design,text-decoration-line 변경,80,1.1,design,1,1,color: #E9F5FF,420,design,1,1,text-decoration-line: none,0,design,1,1,text-decoration-line: none,0
+handbrake-4,HandBrake,https://handbrake.fr/downloads.php,development,data,1.12.0 → 1.13.4,119,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+handbrake-5,HandBrake,https://handbrake.fr/downloads.php,development,data,10.13 → 12.03,122,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+handbrake-6,HandBrake,https://handbrake.fr/downloads.php,development,data,Intel or AMD → AMD or Intel,678,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+hexpm-1,Hex,https://hex.pm/packages/phoenix,development,design,background-color 변경,2873,1.1,design,1,1,background-color: #61758A,0,design,1,1,background-color: #61758A,0,design,1,1,background-color: #61758A,0
+hexpm-2,Hex,https://hex.pm/packages/phoenix,development,design,padding-left 변경,792,1.1,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0
+hexpm-3,Hex,https://hex.pm/packages/phoenix,development,design,font-size 변경,14839,1.1,design,0,1,,,design,0,1,font-size: 18px,0,design,0,1,font-size: 18px,0
+hexpm-4,Hex,https://hex.pm/packages/phoenix,development,data,192 → 375,4870,1.1,design,0,1,,,data,0,1,,,data,0,1,,
+hexpm-5,Hex,https://hex.pm/packages/phoenix,development,data,10 → 14,1068,1.1,render,0,1,,,data,0,1,,,data,0,1,,
+hexpm-6,Hex,https://hex.pm/packages/phoenix,development,data,phoenix → bandit,1295,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+openrefine-1,OpenRefine,https://openrefine.org/download,development,design,color 변경,3820,1.1,design,1,1,color: #1C1E21,0,design,1,1,color: #1C1E21,0,design,1,1,color: #1C1E21,0
+openrefine-2,OpenRefine,https://openrefine.org/download,development,design,padding-left 변경,2434,1.1,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0,design,1,1,padding-left: 0px,0
+openrefine-3,OpenRefine,https://openrefine.org/download,development,design,text-decoration-line 변경,117,1.1,design,1,1,color: #FFFFFF,590,design,1,1,text-decoration-line: none,0,design,1,1,text-decoration-line: none,0
+openrefine-4,OpenRefine,https://openrefine.org/download,development,data,3.10.0 → 3.14.2,3361,1.1,render,0,1,,,data,0,1,,,data,0,1,,
+openrefine-5,OpenRefine,https://openrefine.org/download,development,data,2025-09-02 → 2026-01-17,1114,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+openrefine-6,OpenRefine,https://openrefine.org/download,development,data,3.8.7 → 3.8.9,613,1.1,data,1,0,,,data,1,0,,,data,1,0,,
+mvp-links,andybrewer/mvp,https://github.com/andybrewer/mvp/commit/6f732cccd763724900e9baa1c19006ed8450d518,real,design,탐색 링크의 밑줄 변경,144,1.1,design,1,1,color: #FFFFFF,982,design,1,1,text-decoration-line: none,0,design,1,1,text-decoration-line: none,0
+mvp-size,andybrewer/mvp,https://github.com/andybrewer/mvp/commit/45d2eec8219bb97b6f7a117e6eb0c43b2a93a030,real,data,다운로드 크기 표시 변경,619,1.1,render,0,1,,,data,0,1,,,data,0,1,,
+mvp-version,andybrewer/mvp,https://github.com/andybrewer/mvp/commit/df413babc7967e9d986cd3a704d2205e8ab2cfd0,real,data,설치 예제의 버전 번호 변경,44,1.1,uncertain,0,0,,,data,1,0,,,data,1,0,,
+wysiwyg-paper,jgthms/wysiwyg.css,https://github.com/jgthms/wysiwyg.css/commit/9a01ba603b2f739fc682c8a97a3aacf484ebca63,real,design,문서 상단의 배경색 변경,132432,1.1,design,1,1,,,design,1,1,background-color: #DBDBDB,0,design,1,1,background-color: #DBDBDB,0

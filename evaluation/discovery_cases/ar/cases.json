@@ -1,0 +1,307 @@
+[
+  {
+    "id": "ar-zyekh",
+    "category": "filter",
+    "project": "Zyekh Web Tools",
+    "title": "개발 도구 필터로 다른 분류 숨기기",
+    "goal": "Click Developer Utilities. Only the five Developer Utilities tools should remain visible in the tools grid.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/zyekhabdul/zyekh.com/commit/b539e68c7e31a614b17b693ec92eee308c2b8e5a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5530/tools/index.html",
+        "version": "b222de50acbc9f2224b7dd33aa8df946356247e3"
+      },
+      {
+        "url": "http://127.0.0.1:5531/tools/index.html",
+        "version": "b539e68c7e31a614b17b693ec92eee308c2b8e5a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#categoryFilterBar button:nth-child(3)"
+      }
+    ]
+  },
+  {
+    "id": "ar-six",
+    "category": "filter",
+    "project": "Six HQ",
+    "title": "스크롤 효과만 표시",
+    "goal": "Select Scroll in the effect library. The grid should display only the 17 Scroll effects.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/sixbythree/resources/commit/5fcfc3c12557701f4690ddabbdaf229408c61a94",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5532/resources/design/index.html",
+        "version": "c4e36761f8520ddb70142fcdfb4cabfc43a91ff2"
+      },
+      {
+        "url": "http://127.0.0.1:5533/resources/design/index.html",
+        "version": "5fcfc3c12557701f4690ddabbdaf229408c61a94"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#chips button[data-c=Scroll]"
+      }
+    ]
+  },
+  {
+    "id": "ar-prompt",
+    "category": "filter",
+    "project": "PromptCraft IO",
+    "title": "검색어와 도구 분류를 동시에 적용",
+    "goal": "Type \"Binder\" into Search tools, then click Typography. No tool cards should remain visible because both filters must apply.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/yuubae215/utility-tools/commit/7d658783b04e67abf75503ac7b28e2e19cf07b7c",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5534/",
+        "version": "3cb8cc1cdf83774c2bc5d1862a8d9aec00c88c2d"
+      },
+      {
+        "url": "http://127.0.0.1:5535/",
+        "version": "7d658783b04e67abf75503ac7b28e2e19cf07b7c"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#search-tools",
+        "value": "Binder"
+      },
+      {
+        "action": "click",
+        "selector": ".category-btn[data-category=typography]"
+      }
+    ]
+  },
+  {
+    "id": "ar-ycs",
+    "category": "filter",
+    "project": "YCS Fuse Beads",
+    "title": "캐릭터 분류에서 오리 도안 찾기",
+    "goal": "Click Characters in the pattern library. Usagi Psyduck should be the only visible pattern.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/carolineyang095-code/ycs-beads-converter/commit/061aae4a1afe1af94e743920b491c7e3b72bf56e",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5536/client/public/patterns/index.html#patterns",
+        "version": "231b49246d1d478255f5ea7d88892c2bc5b7cf8a"
+      },
+      {
+        "url": "http://127.0.0.1:5537/client/public/patterns/index.html#patterns",
+        "version": "061aae4a1afe1af94e743920b491c7e3b72bf56e"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".filter-chip[data-filter=characters]"
+      }
+    ]
+  },
+  {
+    "id": "ar-waffle",
+    "category": "filter",
+    "project": "Waffle Stats",
+    "title": "오믈렛 목록에서 빈 카드 숨기기",
+    "goal": "Expand Omelet Breakfasts, then click the Milk filter. Only Build Your Own Omelet Breakfast should remain in that section, with no empty meal cards.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/JosiahSiegel/waffle-house-menu/commit/9e45e771b85bdfbb7a80bdf8a8c730f7dfcddc0b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5538/",
+        "version": "b468ac6a15c3870ccbad940084684a49a9fe4747"
+      },
+      {
+        "url": "http://127.0.0.1:5539/",
+        "version": "9e45e771b85bdfbb7a80bdf8a8c730f7dfcddc0b"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#sec-omelet-breakfasts summary"
+      },
+      {
+        "action": "click",
+        "selector": "[data-allergen=Milk]"
+      }
+    ]
+  },
+  {
+    "id": "ar-bmx",
+    "category": "filter",
+    "project": "BMX Parts Depot",
+    "title": "가이드와 용어 사전을 동시에 필터링",
+    "goal": "Enter \"freecoaster\" in the guide search. Only the Wheels, Hubs and Axles guide and the Freecoaster dictionary entry should remain visible.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/joe-mission/bmxpartsdepot.com/commit/fe3f7083400476c71f255e94b59feb7d5448a119",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5540/guides/index.html",
+        "version": "6f989eb36923d5af4992d2efd3f57aded85d292a"
+      },
+      {
+        "url": "http://127.0.0.1:5541/guides/index.html",
+        "version": "fe3f7083400476c71f255e94b59feb7d5448a119"
+      }
+    ],
+    "steps": [
+      {
+        "action": "fill",
+        "selector": "#dict-search",
+        "value": "freecoaster"
+      }
+    ]
+  },
+  {
+    "id": "ar-spaatz",
+    "category": "filter",
+    "project": "Spaatz Study",
+    "title": "검색으로 학습 카드 목록 필터링",
+    "goal": "Click Search and enter \"Helium\" to filter the study cards. Four matching results should appear, including the Helium card.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/mshayev92/spaatz-aerospace/commit/63f62993ee710f328271d10040b4be4c5d406cfd",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5542/",
+        "version": "2867cf866da1fa891188632abb303cdf0d77f8d2"
+      },
+      {
+        "url": "http://127.0.0.1:5543/",
+        "version": "63f62993ee710f328271d10040b4be4c5d406cfd"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "#searchbtn"
+      },
+      {
+        "action": "fill",
+        "selector": "#search",
+        "value": "Helium"
+      }
+    ]
+  },
+  {
+    "id": "ar-pilot",
+    "category": "filter",
+    "project": "자산 파일럿",
+    "title": "대출·신용 분류의 글만 표시",
+    "goal": "Click 대출·신용 in the blog filters. Only the eight articles in that category should be displayed.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/Acorn00002/FinCalc/commit/02fcf1e678a8c71b219769c0ef584dfb90901c7b",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5544/blog/index.html",
+        "version": "7db255b5fdd768919b63ee15a947bad821d18ea5"
+      },
+      {
+        "url": "http://127.0.0.1:5545/blog/index.html",
+        "version": "02fcf1e678a8c71b219769c0ef584dfb90901c7b"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-cat=\"대출·신용\"]"
+      }
+    ]
+  },
+  {
+    "id": "ar-world",
+    "category": "filter",
+    "project": "세계 주요 뉴스",
+    "title": "정치·외교 기사만 표시",
+    "goal": "Choose 정치/외교 in the news filters. The list should show only the three articles in that category.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/choisynkyu-ctrl/world-news/commit/5828738f1d7eb23366160a44c99802a049c90b9a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5546/docs/index.html",
+        "version": "72e12e5acfe6216c2b262b2931ff4d12408c3bac"
+      },
+      {
+        "url": "http://127.0.0.1:5547/docs/index.html",
+        "version": "5828738f1d7eb23366160a44c99802a049c90b9a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-cat=\"정치/외교\"]"
+      }
+    ]
+  },
+  {
+    "id": "ar-poza",
+    "category": "filter",
+    "project": "Poza Szumem",
+    "title": "분류 목록에서 AI 기술 기사만 남기기",
+    "goal": "Open Kategorie and click AI i technologia. The article about the AI model should be the only visible article.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/przebindakamil/poza-szumem/commit/5af5c5dfb88704316092aacf04f5dc61415a703f",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5548/",
+        "version": "ffac6fe4af9886153cdef4c11f4cba4b21fc8dc3"
+      },
+      {
+        "url": "http://127.0.0.1:5549/",
+        "version": "5af5c5dfb88704316092aacf04f5dc61415a703f"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": ".category-menu summary"
+      },
+      {
+        "action": "click",
+        "selector": "button[data-filter=\"ai\"]"
+      }
+    ]
+  },
+  {
+    "id": "ar-mortify",
+    "category": "filter",
+    "project": "Mortify IT Solutions",
+    "title": "소프트웨어 분류의 글만 표시",
+    "goal": "Click Custom Software in the blog filters. Only Building Custom Software That Fits Your Business should be visible in the article list.",
+    "width": 1280,
+    "height": 868,
+    "source": "https://github.com/cmortlock81/mortify.co.uk/commit/51551f30749836e057ab6cce65c8ce076d47cfb0",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5550/blog/index.html#all-posts",
+        "version": "c13f5cbd566373b48e62c5652e09d2564419817a"
+      },
+      {
+        "url": "http://127.0.0.1:5551/blog/index.html#all-posts",
+        "version": "51551f30749836e057ab6cce65c8ce076d47cfb0"
+      }
+    ],
+    "steps": [
+      {
+        "action": "click",
+        "selector": "button[data-blog-filter=\"Custom Software\"]"
+      }
+    ]
+  }
+]

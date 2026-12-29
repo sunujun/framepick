@@ -1,0 +1,121 @@
+[
+  {
+    "id": "flyrank-call",
+    "project": "Srikant FlyRank AI Capstone",
+    "title": "역방향 탐색으로 통화 일정 예약 버튼에 도달",
+    "goal": "The first Shift+Tab from the end of the homepage should focus the Schedule Call button in the contact section.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/srikant-90/flyrank-ai-capstone/commit/853080447650bf224b82471510c2ccf5486076ee",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5080/",
+        "version": "dd210cc9e60c40803e00d5814123f1350bfb9196"
+      },
+      {
+        "url": "http://127.0.0.1:5082/",
+        "version": "853080447650bf224b82471510c2ccf5486076ee"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  },
+  {
+    "id": "flyrank-email",
+    "project": "Srikant FlyRank AI Capstone",
+    "title": "문의 양식에서 이메일 입력란으로 이동",
+    "goal": "When the page opens at the contact section, the second Tab should focus the email field in the form.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/srikant-90/flyrank-ai-capstone/commit/853080447650bf224b82471510c2ccf5486076ee",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5080/#contact",
+        "version": "dd210cc9e60c40803e00d5814123f1350bfb9196"
+      },
+      {
+        "url": "http://127.0.0.1:5082/#contact",
+        "version": "853080447650bf224b82471510c2ccf5486076ee"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "volk-bypass",
+    "project": "Prof. Volk’s Office",
+    "title": "첫 포커스로 본문 바로가기 제공",
+    "goal": "The first Tab on the homepage should reveal a visible shortcut to the main content.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/andrewhvolk/andrewhvolk.github.io/commit/9a382315898ffd5e2aa318eefab75a51c9982e5a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5084/",
+        "version": "ba4ff4fd3388a0d53a6617d4fe27b48551c7d939"
+      },
+      {
+        "url": "http://127.0.0.1:5086/",
+        "version": "9a382315898ffd5e2aa318eefab75a51c9982e5a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Tab"
+      }
+    ]
+  },
+  {
+    "id": "volk-math",
+    "project": "Prof. Volk’s Office",
+    "title": "역방향 탐색으로 수학 동아리 링크에 도달",
+    "goal": "The third Shift+Tab from the end of the homepage should reach the Liberty University Math Club link in the community section.",
+    "width": 1280,
+    "height": 800,
+    "source": "https://github.com/andrewhvolk/andrewhvolk.github.io/commit/9a382315898ffd5e2aa318eefab75a51c9982e5a",
+    "versions": [
+      {
+        "url": "http://127.0.0.1:5084/",
+        "version": "ba4ff4fd3388a0d53a6617d4fe27b48551c7d939"
+      },
+      {
+        "url": "http://127.0.0.1:5086/",
+        "version": "9a382315898ffd5e2aa318eefab75a51c9982e5a"
+      }
+    ],
+    "steps": [
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      },
+      {
+        "action": "press",
+        "selector": "body",
+        "value": "Shift+Tab"
+      }
+    ]
+  }
+]
